@@ -1,0 +1,36 @@
+# Product-claim rules for the Qapitol SDR engine.
+# Until approved decks, playbooks, and case studies are added, claims stay
+# limited to the internal BRD text.
+
+source_policy:
+  allowed_claim_sources:
+    - brd
+  pending_sources:
+    - qapitol_decks
+    - qapitol_playbooks
+    - qapitol_case_studies
+    - devrev_approved_material
+  require_technical_confirmation_flag: true
+
+rules:
+  - Do not invent integrations, features, or implementation capabilities.
+  - Do not make unsupported ROI or performance claims.
+  - Do not present an inferred challenge as a confirmed problem.
+  - Distinguish currently supported capabilities from upcoming or unconfirmed coverage.
+  - Flag any capability that needs technical-team confirmation.
+  - Position DevRev Computer using approved product material only.
+
+devrev_computer:
+  approved_from_brd:
+    - Enterprise AI platform
+    - Enterprise search and answers
+    - Enterprise knowledge management
+    - AI-powered workflows
+    - AI agents and automation
+    - Customer support automation
+    - Agent assist and service desk automation
+    - Enterprise data integration through AirSync and Computer Memory
+  forbidden:
+    - Invented integrations
+    - Unconfirmed implementation timelines
+    - Unapproved customer results

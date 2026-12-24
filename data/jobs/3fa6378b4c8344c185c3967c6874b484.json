@@ -1,0 +1,427 @@
+{
+  "job_id": "3fa6378b4c8344c185c3967c6874b484",
+  "status": "completed",
+  "query": "qapitol ai",
+  "selected_website": null,
+  "message": "Agentic research completed.",
+  "candidates": [],
+  "report": {
+    "company": {
+      "name": "Qapitol",
+      "website": "https://qapitol.ai",
+      "input_query": "qapitol ai",
+      "identity_source_url": "https://qapitol.ai",
+      "india_relevance": "India presence is supported by retrieved public sources."
+    },
+    "intelligence": {
+      "company_name": "Qapitol",
+      "website": "https://qapitol.ai",
+      "headquarters": "Bengaluru, India",
+      "indian_locations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Gurugram"
+      ],
+      "industry": "AI assurance and quality engineering",
+      "sub_industry": null,
+      "business_model": "Qapitol makes it visible, measurable, and accountable so enterprises can see what is running, fix what they cannot control, and produce the evidence required to sign off.",
+      "products_services": [
+        "AI Evaluation & Red Teaming",
+        "Managed AI Assurance",
+        "AI exposure snapshot",
+        "AI Compliance & Evidence"
+      ],
+      "employee_strength": "382",
+      "business_segments": [],
+      "customers_or_markets": [
+        "Enterprises",
+        "Regulated enterprises",
+        "BFSI",
+        "Fintech"
+      ],
+      "technology_notes": [
+        "Public pages mention LLM systems.",
+        "Public pages mention RAG systems.",
+        "Public pages mention Kubernetes infrastructure."
+      ],
+      "ai_notes": [
+        "Public pages mention copilots.",
+        "Public pages mention LLM systems.",
+        "Public pages mention AI red teaming."
+      ],
+      "trigger_notes": [
+        "Qapitol Partners with GenRocket to Deliver Independent AI Assurance Driven by Advanced Synthetic Data",
+        "Qapitol has not raised any funding yet"
+      ]
+    },
+    "findings": [
+      {
+        "claim": "Public pages describe the company in the ai assurance and quality engineering space.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai",
+        "observed_at": null,
+        "evidence": "Independent AI assurance, like a financial audit, for AI",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "A source states employee strength as 382.",
+        "category": "profile",
+        "source_url": "https://www.reveliolabs.com/companies/qapitol-qa-services/employees",
+        "observed_at": null,
+        "evidence": "has approximately 382 total employees worldwide as of June 2026, according to Revelio Labs workforce intelligence data",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Qapitol makes it visible, measurable, and accountable so enterprises can see what is running, fix what they cannot control, and produce the evidence required to sign off.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/about",
+        "observed_at": null,
+        "evidence": "Qapitol makes it visible, measurable, and accountable so enterprises can see what is running, fix what they cannot control, and produce the evidence required to sign off.",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Bengaluru is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/careers",
+        "observed_at": null,
+        "evidence": "SDE II - Data Engineer role in Bengaluru for people with 2-5 years of experience",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Hyderabad is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/contact",
+        "observed_at": null,
+        "evidence": "Dubai, UAE · Hyderabad, Bengaluru, Gurugram, India",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Gurugram is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/contact",
+        "observed_at": null,
+        "evidence": "Dubai, UAE · Hyderabad, Bengaluru, Gurugram, India",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "The company publishes AI Evaluation & Red Teaming.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/solutions/ai-evaluation-red-teaming",
+        "observed_at": null,
+        "evidence": "Break it\nbefore they do.\nQapitol evaluates LLMs, copilots, RAG systems, multimodal AI and agents for reliability, safety, accuracy and domain fit, then attacks them adversarially t",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "The company publishes Managed AI Assurance.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/solutions/managed-ai-assurance",
+        "observed_at": null,
+        "evidence": "Your AI changes.\nSo does the\ncontrol.\nQapitol continuously monitors, evaluates and reports on your AI systems in production, so control keeps pace with systems that learn, drift an",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe ai exposure snapshot.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/contact",
+        "observed_at": null,
+        "evidence": "Run your AI Exposure Assessment",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "A source states the location as Bengaluru, India.",
+        "category": "profile",
+        "source_url": "https://www.reveliolabs.com/companies/qapitol-qa-services/employees",
+        "observed_at": null,
+        "evidence": "Founded in 2015, the company is headquartered in Bengaluru, India",
+        "confidence": "high",
+        "kind": "fact"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://qapitol.ai",
+        "title": "AI Assurance: the control layer for enterprise AI",
+        "text": "App Assurance\nAI apps, copilots and user-facing experiences. Make sure what reaches your customers and staff behaves the way you promised: every response, every time.\n- Response accuracy & safety\n- Policy & brand alignment\n- Drift in production\nEnterprise AI now makes decisions across your apps, agents and data. Qapitol is the independent control layer that sees every one of those systems, evaluates them, controls what can’t be trusted alone, and produces the evidence to sign off: like a financial audit, for AI.\nIndependent AI assurance, like a financial audit, for AI.\nAI is non-deterministic. The same prompt can produce a different decision tomorrow, and traditional QA was never built to make that signable. Models, copilots and agents now act inside your business, calling tools, moving data, deciding on behalf of customers.\nA committee and a policy document can’t see any of it in motion. You can’t sign off on what you can’t see. And right now, most of it is invisible.\nThe control layer sits independently between your AI ambition and your operational risk. It runs without pause, seeing every system, evaluating it, controlling what can’t be trusted alone, and producing the evidence that makes AI signable.\nContinuous visibility into every AI system in production: what it is, what it touches, and how it behaves right now.\nEvery system is tested against the standards it has to meet: accuracy, safety, policy and intent.\nGuardrails, approvals and limits wrap the systems that can’t be trusted to act alone.\nThe proof that turns behaviour into something a risk owner can put their name to.\nAI risk doesn’t live in one box. We assure it across all three: the app people touch, the agent that acts, and the data underneath both.\nThe control layer never stops cycling through four motions. Together they keep AI accountable in production, not just at launch.\nContinuously test AI behaviour against the standards it has to meet (accuracy, safety, policy and intent) so you know how each system performs, not how it performed once.\nConstrain what AI is allowed to do. Put guardrails, approvals and limits around the systems that can’t be trusted to act on their own.\nProduce audit-ready evidence that each system did what it was supposed to: the proof that turns AI behaviour into something you can sign.\nWatch in production, because behaviour drifts. Assurance is a running capability, not a one-time certificate that ages the moment it’s issued.\nOne spine runs through everything we do. You enter at exposure, move into continuous control, and arrive at evidence a risk owner can sign.\nDiscover what you run.\nMap every AI system in your estate and surface what can’t yet be signed off. The entry point is the AI Exposure Snapshot.\nConstrain, evaluate, monitor.\nPut the control layer around your AI. Evaluate it against your standards and keep watching it continuously in production.\nMake AI signable.\nTurn behaviour into audit-ready evidence, so a Chief Risk Officer can put their name to it with confidence.\nA company doesn’t audit its own books. Its AI shouldn’t sign off on itself either.\nAssurance only carries weight when it’s independent of the team that built the system. That separation is exactly what makes a financial audit credible, and it’s what makes AI evidence credible too. Qapitol is that independent party for your AI.\nSee what you run and what can’t yet be signed off, in three steps. The fastest way to find out where your AI exposure actually sits.\nA short, structured intake about the AI systems you run: apps, agents and the data behind them.\nWe analyse where your exposure sits and what currently can’t be signed off, across all three dimensions.\nYou receive an exposure report across App, Agent and Data: the starting line for control and sign-off.\nEverything we build follows from these. They are why assurance has to be independent, operational and evidence-led.\nThe same prompt can decide differently tomorrow. Traditional QA was never built to make that signable.\nA policy document can’t stop a model from drifting. Real control is operational, in production, and continuous.\nVisibility is the precondition for accountability. If a system is invisible, no one can responsibly approve it.\nThe more an agent can do on its own, the more it matters that you can prove what it did.\nEvidence is what turns “we hope it’s fine” into “we signed off”. It’s the only thing a risk owner can stand behind.\nA few of the engagements behind the control layer: real outcomes, in our clients’ own words.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:28:05+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/solutions/ai-evaluation-red-teaming",
+        "title": "AI Evaluation & Red Teaming: evaluate AI before users do | Qapitol",
+        "text": "Break it\nbefore they do.\nQapitol evaluates LLMs, copilots, RAG systems, multimodal AI and agents for reliability, safety, accuracy and domain fit, then attacks them adversarially to surface the failure modes before your users, or a real attacker, find them.\nThe gap\nWhy off-the-shelf evals aren’t enough\nThere are open eval tools for the generic failure modes: toxicity, basic hallucination, a standard jailbreak set. They’re necessary. They’re also where everyone starts and where most stop.\nThe evaluations that decide whether a system is signable are the domain-specific ones: does this system give correct answers for your use case, under your edge cases, against your definition of right? A generic benchmark can’t tell you that. It tells you the model is broadly capable, not that your system is safe to ship.\nThe scope\nWhat we evaluate\nFour layers, from the systems we cover to the behaviours we re-check every time they change:\nFind out how your AI fails before your users do.\nThe method\nRubrics, scoring + human review\nEvaluation that holds up combines automated checks, LLM-as-judge where it’s reliable, and human review where it isn’t. Qapitol builds the scoring rubrics with your domain experts, runs them repeatably, and keeps the human in the loop on the calls that matter.\nThe attack\nRed teaming\nSeparately from “does it work,” red teaming asks “how do we break it”: adversarial prompts, injection attempts, edge cases designed to surface unsafe behaviour before a real user or a real attacker finds it.\nWhere it fits\nStandalone, or the evaluation layer in a Sign-Off Program\nSold standalone for teams that know they need evals, or as the evaluation layer inside a Sign-Off Program. Either way, evaluation feeds sign-off: it’s the evidence that a system behaves correctly.\nPricing: Evaluation and red-teaming engagements are scoped to your systems, use cases and risk profile contact us for a quote.\nFind out how your AI fails, before your users do.\nStart with the Exposure Snapshot, or bring us the system you need evaluated and red teamed.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:28:05+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/solutions/managed-ai-assurance",
+        "title": "Managed AI Assurance: keep control as AI scales | Qapitol",
+        "text": "Your AI changes.\nSo does the\ncontrol.\nQapitol continuously monitors, evaluates and reports on your AI systems in production, so control keeps pace with systems that learn, drift and change. Assurance that never sleeps, run as a managed service.\nYou can sign off today and be wrong next month.\nAI systems don’t hold still. Models drift. Prompts change. Agents start calling new tools. The data underneath shifts. A system that passed every check at release can degrade quietly until the first time anyone notices is when a customer or a regulator does.\nOne-time testing answers “is this safe to ship?” It cannot answer “is this still safe?”, and for systems that act in production, the second question is the one that ends careers.\nManaged AI Assurance keeps the sign-off live.\nContinuous evaluation\nthe behaviours you validated at release, re-checked on a cadence\nDrift monitoring\nalerts when model or data behaviour moves off baseline\nAgent workflow assurance\nongoing checks on tool use, escalation and overrides\nException + breach detection\nunsafe outputs and policy violations surfaced as they happen\nEvidence refresh\nthe audit trail stays current, not frozen at launch\nA loop that runs, not a project that ends.\nThis runs as a managed service on a monthly or quarterly cadence, not a project that ends. Qapitol operates the assurance loop, you get the control posture, with on-demand access to expertise when something needs a human call.\nRelease gates, re-certification checkpoints, and executive reporting are built into the rhythm.\nEvery cycle produces what the coalition needs.\nA control dashboard showing current posture across all assured systems\nQuarterly board / risk-committee reporting\nCompliance evidence kept current for audit and customer assurance\nPeriodic re-certification of systems against their sign-off criteria\nThis is delivered using a combination of Qapitol IP and partner platforms for evaluation, monitoring and compliance. You don’t buy tools. You get a control posture that holds as your AI changes.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:28:05+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/about",
+        "title": "About: The control layer for enterprise AI | Qapitol",
+        "text": "See what’s running\nWe identify all AI systems, workflows, and data flows.\nAI is moving faster than control. Qapitol makes it visible, measurable, and accountable so enterprises can see what is running, fix what they cannot control, and produce the evidence required to sign off.\nIt runs across the enterprise: the apps people touch, the workflows that move work, the engines that decide. Qapitol exists to bring all of it under control: discover the systems, evaluate behaviour and risk, implement control mechanisms, produce sign-off-ready evidence, and keep watching in production.\nMost organisations cannot answer\nIt’s happening now\nTraditional approaches don’t work\nTest scripts assume a fixed answer. AI doesn’t give one.\nPolicy on paper doesn’t constrain a model in production.\nYou cannot show what was never captured.\nA new category of enterprise risk\nAI systems that cannot be signed off.\nWe identify all AI systems, workflows, and data flows.\nWe implement validation, monitoring, and governance across systems.\nWe create evidence for approval, audit, and regulatory readiness.\nWe continuously monitor, evaluate, and improve AI systems in production.\nEvery system ends up in one of two states\nThree dimensions of assurance, working together, across the app people touch, the agent that acts, and the data underneath both.\nTest and evaluate AI-powered applications, copilots, and user-facing experiences.\nValidate autonomous agents, tool calls, and multi-step workflows in production.\nGovern the data, retrieval, and evaluation layers your AI depends on.\nPowered by\nThe technology matters, but the outcome is what counts. You don’t buy tools. You gain control.\nThis model moves enterprises from\nEverything we build follows from these. They are why assurance has to be independent, operational and evidence-led.\nThe same prompt can decide differently tomorrow. Traditional QA was never built to make that signable.\nA policy document can’t stop a model from drifting. Real control is operational, in production, and continuous.\nVisibility is the precondition for accountability. If a system is invisible, no one can responsibly approve it.\nThe more an agent can do on its own, the more it matters that you can prove what it did.\nEvidence is what turns “we hope it’s fine” into “we signed off”: the only thing a risk owner can stand behind.\nA company doesn’t audit its own books. Its AI shouldn’t sign off on itself either.\nAssurance only carries weight when it’s independent of the team that built the system. That separation is exactly what makes a financial audit credible, and it’s what makes AI evidence credible too. Qapitol is that independent party for your AI.\nDeep expertise in testing, validation, and reliability.\nEvaluation, agentic workflows, and AI-specific assurance models.\nA scalable approach to delivering control, not just advice.\nWe’ve worked with high-growth startups, regulated enterprises, and global organisations operating at scale, across industries where control matters.\nSelected clients\nTo become the control layer for enterprise AI.\nA world where\nTo make AI systems visible, measurable, and accountable.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:28:06+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/careers",
+        "title": "Careers: Build the control layer for enterprise AI | Qapitol",
+        "text": "Own the outcome\nYou’re responsible for a result a client can stand behind to a board or regulator, not a task list.\nWe don’t hand clients a deck and leave. We own the outcome, run the cadence, and stay accountable for the sign-off. The culture inside reflects that.\nWhere we are\nAn India and UAE footprint, working with clients across both regions.\nWe don’t maintain a long list of open roles. We hire when we meet someone who fits the problem. These are the disciplines the work draws on most.\nTesting, validation, and release-gate discipline: people who know what “safe to ship” really takes, now applied to systems that don’t give a fixed answer.\nEvaluation, red-teaming, agentic-workflow assurance, and monitoring for drift and unsafe behaviour in production.\nTranslating regulatory duty into evidence an auditor, regulator, or board will accept, across BFSI, fintech, and beyond.\nBuilding and integrating the systems that make assurance repeatable, the control layer behind the service.\nSDE II - Data Engineer role in Bengaluru for people with 2-5 years of experience.\nQA Automation Engineer: Manual & Automation role in Bengaluru for people with 5-7 years of experience.\nSDE II role in Bengaluru for people with 2-7 years of experience.\nYou embed with clients and make software, including AI, work in their real systems. You own the gap between a solution and a working outcome, and you carry what you learn back to the core team.\nYou keep production up, deployable and observable - designing the pipelines, the Kubernetes infrastructure and the monitoring that let engineering teams ship without fear.\nYou test the whole system end to end - web, API, database and the AI features sitting on top of it - and you catch what breaks before a client does.\nYou build the automation that lets a team ship with confidence instead of crossing their fingers - across web, API and mobile, in one coherent framework.\nYou own quality across conversational AI systems, dialogue models, LLM-backed integrations and end-to-end flows. Your work is what makes intent recognition trustworthy and multi-turn behaviour predictable in production.\nYou own a feature end to end - from the Java service that implements the business logic to the React/Angular screen a user actually clicks through.\nDon’t see your role? Write to careers@qapitol.ai and tell us what you’d own. Strong unsolicited notes get read.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:28:07+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/contact",
+        "title": "Contact Us: Book a Demo | Qapitol",
+        "text": "Free · self-serve\nRun your AI Exposure Assessment\nPrefer to start on your own? See where your AI systems stand, in minutes, before you talk to anyone.\nFree · self-serve\nPrefer to start on your own? See where your AI systems stand, in minutes, before you talk to anyone.\nOffices\nDubai, UAE · Hyderabad, Bengaluru, Gurugram, India",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:28:07+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/news",
+        "title": "Newsroom | Qapitol",
+        "text": "PartnershipJuly 16, 2026\nQapitol Partners with GenRocket to Deliver Independent AI Assurance Driven by Advanced Synthetic Data\nThe partnership lets Qapitol independently evaluate and sign off on enterprise AI systems using GenRocket's governed synthetic data, so regulated institutions can produce audit-ready evidence without a single production record ever leaving their environment.\nwith GenRocket",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:28:08+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/solutions/ai-compliance-evidence",
+        "title": "AI Compliance & Evidence: turn governance into audit-ready proof | Qapitol",
+        "text": "Policies don’t\npass audits.\nEvidence does.\nQapitol converts AI policies and obligations into system-level controls, verification, and audit-ready evidence: proof, in a form someone outside the building will accept.\nGovernance stays on paper.\nMost AI governance lives in documents: a policy, a committee, a risk register, a set of principles. It describes what should be true. It rarely proves what is true.\nWhen a regulator asks how an automated decision was made, or an auditor asks for the controls on a production system, a policy document is not evidence. The gap between “we have a governance framework” and “here is proof the control was applied to this system on this decision” is exactly where AI compliance fails.\nPolicy-to-system mapping\nQapitol connects each obligation to the system it governs: which policy applies to which AI system, which control implements it, and where the evidence that the control works actually lives. Governance stops being a parallel paper exercise and becomes a property of the running system.\n- ObligationA policy or regulatory requirement\n- AI systemThe app, agent or model it governs\n- ControlWhat implements the obligation\n- EvidenceWhere proof the control works lives\nControl evidence, built for audit\nControl validation\nConfirm the controls a policy requires are actually in place and effective.\nEvidence collection\nThe traces, logs, eval results and attestations an auditor accepts.\nRisk classification\nSystems mapped to their regulatory exposure (EU AI Act, sector rules).\nSign-off packs\nThe assembled proof a leader signs and a regulator reviews.\nOne artefact: proof someone outside will accept\nSold standalone for teams facing an audit or a regulatory deadline, or as the evidence layer of a Sign-Off Program. The output is the same artefact: proof, in a form someone outside the building will accept.\n- Standalone: when you are facing an audit or a regulatory deadline.\n- As the evidence layer of a Sign-Off Program.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:28:09+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/clients",
+        "title": "Our Clients | Qapitol",
+        "text": "Clients\nThe teams that\nput their name\non the line.\nSince 2015, Qapitol has been the quality-engineering and AI-assurance partner behind India’s biggest fintechs, marketplaces, banks and unicorns, and global enterprises across three continents. When these teams ship, our name is on the sign-off too.\nA few of the teams we work with38+ cleared\nA decade of sign-off\nThe track record behind the names.\nCategory-defining unicorns, public companies and global enterprises, the teams who trust Qapitol with their quality, vetted against our own records.\n10+\nyears in business\n150+\ncompanies served\n20+\nunicorns\n3\ncontinents\nThe full roster\nWho puts their name alongside ours.\nFrom category-defining unicorns to public companies and global enterprises: here’s who trusts Qapitol with their quality.\nIn their words\nWhat sign-off felt like.\nProof\nStories from the field\nA few of the engagements behind the names above: real outcomes, in their own words.",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-24T06:28:11+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSV8wVEpvY3RWUnVNaFU1YzNfQ3RpYjR3R096T1pIckJyWDJKaEM1UkxITU03TjRJUWY1VC1IVkNYSEljcWtheV9GZDd6dkJfMHFZZTJBQTR1bzk5MUNzU1pZNW5rcUd2SWRzWUJYdGVyRkZXenM3cmZRV2ktdkMwQ0VHMkZMT1lxM0VRZDktc0xsazNYWnJrSkdUYWxxSmpLYWxpRTc1NV9MekhPWE5EZjJ2czJGNmtMUDRveUxzbldYeV9CMXV6QUNGOW9fSl9nNUZGbFFFT2JuTnB4Y2NFUTRfNlFLMDVVOTM4?oc=5",
+        "title": "Qapitol QA Releases Q2 Update for its State of the Industry Report on Quality Engineering in Tech-funded Startups for FY24 - CXO Digitalpulse",
+        "text": "Qapitol QA Releases Q2 Update for its State of the Industry Report on Quality Engineering in Tech-funded Startups for FY24 - CXO Digitalpulse\nQapitol QA Releases Q2 Update for its State of the Industry Report on Quality Engineering in Tech-funded Startups for FY24 CXO Digitalpulse",
+        "source_type": "news",
+        "retrieved_at": "2026-12-24T06:28:22+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVVjZuTG9ZNXZjWkZ4dmpuQTFHOW9acWozblVzRHVOa2hQZF90M3BxdlI1SkxBYW5aM0M0X2tBYS16YWtRQWg0QUsxcU04N2s3UnlOR2xJN0h2aU5RRUJNYVowdzBfOF9RS0REUkNFZlVHRlkyeXc?oc=5",
+        "title": "Qapitol Qa Services Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+        "text": "Qapitol Qa Services Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs\nQapitol Qa Services Number of Employees 2026 | Employee Count & Headcount Data Revelio Labs",
+        "source_type": "news",
+        "retrieved_at": "2026-12-24T06:28:30+00:00"
+      },
+      {
+        "url": "https://www.reveliolabs.com/companies/qapitol-qa-services/employees",
+        "title": "Qapitol Qa Services Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+        "text": "How many employees does Qapitol Qa Services have?\nQapitol Qa Services Pte Ltd. has approximately 382 total employees worldwide as of June 2026, according to Revelio Labs workforce intelligence data. Qapitol Qa Services’s total headcount has declined 7.7% from 414 employees in 2023 to 382 in 2026.\nIs Qapitol Qa Services hiring right now?\nYes, Qapitol Qa Services is actively hiring. Qapitol Qa Services had 2 active job postings in 2026 — see job openings & hiring trends.\nAbout Qapitol Qa Services’s Workforce\nQapitol Qa Services Pte Ltd. is an Information Technology Services company that employs 382 people worldwide as of June 2026. It is the 7th-largest by headcount among its peers. Founded in 2015, the company is headquartered in Bengaluru, India.\nQapitol Qa Services's workforce has declined 7.7% from 2023 to 2026, down 6.8% year over year in 2026. It fell to a low of 379 in 2026 Q1 before recovering. Its workforce is concentrated most in South Asia (98.5%), followed by North America (0.9%) and Eastern Europe (0.3%).\nQapitol Qa Services's functional groups are Sales and Marketing (41.2%), Engineering (36.3%), and Finance and Operations (22.5%), with Finance and Operations growing fastest (up 1.5%). The average salary is $11,824, ranging from a median of $72,000 in North America to $11,000 in South Asia, down 2.4% year over year in 2026.\nQapitol Qa Services's active job postings rose 200.0% in 2026 to 2, with new postings per month cooling from 8 in 2023 to 0 in 2026. Overall employee sentiment is neutral but improving.\nSourced from Revelio Labs workforce data.\n- Headquarters\n- Bengaluru, India\n- Founded\n- 2015\n- Industry\n- Information Technology Services\n- Employees\n- 382\n- YoY\n- -6.8% (-28)\nAs of June 2026\nQapitol Qa Services workforce metrics\nUnlock hiring rate, attrition rate, and 12 additional workforce metrics for Qapitol Qa Services. Compare to peers, export the dataset, and access the full quarterly history.\nUnlock MetricsQapitol Qa Services Annual Employee Count (2023-2026)\n- Qapitol Qa Services had 382 employees in 2026, a 6.8% decline (-28) from 2025.\n- Qapitol Qa Services had 392 employees in 2025, a 13.1% decline (-59) from 2024.\n- Qapitol Qa Services had 451 employees in 2024, a 11.9% increase (+48) from 2023.\n- Qapitol Qa Services had 403 employees in 2023, a 25.0% decline (-134) from 2022.\nQapitol Qa Services's total workforce has grown from 379 employees in 2026 to 382 in 2026. Qapitol Qa Services's headcount peaked at 452 in 2024 before declining in 2026 and recovering through 2026.\nQapitol Qa Services Pte Ltd. quarterly employee count\n| Year | Qtr | Employees | YoY Change | YoY % |\n|---|---|---|---|---|\n| 2026 | Q2 | 382 | -28 | -6.8% |\n| 2026 | Q1 | 379 | -45 | -10.6% |\n| 2025 | Q4 | 392 | -59 | -13.1% |\n| 2025 | Q3 | 392 | -41 | -9.5% |\n| 2025 | Q2 | 410 | -42 | -9.3% |\n| 2025 | Q1 | 424 | -6 | -1.4% |\n| 2024 | Q4 | 451 | +48 | +11.9% |\n| 2024 | Q3 | 433 | +19 | +4.6% |\n| 2024 | Q2 | 452 | -35 | -7.2% |\n| 2024 | Q1 | 430 | -79 | -15.5% |\n| 2023 | Q4 | 403 | -134 | -25.0% |\n| 2023 | Q3 | 414 | -151 | -26.7% |\nSee Qapitol Qa Services's complete headcount history, including quarterly breakdowns.\nGet the DataQapitol Qa Services Employee Count by Region (2026)\nSouth Asia accounts for the largest share of Qapitol Qa Services's global workforce with approximately 99% of total employees, followed by North America and Eastern Europe.\nQapitol Qa Services employees by region\n| Region | Employees | % of Total |\n|---|---|---|\n| South Asia | 376 | 98.5% |\n| North America | 4 | 0.9% |\n| Eastern Europe | 1 | 0.3% |\n| Northern Europe | 1 | 0.3% |\nDrill into city-level data, hiring trends by region, and historic geographic shifts.\nUnlock Geographic DataQapitol Qa Services Employee Count by Department (2026)\nQapitol Qa Services's employee groups are Sales and Marketing (41.2%), Engineering (36.3%), and Finance and Operations (22.5%).\nQapitol Qa Services employees by department\n| Department | Employees | % of Total |\n|---|---|---|\n| Sales and Marketing | 157 | 41.2% |\n| Engineering | 139 | 36.3% |\n| Finance and Operations | 86 | 22.5% |\nCompare Qapitol Qa Services's department mix to industry peers.\nSee Full DataQapitol Qa Services Employee Salary by Region (2026)\nQapitol Qa Services's average employee salary is $11,824 globally. Employees in North America receive the highest compensation, with median pay approximately 6.1x the global average. Pay is lowest in South Asia, at a median of $11,000.\nQapitol Qa Services median employee salary by region (USD)\n| Region | Median Salary |\n|---|---|\n| North America | $72,000 |\n| South Asia | $11,000 |\nUnlock salary by role, level, and city — and compare to Qapitol Qa Services's industry peers.\nUnlock Salary DataQapitol Qa Services Job Openings and Hiring Trends (2023-2026)\n- Qapitol Qa Services had 2 active job postings in 2026.\n- Qapitol Qa Services had 0 active job postings in 2025, a 100.0% decline (-10) from 2024.\n- Qapitol Qa Services had 10 active job postings in 2024, a 100.0% increase (+5) from 2023.\n- Qapitol Qa Services had 5 active job postings in 2023.\n- Hiring velocity in 2026: 0 new roles/month, down from 1 in 2025 and 9 in 2024.\nQapitol Qa Services's active job postings rose 200.0% in 2026 to 2, with new postings per month cooling from 8 in 2023 to 0 in 2026.\nTrack new postings per month, role-level demand, and hiring velocity vs. peers.\nUnlock Hiring DataQapitol Qa Services Employee Sentiment (2026)\nRevelio Labs tracks employee sentiment across Qapitol Qa Services's workforce based on public professional data. Overall sentiment is neutral and has improved year over year in 2026.\nOverall\nUnlock the full sentiment breakdown by department, tenure, and trend over time.\nUnlock SentimentSimilar Companies\nSimilar Information Technology Services Companies by Employee Count\nFrequently Asked Questions About Qapitol Qa Services\n- How fast is Qapitol Qa Services growing?\n- In 2026, Qapitol Qa Services's headcount shrank 6.8% to 382 employees, down from 410 in 2025.\n- See the full headcount history\n- Where are Qapitol Qa Services employees located?\n- Most Qapitol Qa Services employees are based in South Asia (98.5% of headcount), followed by North America and Eastern Europe.\n- Explore where the workforce is based\n- How many people work at Qapitol Qa Services in South Asia?\n- About 376 people work at Qapitol Qa Services in South Asia, its largest region.\n- See headcount by region\n- What is the average salary at Qapitol Qa Services?\n- The average employee salary at Qapitol Qa Services is approximately $11.8k per year.\n- Analyze the salary distribution\n- How many new job postings does Qapitol Qa Services open per year?\n- Through Q2 2026, Qapitol Qa Services opened 2 new job postings. In 2025, Qapitol Qa Services opened 17 new job postings — about 1 per month.\n- Track hiring trends by role\n- When was Qapitol Qa Services founded and where is it headquartered?\n- Qapitol Qa Services was founded in 2015 and is headquartered in Bengaluru, India.\n- Compare Qapitol Qa Services to industry peers\nSpeak with a workforce expert about Qapitol Qa Services.\nBook a DemoSee something that doesn't look right? Reach out and our team will review it.",
+        "source_type": "gap_search",
+        "retrieved_at": "2026-12-24T06:28:31+00:00"
+      },
+      {
+        "url": "https://rocketreach.co/qapitol-profile_b657c0d2cbb25d16",
+        "title": "Qapitol Information - RocketReach",
+        "text": "Qapitol Information - RocketReach\nQapitol is an IT Services and IT Consulting company located in IN with 344 employees. Find top employees, contact details and …",
+        "source_type": "gap_search",
+        "retrieved_at": "2026-12-24T06:28:32+00:00"
+      },
+      {
+        "url": "https://tracxn.com/d/companies/qapitol/__jObCvhawtMIMaIwaDIt_J-pKpzchq5a0kI2Qt6IyJrk",
+        "title": "Qapitol - 2026 Company Profile, Team, Competitors & Financials - Tracxn",
+        "text": "Qapitol - About the company\nQapitol is an unfunded company based in Bengaluru (India), founded in 2015 by Sridhar Krishna Mohan Panguluri and Kalyan Chakravarthy Chandrapu. It operates as a Provider of independent control layer software for enterprise artificial intelligence. Qapitol has not raised any funding yet. The company has 510 active competitors, including 61 funded and 16 that have exited. Its top competitors include companies like Enkrypt AI, Virtue AI and SSI.\nCompany Details\nProvider of independent control layer software for enterprise artificial intelligence. This technology monitors artificial intelligence systems to ensure accuracy, safety, and policy compliance. It evaluates system behavior, implements guardrails for autonomous agents, and generates audit-ready evidence for risk management. The software functions across applications, agents, and data retrieval layers to maintain operational accountability in production environments. By providing continuous visibility and verification, the system enables organizations to validate the performance and reliability of automated decision-making processes.\n- Website\n- www.qapitol.com/\n- Email ID\n- *****@qapitol.com\n- Phone Number\n- +91 **********, +44 **********\n- Registered Address\n- 5th Floor, No. 22, Gopalan Innovation mall, Bannerghata main Road, Sarakki Industrial Layout, 3rd Phase, J P Nagar, Bangalore, Bangalore South, Karnataka, India, 560078\nKey Metrics\nFounded Year\n2015\nLocation\nBengaluru, India\nStage\nUnfunded\nRanked\n80th among 510 active competitors\nEmployee Count\n346 as on Oct 31, 2026\nSimilar Companies\nLegal entities associated with Qapitol\nQapitol is associated with 2 legal entities given below:\nLegal Entity Name | Date of Incorporation | Revenue | Latest Employee Count | Reports |\n|---|---|---|---|---|\nQAPITOL QA SERVICES PVT. LTD CIN: 9992577 , United Kingdom, Deadpooled | Feb 07, 2016 | - | 1 (As on Mar 31, 2022) | |\nQAPITOL QA SERVICES PRIVATE LIMITED CIN: U72200KA2015PTC084343 , India, Active | Nov 24, 2015 | ₹10 - ₹50 Cr (As on Mar 31, 2025) | 237 (As on Apr 01, 2026) |\nSign up to download Qapitol's company profile\nQapitol's funding and investors\nQapitol has not raised any funding rounds yet.\nQapitol's founders and board of directors\nFounder? Claim ProfileThe founders of Qapitol are Sridhar Krishna Mohan Panguluri and Kalyan Chakravarthy Chandrapu.\nHere are the details of Qapitol's key team members:\n- Sridhar Krishna Mohan Panguluri: Co-Founder & MD of Qapitol. They serve on the board of 1 company.Contact Info: 1 email address\n- Kalyan Chakravarthy Chandrapu: Co-Founder & Chief Operating Officer of Qapitol. They serve on the board of 1 company.\nQapitol's Board of Directors\nQapitol's board has 2 active members. Sridhar Krishna Mohan Panguluri and Kalyan Chakravarthy Chandrapu are part of team.Here is the list of Qapitol's board of directors:\nName | Type | Representing | Status | Duration |\n|---|---|---|---|---|\n| Sridhar Krishna Mohan Panguluri | Team | - | Current | 10y 11m |\n| Kalyan Chakravarthy Chandrapu | Team | - | Current | 4y 7m |\nView details of Qapitol's Founder profiles and Board Members\nQapitol's employee count trend\nQapitol has 346 employees as of Oct 26. Here is Qapitol's employee count trend over the years:Uncover Qapitol's growth story! Sign up today!\nAccess Tracxn on any website\nInstall Tracxn ExtensionOur Google Chrome extension lets you view company details while browsing their websites\nQapitol's Competitors and alternates\nTop competitors of Qapitol include Enkrypt AI, Virtue AI and SSI. Here is the list of Top 10 competitors of Qapitol, ranked by Tracxn score:\nRank | Company Details | Short Description | Total Funding | Investors | Tracxn Score |\n|---|---|---|---|---|---|\n| 1st | Enkrypt AI 2022, Brighton (United States), Acquired | Provider of a platform for AI security and compliance solutions | $2.35M | 72/100 | |\n| 2nd | Virtue AI 2024, San Francisco (United States), Acquired | Provider of AI security and compliance platform | $30M | 64/100 | |\n| 3rd | SSI 2024, Palo Alto (United States), Series A | Platform offering security solutions for AI models | $3B | 64/100 | |\n| 4th | Protect AI 2022, Seattle (United States), Acquired | Provider of AI-based ML security solutions | $129M | 63/100 | |\n| 5th | Aurascape 2024, Santa Clara (United States), Series A | Provider of an AI-native security layer for enterprise AI application usage | $62.8M | 62/100 | |\n| 6th | NeuralTrust 2022, Barcelona (Spain), Seed | Platform for securing and scaling LLM applications and agents | $20M | 62/100 | |\n| 7th | Straiker Sunnyvale (United States), Series A | Provider of security software for monitoring and protecting autonomous agents | $85M | 62/100 | |\n| 8th | Cranium 2023, Short Hills (United States), Series B | Provider of AI governance platform for security, compliance, and trust | $52M | 61/100 | |\n| 9th | Operant AI 2020, San Francisco (United States), Series A | Developer of runtime security solutions for cloud, AI, and applications | $13.5M | 60/100 | |\n| 10th | Protecto 2021, San Jose (United States), Seed | Provider of AI data security and privacy guardrail solutions | $5M | 60/100 | |\n| 80th | Provider of independent control layer software for enterprise artificial intelligence | - | - | 29/100 |\nGet insights and benchmarks for competitors of 2M+ companies! Sign up today!\nLooking for more details on Qapitol's competitors? Click here to see the top ones\nQapitol's Investments and acquisitions\nQapitol has made no investments or acquisitions yet.\nReports related to Qapitol\nHere is the latest report on Qapitol's sector:\nNews related to Qapitol\n•\nQapitol QA Releases Q2 Update for its State of the Industry Report on Quality Engineering in Tech-funded Startups for FY24Businessnewsthisweek•Oct 01, 2024•Qapitol\n•\n•\nT-Hub and Qapitol QA Partner to Support Startups to Improve App QualityBW Businessworld•Aug 02, 2018•Qapitol, T-Hub\nGet curated news about company updates, funding rounds, M&A deals and others. Sign up today!\nAre you a Founder ?\nFAQs about Qapitol\nExplore our recently published companies\n- Ross Casting and Innovation - Sidney based, 1931 founded, Acquired company\n- Tracerent - Canada based, 2024 founded, Unfunded company\n- Octopus Property - United Kingdom based, Unfunded company\n- CITI Painting - United Kingdom based, Unfunded company\n- Evolvbt - Australia based, 2021 founded, Unfunded company\n- Tempenextwave - Unfunded company",
+        "source_type": "gap_search",
+        "retrieved_at": "2026-12-24T06:28:33+00:00"
+      }
+    ],
+    "limitations": [
+      "1 retrieved page(s) were dropped because they did not match the confirmed company.",
+      "8 retrieved page(s) were not sent to the model because they were low-value, duplicate, or too short.",
+      "Model enrichment was skipped: Could not connect to the local LLM. Start Ollama or LM Studio and confirm LLM_BASE_URL.",
+      "No named stakeholders were confirmed from the retrieved public sources."
+    ],
+    "offerings": [
+      {
+        "offering_id": "ai_compliance",
+        "name": "AI Regulatory Compliance & Governance",
+        "fit": "possible",
+        "reason": "Public sources mention 'ai risk', which matches a buying signal for this offering. This is not a confirmed need.",
+        "evidence": "ehaviour into something a risk owner can put their name to. AI risk doesn’t live in one box. We assure it across all three: the app people touch, t",
+        "source_url": "https://qapitol.ai",
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "CISO",
+          "Chief Risk Officer"
+        ]
+      },
+      {
+        "offering_id": "ai_evaluation",
+        "name": "AI Evaluation & Assurance",
+        "fit": "possible",
+        "reason": "Public sources mention 'copilot', which matches a buying signal for this offering. This is not a confirmed need.",
+        "evidence": "the control layer for enterprise AI App Assurance AI apps, copilots and user-facing experiences. Make sure what reaches your customers and staff b",
+        "source_url": "https://qapitol.ai",
+        "suggested_roles": [
+          "CTO",
+          "Chief AI Officer",
+          "Head of AI/ML",
+          "VP Engineering"
+        ]
+      },
+      {
+        "offering_id": "devrev_computer",
+        "name": "DevRev – Computer",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "Head of IT",
+          "Head of Enterprise Applications"
+        ]
+      },
+      {
+        "offering_id": "sdm",
+        "name": "Synthetic Data Management (SDM)",
+        "fit": "possible",
+        "reason": "Public sources mention 'synthetic data', which matches a buying signal for this offering. This is not a confirmed need.",
+        "evidence": "cket to Deliver Independent AI Assurance Driven by Advanced Synthetic Data The partnership lets Qapitol independently evaluate and sign off on enterprise",
+        "source_url": "https://qapitol.ai/news",
+        "suggested_roles": [
+          "CTO",
+          "VP Engineering",
+          "Head of QA",
+          "Head of Quality Engineering"
+        ]
+      },
+      {
+        "offering_id": "voice_ai",
+        "name": "Voice AI Evaluation",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "Head of Conversational AI",
+          "Head of Voice AI",
+          "Head of Contact Centre Technology",
+          "CTO"
+        ]
+      }
+    ],
+    "stakeholders": [],
+    "pitch": {
+      "observation": "Qapitol makes it visible, measurable, and accountable so enterprises can see what is running, fix what they cannot control, and produce the evidence required to sign off.",
+      "insight": "Qapitol Partners with GenRocket to Deliver Independent AI Assurance Driven by Advanced Synthetic Data",
+      "opportunity": "Public sources show activity related to AI Regulatory Compliance & Governance. This is a discovery lead, not a confirmed problem.",
+      "capability": "AI Regulatory Compliance & Governance",
+      "discovery_question": "How does Qapitol currently evaluate or control the work described in those public sources?",
+      "main_pitch": "Qapitol makes it visible, measurable, and accountable so enterprises can see what is running, fix what they cannot control, and produce the evidence required to sign off. Qapitol Partners with GenRocket to Deliver Independent AI Assurance Driven by Advanced Synthetic Data Public sources show activity related to AI Regulatory Compliance & Governance. This is a discovery lead, not a confirmed problem. That matters because outreach should stay tied to public evidence about Qapitol. Relevant capability to explore: AI Regulatory Compliance & Governance. How does Qapitol currently evaluate or control the work described in those public sources?",
+      "draft_only": true
+    },
+    "scores": {
+      "evidence_coverage": 100,
+      "offering_fit": 60,
+      "india_relevance": 100,
+      "stakeholder_coverage": 0,
+      "trigger_coverage": 66,
+      "account_priority": 75,
+      "weights": {
+        "evidence_coverage": 0.35,
+        "offering_fit": 0.3,
+        "india_relevance": 0.15,
+        "stakeholder_coverage": 0.1,
+        "trigger_coverage": 0.1
+      },
+      "notes": [
+        "Missing public evidence lowers coverage. It is not treated as a negative fit penalty.",
+        "Industry match alone does not increase offering fit.",
+        "Scores are computed in Python from retrieved evidence, not from model opinion."
+      ]
+    },
+    "outreach": {
+      "email_subject": "Qapitol: a short discovery conversation on AI Regulatory Compliance & Governance",
+      "email_body": "Hello the team, Qapitol makes it visible, measurable, and accountable so enterprises can see what is running, fix what they cannot control, and produce the evidence required to sign off. Public sources show activity related to AI Regulatory Compliance & Governance. This is a discovery lead, not a confirmed problem. Qapitol can discuss AI Regulatory Compliance & Governance using only the public evidence already collected. This note does not assume a confirmed problem. How does Qapitol currently evaluate or control the work described in those public sources? If useful, I can share a short discovery agenda. No materials will be sent unless you ask.",
+      "linkedin_message": "Hello the team. I reviewed public information about Qapitol. Qapitol makes it visible, measurable, and accountable so enterprises can see what is running, fix what they cannot control, and produce the evidence required to sign off. How does Qapitol currently evaluate or control the work described in those public sources? Open to a short discovery conversation?",
+      "cold_call_script": "Opener: I was reading public material about Qapitol. Qapitol makes it visible, measurable, and accountable so enterprises can see what is running, fix what they cannot control, and produce the evidence required to sign off. Qapitol Partners with GenRocket to Deliver Independent AI Assurance Driven by Advanced Synthetic Data Public sources show activity related to AI Regulatory Compliance & Governance. This is a discovery lead, not a confirmed problem. That matters because outreach should stay tied to public evidence about Qapitol. Relevant capability to explore: AI Regulatory Compliance & Governance. How does Qapitol currently evaluate or control the work described in those public sources? Value: AI Regulatory Compliance & Governance, limited to approved Qapitol descriptions. Question: How does Qapitol currently evaluate or control the work described in those public sources? CTA: Would a 20-minute discovery meeting be useful?",
+      "audience": "the team",
+      "draft_only": true
+    },
+    "agent_steps": [
+      {
+        "agent": "identity",
+        "task": "Identify the company and official website from public sources.",
+        "outcome": "Identified Qapitol at https://qapitol.ai."
+      },
+      {
+        "agent": "site_research",
+        "task": "Crawl the company site and collect public mentions.",
+        "outcome": "Retained 10 public source(s)."
+      },
+      {
+        "agent": "industry",
+        "task": "Classify industry from sources, then broaden search if nothing relevant is found.",
+        "outcome": "Classified industry as AI assurance and quality engineering."
+      },
+      {
+        "agent": "headcount",
+        "task": "Extract employee size from sources, then broaden search if nothing relevant is found.",
+        "outcome": "Broadened search and recorded employee strength as 382."
+      },
+      {
+        "agent": "deep_analysis",
+        "task": "Analyze the collected sources and extract source-backed intelligence.",
+        "outcome": "Extracted 10 finding(s) from 14 source(s)."
+      },
+      {
+        "agent": "qualification",
+        "task": "Qualify offerings, find stakeholders, score the account, and draft unsent outreach.",
+        "outcome": "3 offering(s) have possible fit; 0 named stakeholder(s) found. Priority score 75. Outreach is draft only."
+      }
+    ]
+  },
+  "error": null,
+  "performance": {
+    "started_at": "2026-12-24T06:28:03+00:00",
+    "completed_at": "2026-12-24T06:28:35+00:00",
+    "stages": {
+      "identity": {
+        "duration_ms": 1499
+      },
+      "site_research": {
+        "duration_ms": 17730
+      },
+      "industry": {
+        "duration_ms": 3
+      },
+      "headcount": {
+        "duration_ms": 10296
+      },
+      "deep_analysis": {
+        "duration_ms": 11
+      },
+      "qualification": {
+        "duration_ms": 2604
+      }
+    },
+    "pages_fetched": 15,
+    "sources_retained": 14,
+    "llm_calls": 1,
+    "total_duration_ms": 32185
+  }
+}

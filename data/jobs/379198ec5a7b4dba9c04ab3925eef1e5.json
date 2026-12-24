@@ -1,0 +1,19 @@
+{
+  "job_id": "379198ec5a7b4dba9c04ab3925eef1e5",
+  "status": "resolving",
+  "query": "qapitol ai",
+  "selected_website": null,
+  "message": "Identity agent: Identify the company and official website from public sources.",
+  "candidates": [],
+  "report": null,
+  "error": null,
+  "performance": {
+    "started_at": "2026-12-24T05:45:44+00:00",
+    "completed_at": null,
+    "stages": {},
+    "pages_fetched": 0,
+    "sources_retained": 0,
+    "llm_calls": 0,
+    "total_duration_ms": 0
+  }
+}

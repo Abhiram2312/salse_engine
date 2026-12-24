@@ -1,0 +1,46 @@
+{
+  "job_id": "c4760b29003a451bb6cdc6995195e97e",
+  "status": "needs_clarification",
+  "query": "HDFC Bank",
+  "selected_website": null,
+  "message": "Multiple companies matched this name. Select the correct website.",
+  "candidates": [
+    {
+      "name": "DPBoss.in — Fast Satta Matka Results & Free Matka 420 Tips",
+      "website": "https://mydpboss.in",
+      "snippet": "Welcome to DPBoss and MyDPBoss, the most trusted platform for Satta Matka results. Here players get the fastest updates on Kalyan …",
+      "source_url": "https://mydpboss.in/",
+      "score": 0.55
+    },
+    {
+      "name": "SATTA MATKA",
+      "website": "https://sattamatka.tips",
+      "snippet": "India's most complete Satta Matka platform — 50+ markets, 68+ chart records, active guessing forum and expert fix jodi tips. We also provide …",
+      "source_url": "https://sattamatka.tips/",
+      "score": 0.55
+    },
+    {
+      "name": "SATTA MATKA",
+      "website": "https://satta-matkaz.com",
+      "snippet": "6 hours ago · View Satta Matka result today live with Kalyan Matka, Milan Day/Night, Rajdhani and Main Bazar updates. Access matka …",
+      "source_url": "https://satta-matkaz.com/",
+      "score": 0.4
+    },
+    {
+      "name": "DPBOSS",
+      "website": "https://dpbossss.net",
+      "snippet": "DPBOSS.Service is your ultimate destination for everything related to the fascinating world of the Satta Matka. As the DPBOSS is a leading …",
+      "source_url": "https://dpbossss.net/",
+      "score": 0.4
+    },
+    {
+      "name": "DPBOSS",
+      "website": "https://sattakingnow.com",
+      "snippet": "2 hours ago · Today's DPBoss matka results as they are declared – Kalyan, Main Bazar, Milan, Rajdhani, Sridevi, Kalyani and more – with …",
+      "source_url": "https://sattakingnow.com/",
+      "score": 0.4
+    }
+  ],
+  "report": null,
+  "error": null
+}

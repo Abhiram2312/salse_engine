@@ -1,0 +1,11 @@
+{
+  "job_id": "c740b513931645c39ffc8e2ac28387a9",
+  "status": "cancelled",
+  "query": "cancel-test-company",
+  "selected_website": null,
+  "message": "Research cancelled.",
+  "candidates": [],
+  "report": null,
+  "error": null,
+  "performance": null
+}

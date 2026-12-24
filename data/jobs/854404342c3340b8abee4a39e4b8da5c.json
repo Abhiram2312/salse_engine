@@ -1,0 +1,38 @@
+{
+  "job_id": "854404342c3340b8abee4a39e4b8da5c",
+  "status": "needs_clarification",
+  "query": "purplle",
+  "selected_website": null,
+  "message": "Multiple companies matched this name. Select the correct website.",
+  "candidates": [
+    {
+      "name": "Purplle",
+      "website": "https://www.purplle.com",
+      "snippet": "Shop beauty and cosmetic products online at Purplle .com, offering makeup, skincare, hair care from top brands with free delivery and exciting discounts.",
+      "source_url": "https://www.purplle.com/",
+      "score": 0.92
+    },
+    {
+      "name": "Purplle",
+      "website": "https://purplle.infinityfreeapp.com",
+      "snippet": "Welcome Purplle is a pioneering beauty and cosmetics platform built for the modern Indian woman. Founded in 2012 by Manish Taneja and Rahul Dash, Purplle has grown from a Mumbai startup into India's 102nd unicorn — trusted by over 7 million customers across every pin code in the country. Our mission is simple: make beauty accessible to every Indian woman — regardless of where she lives ...",
+      "source_url": "https://purplle.infinityfreeapp.com/",
+      "score": 0.92
+    }
+  ],
+  "report": null,
+  "error": null,
+  "performance": {
+    "started_at": "2026-12-23T10:56:12+00:00",
+    "completed_at": "2026-12-23T10:56:19+00:00",
+    "stages": {
+      "identity_resolution": {
+        "duration_ms": 6482
+      }
+    },
+    "pages_fetched": 0,
+    "sources_retained": 0,
+    "llm_calls": 0,
+    "total_duration_ms": 6489
+  }
+}

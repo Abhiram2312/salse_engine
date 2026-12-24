@@ -1,0 +1,38 @@
+{
+  "job_id": "d63ef677785946178ea39c8c92056985",
+  "status": "needs_clarification",
+  "query": "purplle",
+  "selected_website": null,
+  "message": "Multiple companies matched this name. Select the correct website.",
+  "candidates": [
+    {
+      "name": "Purplle",
+      "website": "https://www.purplle.com",
+      "snippet": "Purplle is an online beauty and personal care shopping destination in India where you can buy skincare, makeup, haircare, …",
+      "source_url": "https://www.purplle.com/",
+      "score": 0.92
+    },
+    {
+      "name": "Purplle",
+      "website": "https://purplle.darwinbox.in",
+      "snippet": "Powered By © 2026 Darwinbox Digital Solutions Pvt Ltd. Cookie Policy Terms Of Use Privacy Policy",
+      "source_url": "https://purplle.darwinbox.in/",
+      "score": 0.92
+    }
+  ],
+  "report": null,
+  "error": null,
+  "performance": {
+    "started_at": "2026-12-24T06:35:06+00:00",
+    "completed_at": "2026-12-24T06:35:10+00:00",
+    "stages": {
+      "identity": {
+        "duration_ms": 4120
+      }
+    },
+    "pages_fetched": 0,
+    "sources_retained": 0,
+    "llm_calls": 0,
+    "total_duration_ms": 4125
+  }
+}

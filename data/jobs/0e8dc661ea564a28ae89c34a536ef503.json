@@ -1,0 +1,373 @@
+{
+  "job_id": "0e8dc661ea564a28ae89c34a536ef503",
+  "status": "completed",
+  "query": "https://qapitol.ai",
+  "selected_website": null,
+  "message": "Phase 1 research completed.",
+  "candidates": [],
+  "report": {
+    "company": {
+      "name": "AI Assurance: the control layer for enterprise AI",
+      "website": "https://qapitol.ai",
+      "input_query": "https://qapitol.ai",
+      "identity_source_url": "https://qapitol.ai",
+      "india_relevance": "India presence is supported by retrieved public sources."
+    },
+    "intelligence": {
+      "company_name": "AI Assurance: the control layer for enterprise AI",
+      "website": "https://qapitol.ai",
+      "headquarters": null,
+      "indian_locations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Gurugram"
+      ],
+      "industry": "AI assurance and quality engineering",
+      "sub_industry": null,
+      "business_model": null,
+      "products_services": [
+        "AI Evaluation & Red Teaming",
+        "AI evaluation and red teaming",
+        "Managed AI Assurance",
+        "Managed AI assurance",
+        "AI exposure snapshot",
+        "AI Compliance & Evidence",
+        "AI compliance and evidence",
+        "AI Exposure Assessment"
+      ],
+      "employee_strength": null,
+      "business_segments": [],
+      "customers_or_markets": [
+        "Enterprises",
+        "Regulated enterprises",
+        "BFSI",
+        "Fintech",
+        "Financial services"
+      ],
+      "technology_notes": [
+        "Public pages mention LLM systems.",
+        "Public pages mention RAG systems.",
+        "Public pages mention Kubernetes infrastructure.",
+        "Identifies all AI systems, workflows, and data flows across the enterprise",
+        "Evaluates behavior and risk",
+        "Implements control mechanisms",
+        "Produces sign-off-ready evidence"
+      ],
+      "ai_notes": [
+        "Public pages mention copilots.",
+        "Public pages mention LLM systems.",
+        "Public pages mention AI red teaming.",
+        "Public pages mention AI agents.",
+        "AI is non-deterministic; traditional QA was never built to manage this",
+        "Qapitol provides independent assurance for enterprise AI like a financial audit"
+      ],
+      "trigger_notes": [
+        "PartnershipJuly 16, 2026",
+        "Traditional approaches don’t work for modern AI systems"
+      ]
+    },
+    "findings": [
+      {
+        "claim": "Bengaluru is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/careers",
+        "observed_at": null,
+        "evidence": "SDE II - Data Engineer role in Bengaluru for people with 2-5 years of experience",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Hyderabad is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/contact",
+        "observed_at": null,
+        "evidence": "Dubai, UAE · Hyderabad, Bengaluru, Gurugram, India",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Gurugram is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/contact",
+        "observed_at": null,
+        "evidence": "Dubai, UAE · Hyderabad, Bengaluru, Gurugram, India",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "The company publishes AI Evaluation & Red Teaming.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/solutions/ai-evaluation-red-teaming",
+        "observed_at": null,
+        "evidence": "Break it\nbefore they do.\nQapitol evaluates LLMs, copilots, RAG systems, multimodal AI and agents for reliability, safety, accuracy and domain fit, then attacks them adversarially t",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe ai evaluation and red teaming.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/solutions/ai-evaluation-red-teaming",
+        "observed_at": null,
+        "evidence": "ai evaluation",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "The company publishes Managed AI Assurance.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/solutions/managed-ai-assurance",
+        "observed_at": null,
+        "evidence": "Your AI changes.\nSo does the\ncontrol.\nQapitol continuously monitors, evaluates and reports on your AI systems in production, so control keeps pace with systems that learn, drift an",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe the company in the ai assurance and quality engineering space.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai",
+        "observed_at": null,
+        "evidence": "AI Assurance: the control layer for enterprise AI",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages mention LLM systems.",
+        "category": "technology",
+        "source_url": "https://qapitol.ai/solutions/ai-evaluation-red-teaming",
+        "observed_at": null,
+        "evidence": "Qapitol evaluates LLMs, copilots, RAG systems, multimodal AI and agents for reliability, safety, accuracy and domain fit, then attacks them adversarially to surface the failure modes before your users, or a real attacker, find them",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages mention RAG systems.",
+        "category": "technology",
+        "source_url": "https://qapitol.ai/solutions/ai-evaluation-red-teaming",
+        "observed_at": null,
+        "evidence": "Qapitol evaluates LLMs, copilots, RAG systems, multimodal AI and agents for reliability, safety, accuracy and domain fit, then attacks them adversarially to surface the failure modes before your users, or a real attacker, find them",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages mention copilots.",
+        "category": "ai",
+        "source_url": "https://qapitol.ai",
+        "observed_at": null,
+        "evidence": "AI apps, copilots and user-facing experiences",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Qapitol has an India and UAE footprint, working with clients across both regions.",
+        "category": "profile",
+        "source_url": "https://qapitol.ai/careers",
+        "observed_at": null,
+        "evidence": "An India and UAE footprint, working with clients across both regions.",
+        "confidence": "high",
+        "kind": "fact"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://qapitol.ai",
+        "title": "AI Assurance: the control layer for enterprise AI",
+        "text": "App Assurance\nAI apps, copilots and user-facing experiences. Make sure what reaches your customers and staff behaves the way you promised: every response, every time.\n- Response accuracy & safety\n- Policy & brand alignment\n- Drift in production\nEnterprise AI now makes decisions across your apps, agents and data. Qapitol is the independent control layer that sees every one of those systems, evaluates them, controls what can’t be trusted alone, and produces the evidence to sign off: like a financial audit, for AI.\nIndependent AI assurance, like a financial audit, for AI.\nAI is non-deterministic. The same prompt can produce a different decision tomorrow, and traditional QA was never built to make that signable. Models, copilots and agents now act inside your business, calling tools, moving data, deciding on behalf of customers.\nA committee and a policy document can’t see any of it in motion. You can’t sign off on what you can’t see. And right now, most of it is invisible.\nThe control layer sits independently between your AI ambition and your operational risk. It runs without pause, seeing every system, evaluating it, controlling what can’t be trusted alone, and producing the evidence that makes AI signable.\nContinuous visibility into every AI system in production: what it is, what it touches, and how it behaves right now.\nEvery system is tested against the standards it has to meet: accuracy, safety, policy and intent.\nGuardrails, approvals and limits wrap the systems that can’t be trusted to act alone.\nThe proof that turns behaviour into something a risk owner can put their name to.\nAI risk doesn’t live in one box. We assure it across all three: the app people touch, the agent that acts, and the data underneath both.\nThe control layer never stops cycling through four motions. Together they keep AI accountable in production, not just at launch.\nContinuously test AI behaviour against the standards it has to meet (accuracy, safety, policy and intent) so you know how each system performs, not how it performed once.\nConstrain what AI is allowed to do. Put guardrails, approvals and limits around the systems that can’t be trusted to act on their own.\nProduce audit-ready evidence that each system did what it was supposed to: the proof that turns AI behaviour into something you can sign.\nWatch in production, because behaviour drifts. Assurance is a running capability, not a one-time certificate that ages the moment it’s issued.\nOne spine runs through everything we do. You enter at exposure, move into continuous control, and arrive at evidence a risk owner can sign.\nDiscover what you run.\nMap every AI system in your estate and surface what can’t yet be signed off. The entry point is the AI Exposure Snapshot.\nConstrain, evaluate, monitor.\nPut the control layer around your AI. Evaluate it against your standards and keep watching it continuously in production.\nMake AI signable.\nTurn behaviour into audit-ready evidence, so a Chief Risk Officer can put their name to it with confidence.\nA company doesn’t audit its own books. Its AI shouldn’t sign off on itself either.\nAssurance only carries weight when it’s independent of the team that built the system. That separation is exactly what makes a financial audit credible, and it’s what makes AI evidence credible too. Qapitol is that independent party for your AI.\nSee what you run and what can’t yet be signed off, in three steps. The fastest way to find out where your AI exposure actually sits.\nA short, structured intake about the AI systems you run: apps, agents and the data behind them.\nWe analyse where your exposure sits and what currently can’t be signed off, across all three dimensions.\nYou receive an exposure report across App, Agent and Data: the starting line for control and sign-off.\nEverything we build follows from these. They are why assurance has to be independent, operational and evidence-led.\nThe same prompt can decide differently tomorrow. Traditional QA was never built to make that signable.\nA policy document can’t stop a model from drifting. Real control is operational, in production, and continuous.\nVisibility is the precondition for accountability. If a system is invisible, no one can responsibly approve it.\nThe more an agent can do on its own, the more it matters that you can prove what it did.\nEvidence is what turns “we hope it’s fine” into “we signed off”. It’s the only thing a risk owner can stand behind.\nA few of the engagements behind the control layer: real outcomes, in our clients’ own words.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:41:08+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/solutions/ai-evaluation-red-teaming",
+        "title": "AI Evaluation & Red Teaming: evaluate AI before users do | Qapitol",
+        "text": "Break it\nbefore they do.\nQapitol evaluates LLMs, copilots, RAG systems, multimodal AI and agents for reliability, safety, accuracy and domain fit, then attacks them adversarially to surface the failure modes before your users, or a real attacker, find them.\nThe gap\nWhy off-the-shelf evals aren’t enough\nThere are open eval tools for the generic failure modes: toxicity, basic hallucination, a standard jailbreak set. They’re necessary. They’re also where everyone starts and where most stop.\nThe evaluations that decide whether a system is signable are the domain-specific ones: does this system give correct answers for your use case, under your edge cases, against your definition of right? A generic benchmark can’t tell you that. It tells you the model is broadly capable, not that your system is safe to ship.\nThe scope\nWhat we evaluate\nFour layers, from the systems we cover to the behaviours we re-check every time they change:\nFind out how your AI fails before your users do.\nThe method\nRubrics, scoring + human review\nEvaluation that holds up combines automated checks, LLM-as-judge where it’s reliable, and human review where it isn’t. Qapitol builds the scoring rubrics with your domain experts, runs them repeatably, and keeps the human in the loop on the calls that matter.\nThe attack\nRed teaming\nSeparately from “does it work,” red teaming asks “how do we break it”: adversarial prompts, injection attempts, edge cases designed to surface unsafe behaviour before a real user or a real attacker finds it.\nWhere it fits\nStandalone, or the evaluation layer in a Sign-Off Program\nSold standalone for teams that know they need evals, or as the evaluation layer inside a Sign-Off Program. Either way, evaluation feeds sign-off: it’s the evidence that a system behaves correctly.\nPricing: Evaluation and red-teaming engagements are scoped to your systems, use cases and risk profile contact us for a quote.\nFind out how your AI fails, before your users do.\nStart with the Exposure Snapshot, or bring us the system you need evaluated and red teamed.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:41:09+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/solutions/managed-ai-assurance",
+        "title": "Managed AI Assurance: keep control as AI scales | Qapitol",
+        "text": "Your AI changes.\nSo does the\ncontrol.\nQapitol continuously monitors, evaluates and reports on your AI systems in production, so control keeps pace with systems that learn, drift and change. Assurance that never sleeps, run as a managed service.\nYou can sign off today and be wrong next month.\nAI systems don’t hold still. Models drift. Prompts change. Agents start calling new tools. The data underneath shifts. A system that passed every check at release can degrade quietly until the first time anyone notices is when a customer or a regulator does.\nOne-time testing answers “is this safe to ship?” It cannot answer “is this still safe?”, and for systems that act in production, the second question is the one that ends careers.\nManaged AI Assurance keeps the sign-off live.\nContinuous evaluation\nthe behaviours you validated at release, re-checked on a cadence\nDrift monitoring\nalerts when model or data behaviour moves off baseline\nAgent workflow assurance\nongoing checks on tool use, escalation and overrides\nException + breach detection\nunsafe outputs and policy violations surfaced as they happen\nEvidence refresh\nthe audit trail stays current, not frozen at launch\nA loop that runs, not a project that ends.\nThis runs as a managed service on a monthly or quarterly cadence, not a project that ends. Qapitol operates the assurance loop, you get the control posture, with on-demand access to expertise when something needs a human call.\nRelease gates, re-certification checkpoints, and executive reporting are built into the rhythm.\nEvery cycle produces what the coalition needs.\nA control dashboard showing current posture across all assured systems\nQuarterly board / risk-committee reporting\nCompliance evidence kept current for audit and customer assurance\nPeriodic re-certification of systems against their sign-off criteria\nThis is delivered using a combination of Qapitol IP and partner platforms for evaluation, monitoring and compliance. You don’t buy tools. You get a control posture that holds as your AI changes.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:41:10+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/about",
+        "title": "About: The control layer for enterprise AI | Qapitol",
+        "text": "See what’s running\nWe identify all AI systems, workflows, and data flows.\nAI is moving faster than control. Qapitol makes it visible, measurable, and accountable so enterprises can see what is running, fix what they cannot control, and produce the evidence required to sign off.\nIt runs across the enterprise: the apps people touch, the workflows that move work, the engines that decide. Qapitol exists to bring all of it under control: discover the systems, evaluate behaviour and risk, implement control mechanisms, produce sign-off-ready evidence, and keep watching in production.\nMost organisations cannot answer\nIt’s happening now\nTraditional approaches don’t work\nTest scripts assume a fixed answer. AI doesn’t give one.\nPolicy on paper doesn’t constrain a model in production.\nYou cannot show what was never captured.\nA new category of enterprise risk\nAI systems that cannot be signed off.\nWe identify all AI systems, workflows, and data flows.\nWe implement validation, monitoring, and governance across systems.\nWe create evidence for approval, audit, and regulatory readiness.\nWe continuously monitor, evaluate, and improve AI systems in production.\nEvery system ends up in one of two states\nThree dimensions of assurance, working together, across the app people touch, the agent that acts, and the data underneath both.\nTest and evaluate AI-powered applications, copilots, and user-facing experiences.\nValidate autonomous agents, tool calls, and multi-step workflows in production.\nGovern the data, retrieval, and evaluation layers your AI depends on.\nPowered by\nThe technology matters, but the outcome is what counts. You don’t buy tools. You gain control.\nThis model moves enterprises from\nEverything we build follows from these. They are why assurance has to be independent, operational and evidence-led.\nThe same prompt can decide differently tomorrow. Traditional QA was never built to make that signable.\nA policy document can’t stop a model from drifting. Real control is operational, in production, and continuous.\nVisibility is the precondition for accountability. If a system is invisible, no one can responsibly approve it.\nThe more an agent can do on its own, the more it matters that you can prove what it did.\nEvidence is what turns “we hope it’s fine” into “we signed off”: the only thing a risk owner can stand behind.\nA company doesn’t audit its own books. Its AI shouldn’t sign off on itself either.\nAssurance only carries weight when it’s independent of the team that built the system. That separation is exactly what makes a financial audit credible, and it’s what makes AI evidence credible too. Qapitol is that independent party for your AI.\nDeep expertise in testing, validation, and reliability.\nEvaluation, agentic workflows, and AI-specific assurance models.\nA scalable approach to delivering control, not just advice.\nWe’ve worked with high-growth startups, regulated enterprises, and global organisations operating at scale, across industries where control matters.\nSelected clients\nTo become the control layer for enterprise AI.\nA world where\nTo make AI systems visible, measurable, and accountable.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:41:10+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/careers",
+        "title": "Careers: Build the control layer for enterprise AI | Qapitol",
+        "text": "Own the outcome\nYou’re responsible for a result a client can stand behind to a board or regulator, not a task list.\nWe don’t hand clients a deck and leave. We own the outcome, run the cadence, and stay accountable for the sign-off. The culture inside reflects that.\nWhere we are\nAn India and UAE footprint, working with clients across both regions.\nWe don’t maintain a long list of open roles. We hire when we meet someone who fits the problem. These are the disciplines the work draws on most.\nTesting, validation, and release-gate discipline: people who know what “safe to ship” really takes, now applied to systems that don’t give a fixed answer.\nEvaluation, red-teaming, agentic-workflow assurance, and monitoring for drift and unsafe behaviour in production.\nTranslating regulatory duty into evidence an auditor, regulator, or board will accept, across BFSI, fintech, and beyond.\nBuilding and integrating the systems that make assurance repeatable, the control layer behind the service.\nSDE II - Data Engineer role in Bengaluru for people with 2-5 years of experience.\nQA Automation Engineer: Manual & Automation role in Bengaluru for people with 5-7 years of experience.\nSDE II role in Bengaluru for people with 2-7 years of experience.\nYou embed with clients and make software, including AI, work in their real systems. You own the gap between a solution and a working outcome, and you carry what you learn back to the core team.\nYou keep production up, deployable and observable - designing the pipelines, the Kubernetes infrastructure and the monitoring that let engineering teams ship without fear.\nYou test the whole system end to end - web, API, database and the AI features sitting on top of it - and you catch what breaks before a client does.\nYou build the automation that lets a team ship with confidence instead of crossing their fingers - across web, API and mobile, in one coherent framework.\nYou own quality across conversational AI systems, dialogue models, LLM-backed integrations and end-to-end flows. Your work is what makes intent recognition trustworthy and multi-turn behaviour predictable in production.\nYou own a feature end to end - from the Java service that implements the business logic to the React/Angular screen a user actually clicks through.\nDon’t see your role? Write to careers@qapitol.ai and tell us what you’d own. Strong unsolicited notes get read.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:41:11+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/contact",
+        "title": "Contact Us: Book a Demo | Qapitol",
+        "text": "Free · self-serve\nRun your AI Exposure Assessment\nPrefer to start on your own? See where your AI systems stand, in minutes, before you talk to anyone.\nFree · self-serve\nPrefer to start on your own? See where your AI systems stand, in minutes, before you talk to anyone.\nOffices\nDubai, UAE · Hyderabad, Bengaluru, Gurugram, India",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:41:12+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/news",
+        "title": "Newsroom | Qapitol",
+        "text": "PartnershipJuly 16, 2026\nQapitol Partners with GenRocket to Deliver Independent AI Assurance Driven by Advanced Synthetic Data\nThe partnership lets Qapitol independently evaluate and sign off on enterprise AI systems using GenRocket's governed synthetic data, so regulated institutions can produce audit-ready evidence without a single production record ever leaving their environment.\nwith GenRocket",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:41:13+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/solutions/ai-compliance-evidence",
+        "title": "AI Compliance & Evidence: turn governance into audit-ready proof | Qapitol",
+        "text": "Policies don’t\npass audits.\nEvidence does.\nQapitol converts AI policies and obligations into system-level controls, verification, and audit-ready evidence: proof, in a form someone outside the building will accept.\nGovernance stays on paper.\nMost AI governance lives in documents: a policy, a committee, a risk register, a set of principles. It describes what should be true. It rarely proves what is true.\nWhen a regulator asks how an automated decision was made, or an auditor asks for the controls on a production system, a policy document is not evidence. The gap between “we have a governance framework” and “here is proof the control was applied to this system on this decision” is exactly where AI compliance fails.\nPolicy-to-system mapping\nQapitol connects each obligation to the system it governs: which policy applies to which AI system, which control implements it, and where the evidence that the control works actually lives. Governance stops being a parallel paper exercise and becomes a property of the running system.\n- ObligationA policy or regulatory requirement\n- AI systemThe app, agent or model it governs\n- ControlWhat implements the obligation\n- EvidenceWhere proof the control works lives\nControl evidence, built for audit\nControl validation\nConfirm the controls a policy requires are actually in place and effective.\nEvidence collection\nThe traces, logs, eval results and attestations an auditor accepts.\nRisk classification\nSystems mapped to their regulatory exposure (EU AI Act, sector rules).\nSign-off packs\nThe assembled proof a leader signs and a regulator reviews.\nOne artefact: proof someone outside will accept\nSold standalone for teams facing an audit or a regulatory deadline, or as the evidence layer of a Sign-Off Program. The output is the same artefact: proof, in a form someone outside the building will accept.\n- Standalone: when you are facing an audit or a regulatory deadline.\n- As the evidence layer of a Sign-Off Program.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:41:14+00:00"
+      },
+      {
+        "url": "https://qapitol.ai/",
+        "title": "AI Assurance: the control layer for enterprise AI",
+        "text": "App Assurance\nAI apps, copilots and user-facing experiences. Make sure what reaches your customers and staff behaves the way you promised: every response, every time.\n- Response accuracy & safety\n- Policy & brand alignment\n- Drift in production\nEnterprise AI now makes decisions across your apps, agents and data. Qapitol is the independent control layer that sees every one of those systems, evaluates them, controls what can’t be trusted alone, and produces the evidence to sign off: like a financial audit, for AI.\nIndependent AI assurance, like a financial audit, for AI.\nAI is non-deterministic. The same prompt can produce a different decision tomorrow, and traditional QA was never built to make that signable. Models, copilots and agents now act inside your business, calling tools, moving data, deciding on behalf of customers.\nA committee and a policy document can’t see any of it in motion. You can’t sign off on what you can’t see. And right now, most of it is invisible.\nThe control layer sits independently between your AI ambition and your operational risk. It runs without pause, seeing every system, evaluating it, controlling what can’t be trusted alone, and producing the evidence that makes AI signable.\nContinuous visibility into every AI system in production: what it is, what it touches, and how it behaves right now.\nEvery system is tested against the standards it has to meet: accuracy, safety, policy and intent.\nGuardrails, approvals and limits wrap the systems that can’t be trusted to act alone.\nThe proof that turns behaviour into something a risk owner can put their name to.\nAI risk doesn’t live in one box. We assure it across all three: the app people touch, the agent that acts, and the data underneath both.\nThe control layer never stops cycling through four motions. Together they keep AI accountable in production, not just at launch.\nContinuously test AI behaviour against the standards it has to meet (accuracy, safety, policy and intent) so you know how each system performs, not how it performed once.\nConstrain what AI is allowed to do. Put guardrails, approvals and limits around the systems that can’t be trusted to act on their own.\nProduce audit-ready evidence that each system did what it was supposed to: the proof that turns AI behaviour into something you can sign.\nWatch in production, because behaviour drifts. Assurance is a running capability, not a one-time certificate that ages the moment it’s issued.\nOne spine runs through everything we do. You enter at exposure, move into continuous control, and arrive at evidence a risk owner can sign.\nDiscover what you run.\nMap every AI system in your estate and surface what can’t yet be signed off. The entry point is the AI Exposure Snapshot.\nConstrain, evaluate, monitor.\nPut the control layer around your AI. Evaluate it against your standards and keep watching it continuously in production.\nMake AI signable.\nTurn behaviour into audit-ready evidence, so a Chief Risk Officer can put their name to it with confidence.\nA company doesn’t audit its own books. Its AI shouldn’t sign off on itself either.\nAssurance only carries weight when it’s independent of the team that built the system. That separation is exactly what makes a financial audit credible, and it’s what makes AI evidence credible too. Qapitol is that independent party for your AI.\nSee what you run and what can’t yet be signed off, in three steps. The fastest way to find out where your AI exposure actually sits.\nA short, structured intake about the AI systems you run: apps, agents and the data behind them.\nWe analyse where your exposure sits and what currently can’t be signed off, across all three dimensions.\nYou receive an exposure report across App, Agent and Data: the starting line for control and sign-off.\nEverything we build follows from these. They are why assurance has to be independent, operational and evidence-led.\nThe same prompt can decide differently tomorrow. Traditional QA was never built to make that signable.\nA policy document can’t stop a model from drifting. Real control is operational, in production, and continuous.\nVisibility is the precondition for accountability. If a system is invisible, no one can responsibly approve it.\nThe more an agent can do on its own, the more it matters that you can prove what it did.\nEvidence is what turns “we hope it’s fine” into “we signed off”. It’s the only thing a risk owner can stand behind.\nA few of the engagements behind the control layer: real outcomes, in our clients’ own words.",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:41:16+00:00"
+      },
+      {
+        "url": "https://www.aramgrc.com/blog/ai-assurance-framework",
+        "title": "A Third-Party AI Assurance Framework for Enterprises (US & India) | AramGRC",
+        "text": "After enough of these engagements, you start to see the same shape in every one. An enterprise wants to adopt AI, or sell it, and everyone agrees it has to be “trustworthy” — but nobody can say exactly what that means or how you’d prove it. So trust gets handled ad hoc: a scan here, a policy doc there, a nervous email to legal. It works right up until a regulator or a big customer asks, “show me,” and there’s nothing solid to show.\nI’m Anand, one of the co-founders of AramGRC. Over dozens of assurance projects across the US and India, we’ve distilled what actually works into a single framework — a repeatable way to build, and prove, trust in AI. This is that framework, laid out end to end, with links to the deeper guides on each piece.\nWhy trust in AI needs a framework\nTrust doesn’t scale on good intentions. If every AI system is governed differently and every customer question is answered from scratch, you’ll always be one tough procurement review away from a stalled deal. A framework turns trust into something repeatable: the same layers, the same evidence, every time — so you can answer “is this AI safe and compliant?” the same confident way for the tenth system as for the first.\nKey takeaway\nTrustworthy AI isn’t a feeling or a slogan — it’s a stack of evidence. A framework is how you produce that evidence on demand.\nThe AramGRC third-party AI assurance framework\nWe think of assurance in five layers. Each answers a different question a buyer, board or regulator will ask, and each builds on the one before.\n| Layer | The question it answers | What it produces |\n| 1. Inventory & classification | What AI do we have, and how risky is each system? | An AI inventory with risk tiers |\n| 2. Governance | Do we manage AI responsibly and repeatably? | An ISO/IEC 42001 management system |\n| 3. Regulatory conformance | Do we meet the laws that apply to us? | EU AI Act, DPDP and NIST alignment |\n| 4. Technical assurance | Does the AI actually hold up under attack? | Red-team, security and bias testing |\n| 5. Independent reporting | Can we prove all of the above to outsiders? | A report buyers and regulators trust |\nLayer 1 — Inventory and classification\nYou can’t govern what you can’t see. Start with an inventory of every AI system, model and dataset, and classify each by risk. This is what makes everything else tractable — and it’s the first thing a serious AI audit checks.\nLayer 2 — Governance\nOn top of the inventory sits a management system: policies, roles, risk and impact assessments, human oversight, and lifecycle controls. The global standard for this is ISO/IEC 42001, and independent certification is what turns “we govern AI well” into something a buyer will believe — as I explain in ISO/IEC 42001 assurance.\nLayer 3 — Regulatory conformance\nNext, map your AI to the laws that apply. For European exposure that means the EU AI Act conformity assessment; in India it means the DPDP Act and MeitY guidance, which I cover in AI assurance for Indian AI companies; and the NIST AI RMF is the common reference in the US. The point is to know which rules bind each system, and to hold the evidence.\nLayer 4 — Technical assurance\nGovernance proves you manage AI well; it doesn’t prove a model won’t be jailbroken. That’s what testing is for. Independent AI red teaming — and for language models specifically, LLM red teaming — stresses the system the way a real adversary would. It’s worth understanding how this differs from a pen test or an audit, which I break down in AI penetration testing vs red teaming vs audit.\nLayer 5 — Independent reporting\nFinally, the evidence has to travel. Every layer produces documentation, but it only becomes assurance when an independent party attests to it in a report a customer’s risk committee or a regulator can rely on. Why independence is non-negotiable is the subject of third-party AI assurance — and if you’re choosing who does the testing, how to choose an AI red teaming partner is the checklist to use.\nKey takeaway\nGovernance without testing is paperwork; testing without governance is a stunt; neither is assurance until an independent report ties them together.\nHow the framework works across the US and India\nThe five layers are universal, but the regulatory layer flexes by geography. A company selling in both markets runs one governance system and one testing programme, then maps the evidence to each regime:\n- United States — the NIST AI RMF as the common language, plus sector and state rules.\n- European Union — EU AI Act obligations for your risk tier (relevant to anyone with EU users).\n- India — the DPDP Act and MeitY guidelines, with ISO/IEC 42001 increasingly expected.\nBuild the stack once; present the slice each customer or regulator asks for. That’s the efficiency the framework buys you.\nApplying the framework: where to start\n- Start with Layer 1 — get the inventory and risk classification done. It’s fast and it unlocks everything else.\n- Fix the highest-risk systems first — don’t boil the ocean.\n- Stand up governance (Layer 2) toward ISO/IEC 42001 in parallel.\n- Bring in independent testing (Layer 4) before your first big enterprise deal or high-stakes launch.\n- Produce the report (Layer 5) proactively, so the security questionnaire is a formality, not a fire drill.\nCommon mistakes I see\n- Buying a tool and calling it assurance. Tools are Layer 4 inputs, not the whole stack.\n- Governance with no testing. A beautiful policy binder that’s never been stress-tested.\n- Testing with no independence. Your own team, your own tools, a green dashboard nobody external will trust.\n- Waiting for a deadline or a deal to start. The evidence takes longer to build than the paperwork suggests.\nHow we help at AramGRC\nAramGRC is built to run this framework end to end for AI companies in India and the US: AI inventory and classification, ISO/IEC 42001 governance, EU AI Act and DPDP conformance, independent AI red teaming, and the assurance report your customers and regulators actually trust. You get one partner across all five layers, and one coherent body of evidence instead of a drawer full of disconnected PDFs.\nReady to make your AI provably trustworthy?\nWe’ll run the full assurance framework — inventory, governance, conformance, red teaming and independent reporting — and give you evidence your customers and regulators trust. For enterprises in the US and India.\nTalk to the AramGRC team\nFrequently asked questions\nWhat is an AI assurance framework?\nAn AI assurance framework is a repeatable structure for building and proving trust in AI. A practical one has five layers: inventory and risk classification, governance (ISO/IEC 42001), regulatory conformance (EU AI Act, DPDP, NIST), technical assurance (red teaming and security testing), and independent reporting — each producing evidence a buyer or regulator can rely on.\nHow do you build trust in AI at enterprise scale?\nBy turning trust into evidence: inventory and classify your AI, govern it with a management system, map it to the regulations that apply, test it independently with red teaming, and capture it all in an independent report. A framework makes this repeatable across every system rather than ad hoc.\nWhat’s the difference between AI governance and AI assurance?\nAI governance is how you manage AI responsibly inside your organisation; AI assurance is the independent evidence that proves it to outsiders. Governance is a layer of the assurance framework; assurance is the trust the whole stack produces.\nDoes the same framework work for both the US and India?\nYes. The layers are universal; only the regulatory layer changes — NIST AI RMF in the US, the EU AI Act for European exposure, and the DPDP Act and MeitY guidance in India. You build the governance and testing once and map the evidence to each regime.\nWhere should an enterprise start?\nStart with an AI inventory and risk classification — it’s quick and unlocks everything else — then fix the highest-risk systems, stand up ISO/IEC 42001 governance in parallel, and bring in independent testing before your first major deal or high-stakes launch.\nAbout the author\nAnand — Co-founder, AramGRC. AramGRC is an independent, India-first AI assurance partner. We help AI companies in India and the US build trust in AI end to end — inventory and governance, EU AI Act, ISO/IEC 42001 and DPDP conformance, and independent AI red teaming and assurance reporting.",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:41:19+00:00"
+      },
+      {
+        "url": "https://www.disseqt.ai/guides/assurance-layer",
+        "title": "The AI Assurance Layer for Enterprise AI",
+        "text": "disseqt\nAuthor\n12 min read\nEnterprise Guide\n10 June 2026\nLast Updated on\nWhat is the AI assurance layer?\nThe AI assurance layer is the part of the enterprise AI stack that decides whether an AI system is fit to ship, controls what it is allowed to do once live, and produces the evidence that proves it was governed.\nIt does three things. It tests AI systems against an adversarial envelope before deployment. It enforces policy on every output and every agent decision at runtime. It assembles tamper-evident records that an internal risk committee or an external regulator will accept as proof of control.\nPut plainly: the assurance layer is where an enterprise establishes that its AI does what it should, does not do what it should not, and can prove both on demand.\nWhy it sits between the application layer and the governance function\nPicture the enterprise AI stack as horizontal layers.\nAt the bottom sits the model and inference layer. Foundation models, fine-tuned variants, retrieval systems, vector stores, agent frameworks, and the gateway routing traffic between them.\nAbove that sits the application layer. The chatbots, copilots, underwriting assistants, chargeback agents, and customer-facing tools your teams actually build and ship. This is where AI meets the business and the customer.\nAbove the application layer sits the AI assurance layer. This is where Disseqt lives. It reads what the application is doing, tests it against policy before and after release, enforces guardrails in the live path, and turns all of that into audit-ready evidence.\nAbove assurance sits the enterprise governance function. The chief risk officer, the model risk team, internal audit, the board AI committee. They set the rules and own the institutional decisions.\nThe assurance layer is the connective tissue between the two. The governance function defines what good looks like in policy. The application layer produces real AI behaviour. The assurance layer is the only place those two meet, where intent becomes enforcement and behaviour becomes evidence. Without it, policy lives in a slide deck and behaviour goes unchecked.\nWhy it is a distinct layer, not a feature of GRC\nLegacy GRC platforms were built to manage human and process risk. Questionnaires, control libraries, attestation workflows, audit calendars. They are good at recording that a control exists and that someone signed off on it.\nAI does not behave like a process you attest to once a quarter. A model drifts. An agent acts autonomously and takes a path nobody scripted. A new jailbreak technique ships and yesterday's safe system is today's exposure. A GRC platform can hold a policy document about all of this. It cannot test the model, sit in the runtime path, or stop a non-compliant output before it reaches a customer.\nThat gap is what we call PowerPoint Governance: policy that lives in a slide deck rather than in the system enforcing it.\nThe assurance layer is technical, not documentary. It runs adversarial tests against the live model. It validates every output inline. It enforces policy on every agent decision as it happens. GRC sits above assurance and consumes its evidence. It does not replace it. An enterprise needs both, but they are different layers doing different jobs.\nWhy it is a distinct layer, not a feature of observability\nObservability tools capture telemetry from AI in production. Traces, latency, token usage, prompt and response payloads, agent tool calls, drift signals. They tell you what your AI did. Vendors here include Fiddler AI and the broader observability category, and the work they do is essential infrastructure.\nBut observability watches. It does not decide, enforce, or prove. It will show you that an agent took an action. It will not stop the action because it breaks policy, and it will not hand a regulator the evidence that your controls were operating.\nThe assurance layer reads the same production behaviour observability captures, then does the three things observability does not: applies policy, enforces it in the live path, and produces regulator-accepted evidence. We go deeper on this distinction on AI governance vs AI observability. Observability sits below assurance in the stack. The two reinforce each other. Neither is a substitute for the other.\nThe unified assurance layer: one platform, three pillars\nThe market response to AI risk has been a pile of point tools. One vendor for red-teaming. One for guardrails. One for monitoring. One for compliance mapping. Each solves a slice. None of them join up, and the seams between them are where risk and audit gaps live.\nDisseqt is the only unified AI assurance platform covering testing, monitoring, policy, audit, and compliance in one place. Buyers do not have to choose between observability and governance, or stitch six tools into something that resembles an assurance layer. The layer is the product.\nThe three pillars are the AI Assurance Lifecycle, and AI moves through them in order.\nTest and Detect\nBefore anything ships, Test and Detect runs your AI against an adversarial envelope. Sixty-five ML-based validators across four families (base, RAG, agentic, MCP), 84 jailbreak techniques including single and multi-turn attacks, a Live Vulnerability Database that updates as new exploits appear, guided testing agents, reusable prompt packs, and cross-LLM benchmarking. Model-agnostic, so it works with any model, custom or on-prem. The principle is simple: find it in private, before someone finds it in public.\nProtect and Enforce\nOnce live, Protect and Enforce holds the line in real time. Runtime guardrails on every output, policy enforcement on every agent decision, per-span input validation on the prompt path, toxicity scoring on live conversations, topic-adherence drift detection, explainability, and configurable agentic observability. This is the difference between governing your agents and Agentic Theatre, an agent that looks governed while quietly doing something else.\nProve and Comply\nProve and Comply turns all of it into evidence. Tamper-evident audit trails, compliance dashboards, and mapping to the EU AI Act (Article 9, Article 72, high-risk focus), the FCA, the SEC, and ISO/IEC 42001. Enterprise auditability is built in: SOC 2, SSO and SCIM, RBAC.\nWhy an ML-based assurance layer matters\nThe reason an assurance layer can run continuously, at scale, in the live path comes down to how the testing works.\nDisseqt validates with ML-based validators, not LLM-as-judge. That choice cuts the cost of validation to a level that makes continuous, large-scale, real-time checking viable: around 99% less water, around 98% less CO2, and sub-50ms inline latency.\nAn assurance layer that adds half a second to every call, or burns a model invocation to check another model's output, does not survive contact with production. One that validates inline in under 50 milliseconds does. That is what lets assurance run on every output rather than a sampled few.\nWho the assurance layer is for\nThis is for the teams shipping AI into regulated, high-stakes environments and the people accountable for it.\nEnterprise IT and engineering teams in the FTSE 1000 and Fortune 500 who need to deploy AI faster without inheriting unbounded risk. Financial services risk and compliance leads under FCA and SEC scrutiny who need evidence, not assurances. Heads of AI governance and chief risk officers who own the institutional answer when the board or the regulator asks who is watching the AI.\nIt is also for the global systems integrators and IT consulting partners standing up enterprise AI programmes who need an assurance layer their clients can audit.\nIf AI governance is the discipline, the assurance layer is where the discipline becomes operational. The hub view of that discipline lives on AI governance.\nFrequently Asked Questions\nWhat is the AI assurance layer?\nThe AI assurance layer is the part of the enterprise AI stack that tests AI before deployment, enforces policy on AI behaviour at runtime, and produces the audit-ready evidence regulators accept. It sits between the application layer and the enterprise governance function.\nHow is the AI assurance layer different from GRC?\nGRC platforms record that controls and attestations exist. The assurance layer is technical, not documentary. It tests the live model, validates outputs inline, and enforces policy on agent decisions as they happen. GRC consumes the evidence the assurance layer produces; it does not replace it.\nHow is the AI assurance layer different from observability?\nObservability tells you what your AI did. The assurance layer decides what your AI is allowed to do, enforces that in the live path, and proves it to regulators. Observability watches. Assurance decides, enforces, and proves. The two are complementary layers, not substitutes.\nWhere does the assurance layer sit in the AI stack?\nModel and inference at the bottom, the application layer above that, the AI assurance layer above the application layer, and the enterprise governance function at the top. The assurance layer is the connective tissue between application behaviour and governance policy.\nWhat does Disseqt's AI assurance layer cover?\nDisseqt is the only unified AI assurance platform covering testing, monitoring, policy, audit, and compliance in one place, organised as three pillars: Test and Detect, Protect and Enforce, and Prove and Comply.",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:41:20+00:00"
+      },
+      {
+        "url": "https://arxiv.org/html/2605.23459",
+        "title": "AI Assurance: A Comprehensive Testing Strategyfor Enterprise AI Systems",
+        "text": "AI Assurance: A Comprehensive Testing Strategy\nfor Enterprise AI Systems\nAbstract\nEnterprise AI systems, built on large language models, retrieval pipelines and autonomous agents, introduce a class of risks that traditional software quality assurance was never designed to address. These systems are probabilistic, context-sensitive and emergent: they cannot be verified to be correct in the classical sense, but only evaluated with increasing confidence. This paper presents a comprehensive assurance strategy for enterprise AI systems built around three key principles: first, that AI testing should focus on continuous risk reduction rather than strict correctness verification; second, that evaluation must be treated as a core engineering discipline alongside development; and third, that failures in AI assurance can lead to organizational impacts that are fundamentally different from those seen in traditional deterministic software systems. We introduce a structured AI Failure Taxonomy, propose a revised five-layer AI Assurance Pyramid and provide operational guidance on evaluation-driven development, RAG system testing, model lifecycle management and governance. The goal is to equip engineering leaders and practitioners with a strategy that is both philosophically grounded and operationally deployable.\nContents\n- Summary\n- 1 Understanding Enterprise AI Systems\n- 2 Why AI Systems Need a New Assurance Model\n- 3 AI-Native Failure Modes: A Taxonomy\n- 4 Evaluation-Driven Development\n- 5 The AI Assurance Pyramid\n- 6 Testing RAG and Agentic Systems\n- 7 Model Lifecycle, Drift and Regression Management\n- 8 Governance, Human Oversight and Operational Economics\n- 9 Conclusion: From Software QA to AI Assurance Engineering\n- References\n- A Implementation Patterns\nSummary\nEnterprise AI systems are failing in ways that traditional quality assurance was not built to detect. Not through crashes or error codes but through confident hallucinations, silent behavioural drift and coordination failures that produce wrong answers visually indistinguishable from correct ones. The teams most exposed are those that adopted AI capabilities quickly and evaluated them the same way they evaluate conventional software: with test suites, pass/fail gates and release-time validation. This approach is insufficient. It is not a resourcing problem. It is a structural mismatch between the assurance model and the system it is trying to verify.\nThe core problem. AI systems are probabilistic infrastructure. Their behaviour is not defined by code alone it is shaped by model training, prompt design, retrieval quality and the interactions between components. The same input can produce different outputs on different runs. A model update by a cloud provider can silently change behaviour across every prompt in the application. These properties make traditional verification impossible and make continuous evaluation mandatory.\nWhat this paper provides. A comprehensive AI assurance strategy built on three foundations: a philosophy of testing as continuous risk reduction (not correctness verification); a structured taxonomy of AI-native failure modes that makes test coverage systematic rather than intuitive; and a five-layer AI Assurance Pyramid that maps failure classes to the evaluation mechanisms designed to catch them.\nKey arguments.\n- •\nEvaluation is not a QA activity layered onto development. In AI systems, evaluations define acceptable behaviour boundaries. Evaluation-Driven Development structuring the engineering loop around evaluation datasets is the natural consequence of working with systems that cannot be fully programmed.\n- •\nThe AI testing pyramid must be redesigned. The original four-layer model does not reflect AI system architecture or testing economics. The revised five-layer pyramid (Layer 0 through Layer 4) separates deterministic infrastructure validation from probabilistic component, agent, multi-agent and outcome evaluations and maps each layer to specific failure classes.\n- •\nModel lifecycle management is a first-class engineering concern. Cloud-hosted model providers deprecate and update models on timelines outside developer’s control. Prompt regression testing running continuously not just at release is the only reliable defence against silent behavioural degradation.\n- •\nEvaluation infrastructure must become a platform capability. Organisations running multiple AI systems cannot sustain per-project evaluation tooling. The evaluation stack, datasets, judges, rubrics, scoring pipelines, regression baselines must be built as shared infrastructure, not rebuilt for each deployment.\nFor engineering leaders. The investment case for evaluation infrastructure is a risk management case, not a quality engineering case. The cost of insufficient evaluation is measured in hallucination incidents, model drift discovered weeks after onset and adversarial failures that reach production. These costs consistently exceed the infrastructure investment they would have replaced.\nFor engineering teams. Prompts are behavioural specifications. They must be version-controlled, regression-tested and re-evaluated on every model change. Evaluation datasets are engineering artefacts with the same maintenance obligations as production code. Building and maintaining them is the skill that distinguishes teams that deploy AI reliably from those that deploy AI hopefully.\n1 Understanding Enterprise AI Systems\nEnterprise AI systems span a spectrum of complexity from standalone language model integrations to fully autonomous multi-agent workflows and each level introduces a distinct category of failure. Understanding this spectrum is the first step toward evaluating it.\n1.1 The AI Stack: From Language Models to Agentic Systems\nLarge Language Models (LLMs).\nLLMs are trained on large text corpora to generate responses by predicting likely continuations. They do not retrieve answers from a fixed source, they construct them dynamically using statistical patterns learned during training. This has a direct consequence for testing: there is no single correct output to verify against. The same input can produce multiple semantically valid responses and the space of invalid responses is equally large and difficult to enumerate.\nAnalogy: An LLM is like an experienced consultant who synthesises an answer from memory and judgement. The answer may be insightful, partially wrong or confidently incorrect. The variability is not a bug, it is fundamental to how the system works. Testing must account for this.\nAI Agents.\nAI Agents extend LLMs with the ability to take action. An agent receives a goal, breaks it into steps, invokes tools APIs, databases, search engines, code interpreters and iterates until the goal is satisfied. This introduces multi-step reasoning chains, external dependencies and stateful execution all of which are independently capable of failure.\nA critical nuance: an agent can produce a correct final answer via an incorrect reasoning path. This is a false positive and a production risk. Testing a single output tells the answer was right; only trajectory testing tells why it was right and whether it will be right again.\nAnalogy: The consultant who can also act making calls, gathering data, booking things on your behalf. Now correctness depends not just on what they know, but what they do. A travel agent who books the right hotel at the wrong location has passed the output test but failed the task.\nAgentic AI Systems.\nAgentic AI represents multi-agent architectures where specialised agents collaborate, hand off context and make sequential decisions with minimal human intervention. At this level, system behaviour is not defined by any individual component; it emerges from the interactions between them. A planning agent, a retrieval agent, a synthesis agent and a formatting agent may each behave correctly in isolation while producing unexpected outcomes in coordination.\nThis emergence property is what makes agentic systems qualitatively different from microservices: there are no explicit contracts between agents. Communication is language-based and therefore subject to ambiguity, context loss and misinterpretation.\nThe Evolution of Testing Complexity.\nThe progression from LLM to Agent to Agentic AI mirrors how software evolved from monoliths to distributed systems. Each step increases capability and also introduces new categories of failure. Figure 1 illustrates this spectrum; Table 1 summarises the primary testing challenges introduced at each level.\n| Level | Key Property | Primary Testing Challenge |\n|---|---|---|\n| LLM | Probabilistic generation | No fixed expected output; semantic evaluation required |\n| AI Agent | Goal-directed action | Trajectory correctness; false positives via wrong path |\n| Agentic AI | Multi-agent emergence | Coordination failures; context loss; emergent misbehaviour |\n1.2 Why Enterprises Build Their Own AI: The RAG Paradigm\nPublic AI tools like ChatGPT are trained on publicly available data. An enterprise’s competitive advantage often lives in its proprietary data, decades of domain expertise, internal research, regulatory knowledge, customer history and operational procedures. No public model has seen this data and fine-tuning alone is insufficient for systems that must reason over large, frequently updated document corpora.\nThe most widely adopted solution is Retrieval-Augmented Generation (RAG): an architecture that separates knowledge storage from language generation. Rather than embedding all knowledge in model weights, RAG retrieves relevant documents at query time and provides them as context to the generation model. The model reasons over what it was given, not what it memorised.\nFigure 2 shows the two-pipeline structure of a RAG system. This architecture introduces a critical testing constraint: two independent components must work correctly and they fail in different ways.\n- •\nRetrieval must surface the right documents for the query. Failure here manifests as responses that are coherently written but factually wrong or incomplete because the model was given the wrong evidence.\n- •\nGeneration must reason faithfully over what was retrieved. Failure here manifests as responses that ignore, misinterpret or hallucinate beyond the provided context even when retrieval was accurate.\nIf only the final output is evaluated , it cannot be determined which component failed. A correct answer does not confirm correct retrieval. An incorrect answer may originate in retrieval, in generation or in both. This demands independent evaluation of both components: a requirement that fundamentally changes how RAG systems are tested.\nSection 6 covers RAG evaluation strategy in detail, including the RAGAS metrics framework designed specifically for this architecture.\n2 Why AI Systems Need a New Assurance Model\nTraditional software quality assurance rests on a single foundational assumption: given the same input, the system will produce the same output. That assumption no longer holds. Every principle of conventional testing, fixed expected outputs, binary pass/fail verdicts, coverage as a completeness proxy is built on determinism. AI systems are probabilistic by design and this is not an edge case to work around. It is the central fact that demands a new model of assurance.\n2.1 The Determinism Problem\nIn a traditional e-commerce checkout flow, the sequence of events is fixed. A user adds an item to cart, proceeds to payment and completes the purchase. The expected outcome is verifiable and binary: either the order was placed or it was not.\nIn an AI application, the same user input can produce multiple valid responses and also multiple invalid ones that may appear just as plausible as the valid ones. There is no single expected output to assert against. The response space is effectively unbounded. This breaks the core abstraction of traditional testing at its foundation.\nThree properties compound this problem:\n- 1.\nNon-determi",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:41:21+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaVd4cF9Da245R3lXR1V4aXJzeTMwVDdVeDRSOFVPSkpTUWM1dmRJcEx3UXpzWU1YMG5DYi0zTXo3TkMtMFlORXVRcDhXLUR4SDFWelBwWXE4VUtOVEJyS3FZTXJWdjBQdktlSFNpMVZ1RTRLY0dRUXNENVp2WFprM2FjZG1mVTZ1c282WHEyWkhrV0lrSWVxRVB4ZjNZd3lRb1RnTC1QdlZPWmVFSWlyWnJBUlR4TXd4MHZuQkgzQm5wUEE2RkE?oc=5",
+        "title": "Cognizant Neuro AI Trust delivers real-time assurance for enterprises scaling AI at speed - Cognizant Technology Solutions",
+        "text": "Cognizant Neuro AI Trust delivers real-time assurance for enterprises scaling AI at speed - Cognizant Technology Solutions\n<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOaVd4cF9Da245R3lXR1V4aXJzeTMwVDdVeDRSOFVPSkpTUWM1dmRJcEx3UXpzWU1YMG5DYi0zTXo3TkMtMFlORXVRcDhXLUR4SDFWelBwWXE4VUtOVEJyS3FZTXJWdjBQdktlSFNpMVZ1RTRLY0dRUXNENVp2WFprM2FjZG1mVTZ1c282WHEyWkhrV0lrSWVxRVB4ZjNZd3lRb1RnTC1QdlZPWmVFSWlyWnJBUlR4TXd4MHZuQkgzQm5wUEE2RkE?oc=5\" target=\"_blank\">Cognizant Neuro AI Trust delivers real-time assurance for enterprises scaling AI at speed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cognizant Technology Solutions</font>",
+        "source_type": "news",
+        "retrieved_at": "2026-12-23T07:41:25+00:00"
+      }
+    ],
+    "limitations": [
+      "7 retrieved page(s) were not sent to the model because they were low-value, duplicate, or too short.",
+      "Headquarters was not confirmed from the retrieved sources.",
+      "Business model was not confirmed from the retrieved sources.",
+      "Employee strength was not confirmed from the retrieved sources.",
+      "No named stakeholders were confirmed from the retrieved public sources."
+    ],
+    "offerings": [
+      {
+        "offering_id": "ai_compliance",
+        "name": "AI Regulatory Compliance & Governance",
+        "fit": "possible",
+        "reason": "Public sources mention 'ai risk', which matches a buying signal for this offering. This is not a confirmed need.",
+        "evidence": "ehaviour into something a risk owner can put their name to. AI risk doesn’t live in one box. We assure it across all three: the app people touch, t",
+        "source_url": "https://qapitol.ai",
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "CISO",
+          "Chief Risk Officer"
+        ]
+      },
+      {
+        "offering_id": "ai_evaluation",
+        "name": "AI Evaluation & Assurance",
+        "fit": "possible",
+        "reason": "Public sources mention 'copilot', which matches a buying signal for this offering. This is not a confirmed need.",
+        "evidence": "the control layer for enterprise AI App Assurance AI apps, copilots and user-facing experiences. Make sure what reaches your customers and staff b",
+        "source_url": "https://qapitol.ai",
+        "suggested_roles": [
+          "CTO",
+          "Chief AI Officer",
+          "Head of AI/ML",
+          "VP Engineering"
+        ]
+      },
+      {
+        "offering_id": "devrev_computer",
+        "name": "DevRev – Computer",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "Head of IT",
+          "Head of Enterprise Applications"
+        ]
+      },
+      {
+        "offering_id": "sdm",
+        "name": "Synthetic Data Management (SDM)",
+        "fit": "possible",
+        "reason": "Public sources mention 'synthetic data', which matches a buying signal for this offering. This is not a confirmed need.",
+        "evidence": "cket to Deliver Independent AI Assurance Driven by Advanced Synthetic Data The partnership lets Qapitol independently evaluate and sign off on enterprise",
+        "source_url": "https://qapitol.ai/news",
+        "suggested_roles": [
+          "CTO",
+          "VP Engineering",
+          "Head of QA",
+          "Head of Quality Engineering"
+        ]
+      },
+      {
+        "offering_id": "voice_ai",
+        "name": "Voice AI Evaluation",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "Head of Conversational AI",
+          "Head of Voice AI",
+          "Head of Contact Centre Technology",
+          "CTO"
+        ]
+      }
+    ],
+    "stakeholders": [],
+    "pitch": {
+      "observation": "Bengaluru is mentioned as a company location.",
+      "insight": "PartnershipJuly 16, 2026",
+      "opportunity": "Public sources show activity related to AI Regulatory Compliance & Governance. This is a discovery lead, not a confirmed problem.",
+      "capability": "AI Regulatory Compliance & Governance",
+      "discovery_question": "How does AI Assurance: the control layer for enterprise AI currently evaluate or control the work described in those public sources?",
+      "main_pitch": "Bengaluru is mentioned as a company location. PartnershipJuly 16, 2026 Public sources show activity related to AI Regulatory Compliance & Governance. This is a discovery lead, not a confirmed problem. That matters because outreach should stay tied to public evidence about AI Assurance: the control layer for enterprise AI. Relevant capability to explore: AI Regulatory Compliance & Governance. How does AI Assurance: the control layer for enterprise AI currently evaluate or control the work described in those public sources?",
+      "draft_only": true
+    }
+  },
+  "error": null,
+  "performance": {
+    "started_at": "2026-12-23T07:41:08+00:00",
+    "completed_at": "2026-12-23T07:42:09+00:00",
+    "stages": {
+      "identity_resolution": {
+        "duration_ms": 422
+      },
+      "research": {
+        "duration_ms": 17350
+      },
+      "llm_extraction": {
+        "duration_ms": 43594
+      }
+    },
+    "pages_fetched": 13,
+    "sources_retained": 13,
+    "llm_calls": 1,
+    "total_duration_ms": 61390
+  }
+}

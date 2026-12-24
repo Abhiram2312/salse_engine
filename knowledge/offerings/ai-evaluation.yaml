@@ -1,0 +1,41 @@
+id: ai_evaluation
+name: AI Evaluation & Assurance
+status: supported
+what_we_offer:
+  - Independent AI system evaluation
+  - Accuracy and hallucination testing
+  - RAG evaluation and retrieval faithfulness
+  - AI agent workflow evaluation
+  - Fairness, safety and security testing
+  - Prompt and model regression evaluation
+  - Automated test generation and scoring
+  - Continuous AI quality assurance
+ideal_prospects:
+  - BFSI
+  - Healthcare
+  - Travel
+  - Retail and customer support
+  - Enterprise software
+  - AI-first businesses
+  - Companies building enterprise copilots and agentic applications
+buying_signals:
+  - AI applications in production or approaching production
+  - New GenAI product launches
+  - AI agent development
+  - AI/ML engineering hiring
+  - Frequent model or prompt changes
+  - Customer-facing AI applications
+  - Lack of structured AI testing
+  - AI reliability or audit requirements
+primary_stakeholders:
+  - CTO
+  - Chief AI Officer
+  - Head of AI/ML
+  - VP Engineering
+  - Head of AI Engineering
+  - Head of Data Science
+  - AI Product leaders
+disqualifiers:
+  - Do not confuse AI adoption with a requirement for AI Evaluation
+  - Industry match alone is not evidence of fit
+  - Require evidence of AI systems, launches, hiring, or quality/audit need

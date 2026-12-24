@@ -1,0 +1,25 @@
+{
+  "job_id": "2ca0ffafecb74ed0b6f9eaf87d053a7a",
+  "status": "needs_clarification",
+  "query": "qapitol ai",
+  "selected_website": null,
+  "message": "Multiple companies matched this name. Select the correct website.",
+  "candidates": [
+    {
+      "name": "Qapitol",
+      "website": "https://qapitol.ai",
+      "snippet": "Qapitol is the independent control layer for enterprise AI. We see every AI system across your apps, agents and data, evaluate them, …",
+      "source_url": "https://qapitol.ai/",
+      "score": 0.82
+    },
+    {
+      "name": "Qapitol",
+      "website": "https://qapitol-website.vercel.app",
+      "snippet": "Qapitol AI validation solutions — systematic testing and validation of LLM outputs, AI model behaviour, and decision pipelines for …",
+      "source_url": "https://qapitol-website.vercel.app/solution-ai-validation",
+      "score": 0.82
+    }
+  ],
+  "report": null,
+  "error": null
+}

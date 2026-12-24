@@ -1,0 +1,328 @@
+{
+  "job_id": "45c6ebee261d41f891e6322e8a491dc0",
+  "status": "completed",
+  "query": "https://www.getzype.com",
+  "selected_website": null,
+  "message": "Phase 1 research completed.",
+  "candidates": [],
+  "report": {
+    "company": {
+      "name": "Zype",
+      "website": "https://www.getzype.com",
+      "input_query": "https://www.getzype.com",
+      "identity_source_url": "https://www.getzype.com",
+      "india_relevance": "India presence is supported by retrieved public sources."
+    },
+    "intelligence": {
+      "company_name": "Zype",
+      "website": "https://www.getzype.com",
+      "headquarters": null,
+      "indian_locations": [
+        "Bengaluru",
+        "Mumbai"
+      ],
+      "industry": "Digital lending",
+      "sub_industry": null,
+      "business_model": "About Us Zype is a first financial well-being & lifestyle app.",
+      "products_services": [
+        "Personal loans"
+      ],
+      "employee_strength": null,
+      "business_segments": [],
+      "customers_or_markets": [
+        "Salaried borrowers in India",
+        "Fintech"
+      ],
+      "technology_notes": [
+        "The company describes a fully digital process.",
+        "Public pages describe digital KYC checks.",
+        "Public pages mention open APIs."
+      ],
+      "ai_notes": [],
+      "trigger_notes": [
+        "Fintech Zype raises Rs 146 crore",
+        "Japanese firm backs fintech startup Zype in Series B - VCCircle",
+        "Digital lender Zype raises Rs 90 Cr led by UNLEASH Capital Partners - YourStory"
+      ]
+    },
+    "findings": [
+      {
+        "claim": "About Us Zype is a first financial well-being & lifestyle app.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/about-us/",
+        "observed_at": null,
+        "evidence": "About Us Zype is a first financial well-being & lifestyle app.",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Bengaluru is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/contact-us/",
+        "observed_at": null,
+        "evidence": "- Bangalore",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Mumbai is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/contact-us/",
+        "observed_at": null,
+        "evidence": "- Mumbai",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe personal loans.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "Get a personal loan up to ₹5 lakh",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe the company in the digital lending space.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "Zype is a digital lending app",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "The company describes a fully digital process.",
+        "category": "technology",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "100% Digital Process Approval in 60 Seconds Instant Disbursal",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe digital KYC checks.",
+        "category": "technology",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "Finish a quick KYC, choose your tenure and get the money in your bank account",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Fintech Zype raises Rs 146 crore",
+        "category": "trigger",
+        "source_url": "https://www.getzype.com/media/",
+        "observed_at": null,
+        "evidence": "Fintech Zype raises Rs 146 crore",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Japanese firm backs fintech startup Zype in Series B - VCCircle",
+        "category": "trigger",
+        "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1NKTnlpTllBNFlRSm5XNG5xUGxUMlBnSWpBdUktaEgzTWZyWU56RlJhdXdsQnZrN1gyNDdsaWdyWFJDeGxMQW9QN3hjbUpYX3JSS2dqY3ZUdlhLMlBqY1FIYl9Fbkh3SzItZVNrN3U5UDJSOWpmRGJGdEZINVZtNmp30gGKAUFVX3lxTFBUcjdGTTY1X0Z0SEJDX3Y4WDc3d3JJRHVXQ1MxM21PdnltdnB1TTQ3SW1qSzg1ZG1lR1JSX0tReE1vRXJjYUZscGVtN3M2aDFHazlsSm9Xc1FVVWtOYWRyWXBGbVkxS09wYjI1T0prMmEyUUo0OF9McFJUSTZOcUN4VTYzMkdGNU1aQQ?oc=5",
+        "observed_at": null,
+        "evidence": "Japanese firm backs fintech startup Zype in Series B - VCCircle",
+        "confidence": "high",
+        "kind": "fact"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.getzype.com",
+        "title": "Zype: Instant Personal Loan App - Loans up to ₹5 Lakh",
+        "text": "Borrow ₹3,000 to ₹5 lakh\nTake only what you need, from a small top-up to a big expense.\nGet a personal loan up to ₹5 lakh\nMoney in your bank in 10 minutes\n₹5 lakh in 10 minutes\n100% Digital Process Approval in 60 Seconds Instant Disbursal\nYour three-digit score and a credit report summary, in three simple steps.\nFrom last-minute travel plans to urgent home repairs, get up to ₹5 lakh loan when you need it. Check your offer with just your PAN and basic details. Repay in monthly EMIs that fit your salary.\nCheck eligibilityTake only what you need, from a small top-up to a big expense.\nApproved in minutes, then the money goes straight to your bank account.\nNothing to pledge, nothing to print. Apply, sign and get funds online.\nYour interest rate, processing fee, EMI and total repayment are all on the screen upfront, before you take the loan.\nYou will also see the exact amount that reaches your bank account. No extra charges. No hidden fees.\nFrom your phone to your bank account, all online.\nTakes 2 minutes. No documents needed.\nVerify your mobile number and enter PAN, employment & income details. Takes under 2 minutes.\nView your eligible loan amount and interest rate.\nFinish a quick KYC, choose your tenure and get the money in your bank account.\nWatch our latest ads.\nTape se mat karo ghar ka renovation. Get personal loan on Zype, take zero tension!\nEmergency ho ya urgency, paiso ka tension kyun lena? Zype hai na!\nHar cheez ke liye loan! Get it in 10 minutes.\nLoans on Zype are disbursed by RBI-registered NBFCs. Zype is a digital lending app. The name of the NBFC lending to you is shown in your Key Facts Statement before you sign the loan agreement.\nZype is a digital lending platform for salaried people to borrow ₹3,000 to ₹5 lakh, repaid over 6 to 36 months. The loans are given by RBI-registered NBFCs. Read more about Zype’s personal loan.\nDownload the Zype loan app. Verify your mobile number and enter basic details like your PAN and employment details to check your loan offer. After you are approved for a loan, complete your KYC, review your Key Facts Statement and e-sign loan agreement. The money will be disbursed directly to your bank account.\nOn Zype, interest rates range from 18% to 34% per year, based on your profile. The processing fee is 2% to 6% of your loan amount (plus GST). This amount is deducted from your loan before it reaches your bank account.\nThis is our basic eligibility criteria for a loan:\nYour EMI is automatically debited from your bank account every month on the due date. You can also pay early or close your loan anytime through the Zype app, with no extra charges.\nYou can apply for a ₹1 lakh loan on the Zype app in 3 simple steps. Enter your mobile number, PAN and income details. After you’re approved, check your loan offer and interest rate. Complete KYC to get the money in your bank account.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:48:46+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/job-openings/",
+        "title": "Browse Current Job Openings at Zype",
+        "text": "We’re looking for passionate people to join out mission. We value flat hierarchies, clear communication, and full ownership and responsibility\nHear from #ZypeTribe\nWe are an organization that believes in a culture of ownership, passionately seeking excellence in execution & challenging the status quo every day.\nIf that sounds like a culture you would like to be part of & you want to positively contribute towards the rapid evolution that is improving financial well-being & growth for millions of Indians, reach out to us at hrbp@respo.co.in",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:48:46+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/about-us/",
+        "title": "About Zype: Personal Loan App for Loans up to 5 lakhs",
+        "text": "About Us\nZype is a first financial well-being & lifestyle app. We help our customers make their aspirational lifestyle affordable while helping them make responsible financial decisions & positively contribute to their financial well-being.\nWith a fully digital & seamless user experience, we are helping the next generation of users to get instant loan & always have access to money when they need it. This combined with Zype’s intuitive money management tools can help them manage their spending, get bill reminders & make timely payments, all on one single app.\nAt Zype, we challenge ourselves daily to deliver an exceptional experience to our users. We are passionate about what we do & leverage the latest technology to add outstanding value to the lives of our customers.\nOur Mission\nEnable the financial wellbeing of our users,\ntoday & tomorrow.\nGives digital generation of borrower’s access\nto instant & transparent loan so that they\ncan do more with their life.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:48:47+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/contact-us/",
+        "title": "Contact Us for a Personal Loan - Zype",
+        "text": "Get in touch\nContact information\nReach out to us. We’re happy to hear from you\nCorporate Office\nOur Locations\n- Mumbai\n- Bangalore\nNote: Customers are advised not to share any sensitive personal information or authentication credentials with customer support, including OTPs, UPI PINs, passwords, CVV, full card details, bank login credentials, or Aadhaar numbers, while raising support requests.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:48:49+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/media/",
+        "title": "Zype in the Media: News Coverage and Press Mentions",
+        "text": "Skip to content\nHome\nPersonal Loan\nCalculators\nPersonal Loan EMI Calculator\nPersonal Loan Eligibility Calculator\nPersonal Loan Foreclosure Calculator\nHelp Center\nHome\nPersonal Loan\nCalculators\nPersonal Loan EMI Calculator\nPersonal Loan Eligibility Calculator\nPersonal Loan Foreclosure Calculator\nHelp Center\nCheck Credit Score\nFREE\nGet a personal loan up to ₹5 lakh\nMoney in your bank in 10 minutes\n₹5 lakh in 10 minutes\nCheck Eligibility\nMedia\nThe Times of India\nFintech Zype raises Rs 146 crore\nRead more\nThe Economic Times\nFintech Zype raises Rs 146 crore\nRead more\nMoney Control\nFintech Zype raises Rs 146 crore in a funding round led by Xponentia Capital\nRead more\nOutlook India\nFintech Start-Up Zype Raises Rs 146 Crore From Xponentia Capital\nRead more\nLive Mint\nXponentia Capital leads $18 mn round in stealth mode startup\nRead more\nYour Story\nXponentia Capital leads Rs 146 Cr investment in fintech startup Zype\nRead more\nFree Press Journal\nFintech Zype raises Rs 146 crore\nRead more\nINC42\nXponentia Capital Leads Fintech Startup Zype’s INR 146 Cr Funding\nRead more\nB W Disrupt\nStartup Zype Raises $18 Mn From Xponentia Capital\nRead more\nV C Circle\nXponentia Capital Makes First Investment From New Fund\nRead more",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:48:50+00:00"
+      },
+      {
+        "url": "https://www.zypedigital.com/",
+        "title": "ZYPE Digital - Best Digital Marketing Agency in Hyderabad, India",
+        "text": "IND +91 90009 60516\n,\nUSA +1 336 546 9999\nLogin\nRegister\nRequest a Call\nToggle navigation\nCompany\nAbout ZYPE digital\nWhy Us\nOur Story\nOur Leadership\nOur Team\nEngagement Models\nOur Clients\nZYPE Academy\nServices\nWeb Design & Development\nWebsite Design & Development\nMobile App Development\nE-Commerce Development\nLanding Page Designs\nHosting Services\nWebsite Maintainance\nFrameworks\nPHP Development\nCodeigniter Development\nLaravel Development\nCMS Development\nWordpress Development\nMagento Development\nWoo-Commerce Development\nDigital Marketing\nSearch Engine Optimization (SEO)\nSocial Media Optimization (SMO)\nPay Per Click (PPC)\nOnline Reputation Management\nContent Writing Services\nWeb Traffic Management\nConversion Rate Optimization\nSocial Media Management\nBranding\nLogo Design\nUX Design\nBusiness Card Design\nBrochure Design\nSocial Media Design\nPresentation Design\nStationary Design\nHording Design\nCareers\nCurrent Openings\nApply for a Job\nLife @ ZypeDigital\nBlog\nPortfolio\nContact",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:48:53+00:00"
+      },
+      {
+        "url": "https://www.zype.com/",
+        "title": "Zype | Live, Linear and On-Demand Video Infrastructure",
+        "text": "How Nine streamlined channel programming.\nKate Sturgess\nHead of 9Now Programming & Operations, Nine\nCore Products\nBy Industry\nCore Products\nBy Industry\nZYPE PLATFORM\nRun recurring live, linear and on-demand video from one platform that fits the systems you already use.\nWHY ZYPE\nConnect Zype to your current systems through open APIs. Keep the tools that work and replace the ones that don’t.\nReduce manual handoffs across live, linear, and on-demand services.\nUse self-service tools and open APIs without building every component in-house.\nStart with what you need now and add products as priorities change.\nTHE ZYPE PLATFORM\nGet produced feeds out to every destination, and keep the recording.\nBuild linear channels from live feeds and your library.\nKeep the library, metadata and access rules in one place.\nReach branded apps and partner platforms without an app team.\nLIVE + PLAYOUT\nLive handles the incoming stream. Playout determines where live and on-demand content appears within a channel schedule. Use them independently or together.\nPLATFORM CAPABILITIES\nConnect Zype to the CMS, ad stack and tools you already run.\nAds, subscriptions and rentals across live, linear and VOD.\nSee what's watched, where, and how each channel performs.\nControl who can watch, where, and on which plan.\nGenerate metadata, transcripts and translations without manual work.\nCUSTOMER RESULTS\nKate Sturgess\nHead of 9Now Programming & Operations, Nine\nStuart Shapiro\nFounder, Night Flight\nRyan Dadd\nSVP of Digital, Outside TV\nFive production teams and 33 external programmers feed one Zype library, with about 15 live streams a week.\nJustin Peterson\nExecutive Director of IT, Andrew Wommack Ministries\nSOLUTIONS\n24/7 station streams, breaking news and programming across markets.\nAlways-on channels, live and VOD in one schedule, and FAST distribution.\nRecurring events, simultaneous streams, replay and catch-up.\nLive services, a scheduled channel between them and a growing library.\nTurn existing libraries into channels, apps and revenue.\nRESOURCES\nDiscuss your technical and operational requirements with the Zype team.",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:48:55+00:00"
+      },
+      {
+        "url": "https://www.zype.com/platform/ai-automation",
+        "title": "AI & Automation for video operations | Zype",
+        "text": "PlatformAI & Automation\nHand the repetitive work to the platform.\nGenerate metadata, transcripts and translations automatically, and control Zype from AI tools through the Zype MCP server.\nAmazing Facts uses automated transcription and translation in its video workflow to publish in more languages.\nAI enrichment\nSunday Service · Week 42\n- DescriptionGenerated\n- Tags · 12Generated\n- TranscriptReady\n- Spanish subtitlesTranslating\nYouAdd Spanish subtitles to last week's top 5 titles and put them in a playlist.\nZype MCPDone. 5 titles updated, playlist \"Top 5 · Spanish\" created.\nWHAT IT DOES\nFour jobs your team stops doing by hand.\n-\nMetadata, generated\nDescriptions, tags and categories generated from the video itself.\n-\nTranscripts and translations\nTranscripts, plus captions and subtitles in more languages.\n-\nWorkflow automation\nRules and webhooks that file, publish and schedule content without hand-offs.\n-\nAI assistants, through MCP\nAsk an assistant to find assets, update metadata, build a playlist or check a channel.\nWHY IT'S DIFFERENT\nAI that works where your video already lives.\nStandalone AI tools add another export, another login and another file to map back. In Zype, AI works on the asset where it already lives.\n| Spec | Separate AI tools | AI in Zype |\n|---|---|---|\n| Where it runs | Export the video, process it elsewhere, re-import the results | Inside the library, on the asset itself |\n| Who uses it | Specialists with another login | Editors, programmers and engineers, in the same dashboard |\n| What you get back | Files someone has to attach and check | Metadata, transcripts and subtitles written to the title, ready to publish |\n| What happens next | A hand-off to publishing | Access rules, playlists, channels and apps pick up the change |\n| How you control it | A separate API per tool | One API, webhooks and the Zype MCP server |\nZYPE MCP SERVER\nRun your video platform in plain language.\nThe Zype MCP server connects AI assistants to your Zype account, so your team can ask for what they need instead of clicking through screens.\n- Find assets and build playlists from a prompt\n- Update metadata across many titles at once\n- Check a channel or pull analytics without opening a report\nTHE DETAILS\nWhat your content team will ask first.\nAI and automation features available today. New ones are announced in product updates.\n| Spec | |\n|---|---|\n| Transcription | Transcripts and subtitles in SRT and WebVTT |\n| Translation | Translated subtitles |\n| Metadata | Descriptions, tags and categories generated from the video |\n| Automation | Webhooks on asset import, metadata updates and viewer activity; works with n8n, Zapier, Make and ChatGPT |\n| MCP server | Ask an AI assistant to find assets, update metadata or check analytics |\n| Data | Customer data isn't used to train public models |\nWatch The End of Manual Video Ops.\nAn on-demand session on how streaming teams hand metadata, access rules and scheduling to the platform.\nPRODUCTS\nGo deeper on each product.\n-\nVideo Management\nGenerated metadata, transcripts and translations on every title.\nExplore Video Management → -\nPlayout\nDynamic blocks and rules that keep channels programmed.\nExplore Playout → -\nLive\nLive recordings land in the library, ready to enrich.\nExplore Live → -\nAPIs & Integrations\nWebhooks and APIs for the automation tools you use.\nExplore APIs & Integrations →\nRESOURCES\nPut AI to work on your video operations.\nFAQ\nQuestions, answered.\nCan't find what you need? Our solutions engineers can walk through your workflow.\nWhich AI capabilities are available today?\nGenerated descriptions, tags and categories; transcripts and translated subtitles; rules and webhooks for automation; and the Zype MCP server for AI assistants. All of it runs in the dashboard your team already uses.\nHow often do you add AI features?\nNew AI and automation features are announced in product updates and product webinars. Tell us what you want to automate, and we'll show you how to do it in Zype.\nDo we get to review AI output?\nYes. Editors can review and edit generated metadata and subtitles before they publish, or let rules publish automatically for titles that don't need a check.\nCan we use the AI tools we already have?\nYes. The API, webhooks and the Zype MCP server connect Zype to the AI assistants and automation tools your team already uses, including Zapier.\nIs our content used to train AI models?\nNo. Customer data isn't used to train public models.\nWhat does the Zype MCP server do?\nIt lets an AI assistant work with your Zype account in plain language: find assets, update metadata, build playlists, check a channel or pull analytics.\nTalk to us about automating your workflow.\nTell us which repetitive work your team wants to hand off. We'll show you how it runs in Zype.",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:48:59+00:00"
+      },
+      {
+        "url": "https://support.zype.com/hc/en-us/articles/39811246217751-AI-Powered-Metadata-Generation",
+        "title": "AI-Powered Metadata Generation – Zype",
+        "text": "Overview\nAI-Powered Metadata Generation is part of a new AI Tools section in Zype CMS, which serves as the central hub for all AI-powered video automation. From AI Tools, you can enable and configure AI Metadata, AI Transcriptions, and AI Translation in one place.\nWhat’s New at a Glance\n- AI Generate Metadata button on every video’s Details page\n- New AI Tools section in the Zype CMS left navigation\n- Per-field wand icon (✨) for single-field AI generation next to every compatible field\n- Undo (↺) and Redo (↻) buttons for instant reversal of the last AI generation run\n- Bulk AI generation — select multiple videos in the Library and generate metadata for all at once\n- Review Updates modal with Update Warning, Missing Transcript detection, and AI acknowledgment\n- Brand Description & Editorial Guidelines — configure your voice once, apply to all generation\n- Reference Videos — up to 5 example videos to guide AI style and tone\n- Field Version History — up to 10 previous values stored per field, with per-field or full-session restore\n- Multi-language metadata output — generate metadata in any supported language\n- Auto-generation on upload, import, and MRSS feed sync\n- Usage & Billing dashboard for real-time token consumption tracking\nAI Tools Hub\nThe AI Tools hub is the starting point for all AI features in Zype CMS. Navigate to it via the AI Tools link in the left navigation menu.\nThe hub contains cards for three AI capabilities:\n- AI Metadata: Automatically generate titles, descriptions, keywords, and genres from your video’s transcript.\n- AI Transcriptions: Generate highly accurate transcripts and subtitle files for your videos. Required for AI Metadata.\n- AI Translation: Translate transcripts into additional languages to expand your global audience reach.\n| ℹ️ Note: AI Metadata requires AI Transcriptions to be enabled. When you enable AI Transcriptions, AI Metadata can then be enabled. The hub status indicators will reflect both. |\nSetting Up AI Metadata\nAfter enabling AI Metadata from the hub, configure it at AI Tools → Manage AI Metadata.\nAI Transcription Settings\nBecause AI Metadata generation relies on transcript data, configure AI Transcriptions first:\n- Automatically AI Transcribe Videos: toggle ON to transcribe every new upload automatically.\n- Text Replacements: define custom substitutions to correct brand names, terminology, or syntax within transcripts (e.g., “Zy pe” → “Zype”).\nAI Metadata Settings\nIn AI Metadata Settings, you will find three configuration areas:\nAbout Your Brand\nEnter your Brand Description & Editorial Guidelines. This free-text field describes your brand, content categories, target audience, and editorial tone. The AI applies this context to every generation prompt. The more specific you are, the more on-brand the output will be.\nMetadata Generation\nConfigure how the AI generates metadata:\n- Reference Videos: Add up to 5 videos from your library. The AI uses their existing metadata as style examples.\n- Field Toggles: Enable or disable generation per field: Titles, Friendly Titles, Descriptions, Short Descriptions, Keywords, Genres.\nAdding Reference Videos\nClick + Add Reference Video to search your library and select an example video. The AI will use that video’s existing title, description, and keywords as a style reference for all generation.\nGenerating Metadata on a Single Video\nEvery video in your library has AI generation controls directly on its Details page. Open any video, navigate to the Details tab, and you will see:\nAI Generate Metadata Button\nClicking AI Generate Metadata generates suggestions for all enabled fields at once. Fields updated by the AI will reflect the new values immediately. Review each field, edit if needed, and click Save Changes to commit. Use the Undo button (↺) to instantly reverse the last generation run if needed.\nPer-Field Wand Icon\nEach AI-compatible field (Title, Description, Short Description, Genre, Additional Keywords) has a yellow wand icon next to it. Clicking the wand generates a suggestion for that field only — without touching any other field on the video. This is ideal for spot-updating individual fields.\nUndo and Redo\n- Undo (↺): Instantly reverts all fields updated in the last AI generation run.\n- Redo (↻): Re-applies the last AI suggestion if you’ve pressed Undo (“Redo last AI suggestion”).\n| ✅ Tip: For older rollbacks or per-field restoration, use Version History (the clock icon). Undo/Redo only cover the most recent run. |\nBulk AI Metadata Generation\nGenerate metadata for multiple videos simultaneously from the Video Library.\nStarting a Bulk Run\n- Navigate to Library in Zype CMS.\n- Select the checkboxes next to the videos you want to update.\n- Click AI Generate in the bulk action toolbar.\nThe Review Updates Modal\nBefore generation runs, the Review Updates modal summarizes the scope:\n- Videos Selected / Fields Selected / Total Updates: counts of scope.\n- New Generation (left panel): fields that are currently empty and will receive new values.\n- Update Warning (right panel): fields that already have values and will be overwritten. Review this carefully.\n- Missing Transcript Warning: shown when any selected video lacks a transcript. A “Proceed with Transcript Generation” button lets you generate transcripts first.\n- AI Acknowledgment: you must check the box confirming that AI-generated content may contain inaccuracies before proceeding.\n| 🚨 Important: Fields listed in the Update Warning panel will have their existing values overwritten. There is no bulk undo — use Version History on individual videos to restore specific fields after a bulk run. |\nField Version History and Reverting AI Changes\nEvery AI-driven update to a metadata field is automatically tracked. You can view and restore any of the last 10 values per field at any time.\nOpening Version History\nOn any video’s Details page, click the clock icon to the left of the AI Generate Metadata button (tooltip: “View Version History”). The Version History panel opens on the right side of the page, showing a timestamped list of past update sessions.\nRestoring a Previous Version\nClick any session entry to open the Confirm Changes modal, which shows a Before / After comparison for every field changed in that session. From here:\n- Revert Change: restores a single field to its previous value.\n- Revert All Changes: restores all fields from that session at once.\nClick Save Changes on the video to commit the revert.\n| ℹ️ Note: Version History stores up to 10 entries per field by default. This limit is configurable per site — contact your Account Manager to adjust it. |\nAuto-Generation Metadata in Upload, Import, and MRSS Workflows\nAI Metadata generation can be triggered automatically as content enters Zype, so metadata is ready the moment a video is ingested.\nUpload Workflow\nOn the Upload Video page, three AI toggles are available:\n| Toggle | What it does |\n| Enable AI Transcription | Transcribes the video and generates SRT/VTT subtitles after upload completes. |\n| Enable AI Translation | Translates the generated transcript into configured target languages. |\n| Auto Generate Metadata | After transcription completes, automatically generates AI metadata using enabled field settings. |\nMRSS Feed Workflow\nWhen configuring an MRSS source, the same AI toggles are available in the feed settings. Enable AI Metadata Generation to automatically generate metadata for every video synced from that feed.\nPricing\nAs part of general availability, AI Metadata Generation is now available with usage-based pricing, measured per 1,000 tokens:\n| Token Type | Price Per 1000 Tokens | Included in Free-Tier |\n| AI Metadata Input Tokens | 0.0012 | 6,000,000 tokens a month |\n| AI Metadata Output Tokens | 0.0110 | 800,000 tokens a month |\nAll customers receive the monthly free tier shown above. Usage beyond the included free tier will be billed based on actual token consumption.\nHow token usage works\nAI Metadata Generation is priced based on token usage. Tokens are small units of text processed by the AI model. Input tokens represent the transcript and context sent to the AI, while output tokens represent the metadata generated by the AI.\nRelated Articles\n- Getting Started: Enabling AI Metadata in Zype\n- AI Metadata Settings Reference\n- Using the AI Wand Button on a Video\n- Bulk AI Metadata Generation\n- Field Version History and Reverting AI Changes\n- AI Metadata in Upload, Import, and MRSS Workflows\n- AI-Powered Metadata Generation — FAQ\nWas this article helpful?\nArticles in this section\n- Introducing Zype MCP Integrations\n- AI-Powered Metadata Generation\n- Introducing Dynamic Block Builder: Structured Programming Blocks for Zype Playout\n- Content Rule Profiles: Precise, Scalable Geo Restriction for Your Video Content\n- Introducing Zype Live 3: A New Foundation for Scalable Live Streaming\n- Enhanced Analytics 3 with 13-month Engagement Retention and Analytics 1 Retirement on January 30, 2026\n- Access Zype Analytics 3 Data via API\n- Introducing AI-Powered Translations & Subtitle Generation: Make Your Videos Multilingual\n- New High-Performance Player\n- New CTV & Web App Designs for a Modern Streaming Experience",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:49:00+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2xOUV9ubGYtQUJRdWlLOTBPTnJwZ2pQbHlUQ3hONktYZWN6XzJzQlI1Mi1ZZWpreGxsbHFscnl3eVRjY0REOW1KUmJmckhFdVZETEhEWFQ5SUhyU0RPS3h2OUh1N0dhN0JwaXlqZVdGWUJHaGVsSGxMNkRzUHp4UnFic2hkTHVtWUFPWjV4eXBGcmxqY2h4MEdTdHZ3bnQ3UUpiR1hpd0VVT3ZVUGN1NlRPckc0NEU?oc=5",
+        "title": "Fintech Startup Zype’s Owner Easy Platform Turns Profitable In FY26, Posts ₹5.3 Cr PAT - Inc42",
+        "text": "Fintech Startup Zype’s Owner Easy Platform Turns Profitable In FY26, Posts ₹5.3 Cr PAT - Inc42\nFintech Startup Zype’s Owner Easy Platform Turns Profitable In FY26, Posts ₹5.3 Cr PAT Inc42",
+        "source_type": "news",
+        "retrieved_at": "2026-12-23T07:49:04+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1NKTnlpTllBNFlRSm5XNG5xUGxUMlBnSWpBdUktaEgzTWZyWU56RlJhdXdsQnZrN1gyNDdsaWdyWFJDeGxMQW9QN3hjbUpYX3JSS2dqY3ZUdlhLMlBqY1FIYl9Fbkh3SzItZVNrN3U5UDJSOWpmRGJGdEZINVZtNmp30gGKAUFVX3lxTFBUcjdGTTY1X0Z0SEJDX3Y4WDc3d3JJRHVXQ1MxM21PdnltdnB1TTQ3SW1qSzg1ZG1lR1JSX0tReE1vRXJjYUZscGVtN3M2aDFHazlsSm9Xc1FVVWtOYWRyWXBGbVkxS09wYjI1T0prMmEyUUo0OF9McFJUSTZOcUN4VTYzMkdGNU1aQQ?oc=5",
+        "title": "Japanese firm backs fintech startup Zype in Series B - VCCircle",
+        "text": "Japanese firm backs fintech startup Zype in Series B - VCCircle\nJapanese firm backs fintech startup Zype in Series B VCCircle",
+        "source_type": "news",
+        "retrieved_at": "2026-12-23T07:49:05+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUJCaUh0eUJHSlZsdTgwZ05PQXVCeGFmNFlreVNSZnZqakR2STU4TkZrLWFxWWVZQjVQWXNUaC1NTl82RTVMV1dqNXVKZ1pJV05EZ2wtSC1DeEJ4bmRGWGJaUEMyT3QzUHU3RWRKOVFBLTJLNk1YZ3Yxd3RKQVdkVGNmSnB2M0ViYXc?oc=5",
+        "title": "Digital lender Zype raises Rs 90 Cr led by UNLEASH Capital Partners - YourStory.com",
+        "text": "Digital lender Zype raises Rs 90 Cr led by UNLEASH Capital Partners - YourStory.com\nDigital lender Zype raises Rs 90 Cr led by UNLEASH Capital Partners YourStory.com",
+        "source_type": "news",
+        "retrieved_at": "2026-12-23T07:49:06+00:00"
+      }
+    ],
+    "limitations": [
+      "1 retrieved page(s) were dropped because they did not match the confirmed company.",
+      "6 retrieved page(s) were not sent to the model because they were low-value, duplicate, or too short.",
+      "Model enrichment was skipped: Local model returned malformed JSON.",
+      "Headquarters was not confirmed from the retrieved sources.",
+      "Employee strength was not confirmed from the retrieved sources.",
+      "No named stakeholders were confirmed from the retrieved public sources."
+    ],
+    "offerings": [
+      {
+        "offering_id": "ai_compliance",
+        "name": "AI Regulatory Compliance & Governance",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "CISO",
+          "Chief Risk Officer"
+        ]
+      },
+      {
+        "offering_id": "ai_evaluation",
+        "name": "AI Evaluation & Assurance",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CTO",
+          "Chief AI Officer",
+          "Head of AI/ML",
+          "VP Engineering"
+        ]
+      },
+      {
+        "offering_id": "devrev_computer",
+        "name": "DevRev – Computer",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "Head of IT",
+          "Head of Enterprise Applications"
+        ]
+      },
+      {
+        "offering_id": "sdm",
+        "name": "Synthetic Data Management (SDM)",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CTO",
+          "VP Engineering",
+          "Head of QA",
+          "Head of Quality Engineering"
+        ]
+      },
+      {
+        "offering_id": "voice_ai",
+        "name": "Voice AI Evaluation",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "Head of Conversational AI",
+          "Head of Voice AI",
+          "Head of Contact Centre Technology",
+          "CTO"
+        ]
+      }
+    ],
+    "stakeholders": [],
+    "pitch": {
+      "observation": "About Us Zype is a first financial well-being & lifestyle app.",
+      "insight": "Fintech Zype raises Rs 146 crore",
+      "opportunity": "The retrieved sources describe the business, but they do not yet confirm a Qapitol buying need.",
+      "capability": "Qapitol discovery, limited to approved offering descriptions",
+      "discovery_question": "Which quality, data, or AI-control problem is currently hardest for Zype to evidence?",
+      "main_pitch": "About Us Zype is a first financial well-being & lifestyle app. Fintech Zype raises Rs 146 crore The retrieved sources describe the business, but they do not yet confirm a Qapitol buying need. That matters because outreach should stay tied to public evidence about Zype. Relevant capability to explore: Qapitol discovery, limited to approved offering descriptions. Which quality, data, or AI-control problem is currently hardest for Zype to evidence?",
+      "draft_only": true
+    }
+  },
+  "error": null,
+  "performance": {
+    "started_at": "2026-12-23T07:48:45+00:00",
+    "completed_at": "2026-12-23T07:50:00+00:00",
+    "stages": {
+      "identity_resolution": {
+        "duration_ms": 241
+      },
+      "research": {
+        "duration_ms": 20172
+      },
+      "llm_extraction": {
+        "duration_ms": 54735
+      }
+    },
+    "pages_fetched": 13,
+    "sources_retained": 12,
+    "llm_calls": 1,
+    "total_duration_ms": 75169
+  }
+}

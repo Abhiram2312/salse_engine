@@ -1,0 +1,36 @@
+id: ai_compliance
+name: AI Regulatory Compliance & Governance
+status: supported
+what_we_offer:
+  - AI regulatory intelligence
+  - Regulatory obligation mapping
+  - AI risk and compliance assessment
+  - Independent AI evaluation
+  - Compliance gap identification
+  - Audit-ready evidence generation
+  - Ongoing governance and monitoring
+frameworks:
+  currently_supported:
+    - EU AI Act
+    - India DPDP
+    - ISO/IEC 42001
+    - NIST AI RMF
+  upcoming_or_unconfirmed: []
+buying_signals:
+  - AI used in regulated or high-risk business processes
+  - AI governance initiatives
+  - AI risk management hiring
+  - Responsible AI programmes
+  - Regulatory or audit-related AI initiatives
+  - AI-based credit, insurance or healthcare decisions
+primary_stakeholders:
+  - CIO
+  - CTO
+  - CISO
+  - Chief Risk Officer
+  - Chief Compliance Officer
+  - Head of AI Governance
+  - Data Privacy leaders
+disqualifiers:
+  - Distinguish currently supported capabilities from upcoming or unconfirmed regulatory coverage
+  - Do not claim a regulatory gap without evidence of AI use in a relevant process

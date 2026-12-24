@@ -1,0 +1,32 @@
+{
+  "job_id": "be013695c47e464c8c7ea1600c1f7b2f",
+  "status": "needs_clarification",
+  "query": "zype",
+  "selected_website": null,
+  "message": "Multiple companies matched this name. Select the correct website.",
+  "candidates": [
+    {
+      "name": "Zype",
+      "website": "https://www.zypedigital.com",
+      "snippet": "ZYPE digital ® - is rated 4.7 stars by facebook, based on 21 reviews, 5.0 stars by google my business ZYPE digital ® - Rated #2 Web Designing Company, #7 SEO Company and #1 - Best Digital Marketing Company Hyderabad, India.",
+      "source_url": "https://www.zypedigital.com/",
+      "score": 0.92
+    },
+    {
+      "name": "Zype",
+      "website": "https://www.zype.com",
+      "snippet": "Zype runs live, linear and on-demand video for broadcasters, streaming networks, sports and ministries, from live streaming and playout to branded apps.",
+      "source_url": "https://www.zype.com/",
+      "score": 0.82
+    },
+    {
+      "name": "Zype",
+      "website": "https://www.getzype.com",
+      "snippet": "Get instant personal loan up to ₹5 lakh in 10 minutes on Zype . 100% digital process, approval in 60 seconds, instant loan transfer. Apply now.",
+      "source_url": "https://www.getzype.com/",
+      "score": 0.82
+    }
+  ],
+  "report": null,
+  "error": null
+}

@@ -1,0 +1,38 @@
+id: voice_ai
+name: Voice AI Evaluation
+status: supported
+what_we_offer:
+  - Independent voice agent evaluation
+  - Speech-to-text and text-to-speech testing
+  - Language and dialect evaluation
+  - Accent and noise resilience
+  - Latency and interruption testing
+  - Goal completion and workflow validation
+  - Human handoff and escalation testing
+  - Safety, PII and compliance evaluation
+ideal_prospects:
+  - Banks and financial institutions
+  - Insurance companies
+  - Healthcare providers
+  - Telecom companies
+  - Contact centres
+  - Conversational AI platforms
+  - Customer support technology providers
+buying_signals:
+  - Voicebot or AI calling deployments
+  - AI-powered collections
+  - Automated patient follow-ups
+  - Voice-based customer support
+  - Multilingual voice agents
+  - AI telecalling platforms
+  - Voice AI product launches or hiring
+primary_stakeholders:
+  - Head of Conversational AI
+  - Head of Voice AI
+  - Head of Contact Centre Technology
+  - CTO
+  - Head of AI Product
+  - VP Engineering
+disqualifiers:
+  - Generic chatbot or IVR presence is not enough without voice-AI evidence
+  - Industry match alone is not evidence of fit

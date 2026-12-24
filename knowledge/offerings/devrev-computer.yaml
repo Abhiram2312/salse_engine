@@ -1,0 +1,40 @@
+id: devrev_computer
+name: DevRev – Computer
+status: supported
+claims_policy: approved_material_only
+what_we_offer:
+  - Enterprise AI platform
+  - Enterprise search and answers
+  - Enterprise knowledge management
+  - AI-powered workflows
+  - AI agents and automation
+  - Customer support automation
+  - Agent assist and service desk automation
+  - Enterprise data integration through AirSync and Computer Memory
+ideal_prospects:
+  - Large enterprises
+  - BFSI
+  - Telecom
+  - Healthcare
+  - Technology and SaaS companies
+  - Enterprises with complex internal IT and support operations
+buying_signals:
+  - Fragmented enterprise systems
+  - Multiple disconnected business applications
+  - Complex customer support operations
+  - IT service management challenges
+  - Knowledge silos across departments
+  - Digital transformation initiatives
+  - Enterprise AI and workflow automation programmes
+primary_stakeholders:
+  - CIO
+  - CTO
+  - Head of IT
+  - Head of Enterprise Applications
+  - Head of Customer Support
+  - Head of Digital Transformation
+  - IT Operations leaders
+disqualifiers:
+  - Do not invent integrations, features, or implementation capabilities
+  - Industry match alone is not evidence of fit
+  - Require evidence of enterprise systems, support, ITSM, or knowledge-silo pain

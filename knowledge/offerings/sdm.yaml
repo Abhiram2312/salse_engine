@@ -1,0 +1,39 @@
+id: sdm
+name: Synthetic Data Management (SDM)
+status: supported
+what_we_offer:
+  - Production data masking
+  - PII discovery and protection
+  - Synthetic test data generation
+  - Referential integrity
+  - Structured and unstructured data support
+  - Large-scale and deterministic data generation
+  - API and CI/CD-integrated test-data workflows
+ideal_prospects:
+  - Banking and financial services
+  - Insurance
+  - Fintech
+  - Healthcare
+  - Telecom
+  - Retail and e-commerce
+  - SaaS and enterprise software
+  - Logistics and manufacturing
+buying_signals:
+  - Large-scale software testing operations
+  - Multiple interconnected databases
+  - Sensitive production data used in QA environments
+  - Frequent regression and integration testing
+  - Test automation and CI/CD initiatives
+  - Test data refresh or masking challenges
+  - Insufficient edge-case and negative-scenario coverage
+primary_stakeholders:
+  - CTO
+  - VP Engineering
+  - Head of QA
+  - Head of Quality Engineering
+  - Head of Test Automation
+  - Head of Data Engineering
+disqualifiers:
+  - Do not treat data volume alone as a requirement for SDM
+  - Industry match alone is not evidence of fit
+  - Require company-specific testing, QA, or sensitive-data evidence

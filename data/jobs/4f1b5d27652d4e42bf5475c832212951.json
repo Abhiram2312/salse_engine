@@ -1,0 +1,334 @@
+{
+  "job_id": "4f1b5d27652d4e42bf5475c832212951",
+  "status": "completed",
+  "query": "https://www.getzype.com",
+  "selected_website": null,
+  "message": "Phase 1 research completed.",
+  "candidates": [],
+  "report": {
+    "company": {
+      "name": "Zype",
+      "website": "https://www.getzype.com",
+      "input_query": "https://www.getzype.com",
+      "identity_source_url": "https://www.getzype.com",
+      "india_relevance": "India presence is supported by retrieved public sources."
+    },
+    "intelligence": {
+      "company_name": "Zype",
+      "website": "https://www.getzype.com",
+      "headquarters": null,
+      "indian_locations": [
+        "Bengaluru",
+        "Mumbai"
+      ],
+      "industry": "Digital lending",
+      "sub_industry": "Personal Loans, Financial Well-being Apps",
+      "business_model": "Zype is a first financial well-being & lifestyle app.",
+      "products_services": [
+        "Personal loans",
+        "Instant personal loans up to ₹5 lakh",
+        "Money management tools"
+      ],
+      "employee_strength": null,
+      "business_segments": [],
+      "customers_or_markets": [
+        "Salaried borrowers in India",
+        "Fintech",
+        "Individuals in need of instant personal loans"
+      ],
+      "technology_notes": [
+        "The company describes a fully digital process.",
+        "Public pages describe digital KYC checks.",
+        "Public pages mention open APIs.",
+        "Fully digital user experience",
+        "100% Digital Process Approval in 60 Seconds Instant Disbursal"
+      ],
+      "ai_notes": [],
+      "trigger_notes": [
+        "Fintech Zype raises Rs 146 crore",
+        "Japanese firm backs fintech startup Zype in Series B - VCCircle",
+        "Digital lender Zype raises Rs 90 Cr led by UNLEASH Capital Partners - YourStory"
+      ]
+    },
+    "findings": [
+      {
+        "claim": "Zype is a first financial well-being & lifestyle app.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/about-us/",
+        "observed_at": null,
+        "evidence": "Zype is a first financial well-being & lifestyle app.",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Bengaluru is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/contact-us/",
+        "observed_at": null,
+        "evidence": "- Bangalore",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Mumbai is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/contact-us/",
+        "observed_at": null,
+        "evidence": "- Mumbai",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe personal loans.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "Get a personal loan up to ₹5 lakh",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe the company in the digital lending space.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "Zype is a digital lending app",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "The company describes a fully digital process.",
+        "category": "technology",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "100% Digital Process Approval in 60 Seconds Instant Disbursal",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe digital KYC checks.",
+        "category": "technology",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "Finish a quick KYC, choose your tenure and get the money in your bank account",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Fintech Zype raises Rs 146 crore",
+        "category": "trigger",
+        "source_url": "https://www.getzype.com/media/",
+        "observed_at": null,
+        "evidence": "Fintech Zype raises Rs 146 crore",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Japanese firm backs fintech startup Zype in Series B - VCCircle",
+        "category": "trigger",
+        "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1NKTnlpTllBNFlRSm5XNG5xUGxUMlBnSWpBdUktaEgzTWZyWU56RlJhdXdsQnZrN1gyNDdsaWdyWFJDeGxMQW9QN3hjbUpYX3JSS2dqY3ZUdlhLMlBqY1FIYl9Fbkh3SzItZVNrN3U5UDJSOWpmRGJGdEZINVZtNmp30gGKAUFVX3lxTFBUcjdGTTY1X0Z0SEJDX3Y4WDc3d3JJRHVXQ1MxM21PdnltdnB1TTQ3SW1qSzg1ZG1lR1JSX0tReE1vRXJjYUZscGVtN3M2aDFHazlsSm9Xc1FVVWtOYWRyWXBGbVkxS09wYjI1T0prMmEyUUo0OF9McFJUSTZOcUN4VTYzMkdGNU1aQQ?oc=5",
+        "observed_at": null,
+        "evidence": "Japanese firm backs fintech startup Zype in Series B - VCCircle",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Zype is a fintech company that provides personal loans up to ₹5 lakh.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/about-us/",
+        "observed_at": null,
+        "evidence": "Zype is a first financial well-being & lifestyle app. We help our customers make their aspirational lifestyle affordable while helping them make responsible financial decisions & positively contribute to their financial well-being.",
+        "confidence": "high",
+        "kind": "fact"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.getzype.com",
+        "title": "Zype: Instant Personal Loan App - Loans up to ₹5 Lakh",
+        "text": "Borrow ₹3,000 to ₹5 lakh\nTake only what you need, from a small top-up to a big expense.\nGet a personal loan up to ₹5 lakh\nMoney in your bank in 10 minutes\n₹5 lakh in 10 minutes\n100% Digital Process Approval in 60 Seconds Instant Disbursal\nYour three-digit score and a credit report summary, in three simple steps.\nFrom last-minute travel plans to urgent home repairs, get up to ₹5 lakh loan when you need it. Check your offer with just your PAN and basic details. Repay in monthly EMIs that fit your salary.\nCheck eligibilityTake only what you need, from a small top-up to a big expense.\nApproved in minutes, then the money goes straight to your bank account.\nNothing to pledge, nothing to print. Apply, sign and get funds online.\nYour interest rate, processing fee, EMI and total repayment are all on the screen upfront, before you take the loan.\nYou will also see the exact amount that reaches your bank account. No extra charges. No hidden fees.\nFrom your phone to your bank account, all online.\nTakes 2 minutes. No documents needed.\nVerify your mobile number and enter PAN, employment & income details. Takes under 2 minutes.\nView your eligible loan amount and interest rate.\nFinish a quick KYC, choose your tenure and get the money in your bank account.\nWatch our latest ads.\nTape se mat karo ghar ka renovation. Get personal loan on Zype, take zero tension!\nEmergency ho ya urgency, paiso ka tension kyun lena? Zype hai na!\nHar cheez ke liye loan! Get it in 10 minutes.\nLoans on Zype are disbursed by RBI-registered NBFCs. Zype is a digital lending app. The name of the NBFC lending to you is shown in your Key Facts Statement before you sign the loan agreement.\nZype is a digital lending platform for salaried people to borrow ₹3,000 to ₹5 lakh, repaid over 6 to 36 months. The loans are given by RBI-registered NBFCs. Read more about Zype’s personal loan.\nDownload the Zype loan app. Verify your mobile number and enter basic details like your PAN and employment details to check your loan offer. After you are approved for a loan, complete your KYC, review your Key Facts Statement and e-sign loan agreement. The money will be disbursed directly to your bank account.\nOn Zype, interest rates range from 18% to 34% per year, based on your profile. The processing fee is 2% to 6% of your loan amount (plus GST). This amount is deducted from your loan before it reaches your bank account.\nThis is our basic eligibility criteria for a loan:\nYour EMI is automatically debited from your bank account every month on the due date. You can also pay early or close your loan anytime through the Zype app, with no extra charges.\nYou can apply for a ₹1 lakh loan on the Zype app in 3 simple steps. Enter your mobile number, PAN and income details. After you’re approved, check your loan offer and interest rate. Complete KYC to get the money in your bank account.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:50:24+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/job-openings/",
+        "title": "Browse Current Job Openings at Zype",
+        "text": "We’re looking for passionate people to join out mission. We value flat hierarchies, clear communication, and full ownership and responsibility\nHear from #ZypeTribe\nWe are an organization that believes in a culture of ownership, passionately seeking excellence in execution & challenging the status quo every day.\nIf that sounds like a culture you would like to be part of & you want to positively contribute towards the rapid evolution that is improving financial well-being & growth for millions of Indians, reach out to us at hrbp@respo.co.in",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:50:25+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/about-us/",
+        "title": "About Zype: Personal Loan App for Loans up to 5 lakhs",
+        "text": "About Us\nZype is a first financial well-being & lifestyle app. We help our customers make their aspirational lifestyle affordable while helping them make responsible financial decisions & positively contribute to their financial well-being.\nWith a fully digital & seamless user experience, we are helping the next generation of users to get instant loan & always have access to money when they need it. This combined with Zype’s intuitive money management tools can help them manage their spending, get bill reminders & make timely payments, all on one single app.\nAt Zype, we challenge ourselves daily to deliver an exceptional experience to our users. We are passionate about what we do & leverage the latest technology to add outstanding value to the lives of our customers.\nOur Mission\nEnable the financial wellbeing of our users,\ntoday & tomorrow.\nGives digital generation of borrower’s access\nto instant & transparent loan so that they\ncan do more with their life.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:50:25+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/contact-us/",
+        "title": "Contact Us for a Personal Loan - Zype",
+        "text": "Get in touch\nContact information\nReach out to us. We’re happy to hear from you\nCorporate Office\nOur Locations\n- Mumbai\n- Bangalore\nNote: Customers are advised not to share any sensitive personal information or authentication credentials with customer support, including OTPs, UPI PINs, passwords, CVV, full card details, bank login credentials, or Aadhaar numbers, while raising support requests.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:50:26+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/media/",
+        "title": "Zype in the Media: News Coverage and Press Mentions",
+        "text": "Skip to content\nHome\nPersonal Loan\nCalculators\nPersonal Loan EMI Calculator\nPersonal Loan Eligibility Calculator\nPersonal Loan Foreclosure Calculator\nHelp Center\nHome\nPersonal Loan\nCalculators\nPersonal Loan EMI Calculator\nPersonal Loan Eligibility Calculator\nPersonal Loan Foreclosure Calculator\nHelp Center\nCheck Credit Score\nFREE\nGet a personal loan up to ₹5 lakh\nMoney in your bank in 10 minutes\n₹5 lakh in 10 minutes\nCheck Eligibility\nMedia\nThe Times of India\nFintech Zype raises Rs 146 crore\nRead more\nThe Economic Times\nFintech Zype raises Rs 146 crore\nRead more\nMoney Control\nFintech Zype raises Rs 146 crore in a funding round led by Xponentia Capital\nRead more\nOutlook India\nFintech Start-Up Zype Raises Rs 146 Crore From Xponentia Capital\nRead more\nLive Mint\nXponentia Capital leads $18 mn round in stealth mode startup\nRead more\nYour Story\nXponentia Capital leads Rs 146 Cr investment in fintech startup Zype\nRead more\nFree Press Journal\nFintech Zype raises Rs 146 crore\nRead more\nINC42\nXponentia Capital Leads Fintech Startup Zype’s INR 146 Cr Funding\nRead more\nB W Disrupt\nStartup Zype Raises $18 Mn From Xponentia Capital\nRead more\nV C Circle\nXponentia Capital Makes First Investment From New Fund\nRead more",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:50:27+00:00"
+      },
+      {
+        "url": "https://www.zype.com/",
+        "title": "Zype | Live, Linear and On-Demand Video Infrastructure",
+        "text": "How Nine streamlined channel programming.\nKate Sturgess\nHead of 9Now Programming & Operations, Nine\nCore Products\nBy Industry\nCore Products\nBy Industry\nZYPE PLATFORM\nRun recurring live, linear and on-demand video from one platform that fits the systems you already use.\nWHY ZYPE\nConnect Zype to your current systems through open APIs. Keep the tools that work and replace the ones that don’t.\nReduce manual handoffs across live, linear, and on-demand services.\nUse self-service tools and open APIs without building every component in-house.\nStart with what you need now and add products as priorities change.\nTHE ZYPE PLATFORM\nGet produced feeds out to every destination, and keep the recording.\nBuild linear channels from live feeds and your library.\nKeep the library, metadata and access rules in one place.\nReach branded apps and partner platforms without an app team.\nLIVE + PLAYOUT\nLive handles the incoming stream. Playout determines where live and on-demand content appears within a channel schedule. Use them independently or together.\nPLATFORM CAPABILITIES\nConnect Zype to the CMS, ad stack and tools you already run.\nAds, subscriptions and rentals across live, linear and VOD.\nSee what's watched, where, and how each channel performs.\nControl who can watch, where, and on which plan.\nGenerate metadata, transcripts and translations without manual work.\nCUSTOMER RESULTS\nKate Sturgess\nHead of 9Now Programming & Operations, Nine\nStuart Shapiro\nFounder, Night Flight\nRyan Dadd\nSVP of Digital, Outside TV\nFive production teams and 33 external programmers feed one Zype library, with about 15 live streams a week.\nJustin Peterson\nExecutive Director of IT, Andrew Wommack Ministries\nSOLUTIONS\n24/7 station streams, breaking news and programming across markets.\nAlways-on channels, live and VOD in one schedule, and FAST distribution.\nRecurring events, simultaneous streams, replay and catch-up.\nLive services, a scheduled channel between them and a growing library.\nTurn existing libraries into channels, apps and revenue.\nRESOURCES\nDiscuss your technical and operational requirements with the Zype team.",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:50:30+00:00"
+      },
+      {
+        "url": "https://economictimes.indiatimes.com/company/zype-technologies-private-limited/U72200KA2016PTC086756",
+        "title": "Zype Technologies Private Limited  Information - Zype Technologies Private Limited  Company Profile, Zype Technologies Private Limited  News on The Economic Times",
+        "text": "Zype Technologies Private Limited\nZype Technologies Private Limited is an Indian Non-Government Company. It's a private company and is classified as'company limited by shares'.\nCompany's authorized capital stands at Rs 1.0 lakhs and has 100.0% paid-up capital which is Rs 1.0 lakhs.\nZype Technologies Private Limited is majorly in Business Services business and currently, company operations are active.\nCompany is registered in Bangalore (Karnataka) Registrar Office. Zype Technologies Private Limited registered address is Flat No. A-1301, Oak Block, Greenage Apartment Near Oxford College, Bommanahalli BANGALORE Karnataka INDIA 560068.\nCompany's authorized capital stands at Rs 1.0 lakhs and has 100.0% paid-up capital which is Rs 1.0 lakhs.\nZype Technologies Private Limited is majorly in Business Services business and currently, company operations are active.\nCompany is registered in Bangalore (Karnataka) Registrar Office. Zype Technologies Private Limited registered address is Flat No. A-1301, Oak Block, Greenage Apartment Near Oxford College, Bommanahalli BANGALORE Karnataka INDIA 560068.\nZype Technologies Private Limited Details\n| CIN | U72200KA2016PTC086756 |\n| Status | ACTIVE |\n| Company Category | Company Limited by Shares |\n| Company Sub-category | Indian Non-Government Company |\n| Company Class | Private |\n| Business Activity | Business Services |\n| Authorized Capital | 1.0 lakhs |\n| Paid-up Capital | 1.0 lakhs |\n| Paid-up Capital % | 100.0 |\n| Registrar Office City | Bangalore |\n| Registered State | Karnataka |\n| Registration Date | 08 Mar, 2016 |\nZype Technologies Private Limited News\nNo news available.\n*Ministry of Corporate Affairs, 2019, Company/LLP Data, (Government of India administrative body to govern and regulate corporate affairs through the Companies Act 1956 & 2013 including other allied Acts, Bills and Rules) http://www.mca.gov.in/, Updated as on 01 Mar, 2016.\nPlease Note: Data on this page may not be updated vis-à-vis company's current credentials.",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:50:32+00:00"
+      },
+      {
+        "url": "https://www.zypedigital.com/",
+        "title": "ZYPE Digital - Best Digital Marketing Agency in Hyderabad, India",
+        "text": "IND +91 90009 60516\n,\nUSA +1 336 546 9999\nLogin\nRegister\nRequest a Call\nToggle navigation\nCompany\nAbout ZYPE digital\nWhy Us\nOur Story\nOur Leadership\nOur Team\nEngagement Models\nOur Clients\nZYPE Academy\nServices\nWeb Design & Development\nWebsite Design & Development\nMobile App Development\nE-Commerce Development\nLanding Page Designs\nHosting Services\nWebsite Maintainance\nFrameworks\nPHP Development\nCodeigniter Development\nLaravel Development\nCMS Development\nWordpress Development\nMagento Development\nWoo-Commerce Development\nDigital Marketing\nSearch Engine Optimization (SEO)\nSocial Media Optimization (SMO)\nPay Per Click (PPC)\nOnline Reputation Management\nContent Writing Services\nWeb Traffic Management\nConversion Rate Optimization\nSocial Media Management\nBranding\nLogo Design\nUX Design\nBusiness Card Design\nBrochure Design\nSocial Media Design\nPresentation Design\nStationary Design\nHording Design\nCareers\nCurrent Openings\nApply for a Job\nLife @ ZypeDigital\nBlog\nPortfolio\nContact",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:50:33+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2xOUV9ubGYtQUJRdWlLOTBPTnJwZ2pQbHlUQ3hONktYZWN6XzJzQlI1Mi1ZZWpreGxsbHFscnl3eVRjY0REOW1KUmJmckhFdVZETEhEWFQ5SUhyU0RPS3h2OUh1N0dhN0JwaXlqZVdGWUJHaGVsSGxMNkRzUHp4UnFic2hkTHVtWUFPWjV4eXBGcmxqY2h4MEdTdHZ3bnQ3UUpiR1hpd0VVT3ZVUGN1NlRPckc0NEU?oc=5",
+        "title": "Fintech Startup Zype’s Owner Easy Platform Turns Profitable In FY26, Posts ₹5.3 Cr PAT - Inc42",
+        "text": "Fintech Startup Zype’s Owner Easy Platform Turns Profitable In FY26, Posts ₹5.3 Cr PAT - Inc42\nFintech Startup Zype’s Owner Easy Platform Turns Profitable In FY26, Posts ₹5.3 Cr PAT Inc42",
+        "source_type": "news",
+        "retrieved_at": "2026-12-23T07:50:39+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1NKTnlpTllBNFlRSm5XNG5xUGxUMlBnSWpBdUktaEgzTWZyWU56RlJhdXdsQnZrN1gyNDdsaWdyWFJDeGxMQW9QN3hjbUpYX3JSS2dqY3ZUdlhLMlBqY1FIYl9Fbkh3SzItZVNrN3U5UDJSOWpmRGJGdEZINVZtNmp30gGKAUFVX3lxTFBUcjdGTTY1X0Z0SEJDX3Y4WDc3d3JJRHVXQ1MxM21PdnltdnB1TTQ3SW1qSzg1ZG1lR1JSX0tReE1vRXJjYUZscGVtN3M2aDFHazlsSm9Xc1FVVWtOYWRyWXBGbVkxS09wYjI1T0prMmEyUUo0OF9McFJUSTZOcUN4VTYzMkdGNU1aQQ?oc=5",
+        "title": "Japanese firm backs fintech startup Zype in Series B - VCCircle",
+        "text": "Japanese firm backs fintech startup Zype in Series B - VCCircle\nJapanese firm backs fintech startup Zype in Series B VCCircle",
+        "source_type": "news",
+        "retrieved_at": "2026-12-23T07:50:40+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUJCaUh0eUJHSlZsdTgwZ05PQXVCeGFmNFlreVNSZnZqakR2STU4TkZrLWFxWWVZQjVQWXNUaC1NTl82RTVMV1dqNXVKZ1pJV05EZ2wtSC1DeEJ4bmRGWGJaUEMyT3QzUHU3RWRKOVFBLTJLNk1YZ3Yxd3RKQVdkVGNmSnB2M0ViYXc?oc=5",
+        "title": "Digital lender Zype raises Rs 90 Cr led by UNLEASH Capital Partners - YourStory.com",
+        "text": "Digital lender Zype raises Rs 90 Cr led by UNLEASH Capital Partners - YourStory.com\nDigital lender Zype raises Rs 90 Cr led by UNLEASH Capital Partners YourStory.com",
+        "source_type": "news",
+        "retrieved_at": "2026-12-23T07:50:40+00:00"
+      }
+    ],
+    "limitations": [
+      "1 retrieved page(s) were dropped because they did not match the confirmed company.",
+      "5 retrieved page(s) were not sent to the model because they were low-value, duplicate, or too short.",
+      "Headquarters was not confirmed from the retrieved sources.",
+      "Employee strength was not confirmed from the retrieved sources.",
+      "No named stakeholders were confirmed from the retrieved public sources."
+    ],
+    "offerings": [
+      {
+        "offering_id": "ai_compliance",
+        "name": "AI Regulatory Compliance & Governance",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "CISO",
+          "Chief Risk Officer"
+        ]
+      },
+      {
+        "offering_id": "ai_evaluation",
+        "name": "AI Evaluation & Assurance",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CTO",
+          "Chief AI Officer",
+          "Head of AI/ML",
+          "VP Engineering"
+        ]
+      },
+      {
+        "offering_id": "devrev_computer",
+        "name": "DevRev – Computer",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "Head of IT",
+          "Head of Enterprise Applications"
+        ]
+      },
+      {
+        "offering_id": "sdm",
+        "name": "Synthetic Data Management (SDM)",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CTO",
+          "VP Engineering",
+          "Head of QA",
+          "Head of Quality Engineering"
+        ]
+      },
+      {
+        "offering_id": "voice_ai",
+        "name": "Voice AI Evaluation",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "Head of Conversational AI",
+          "Head of Voice AI",
+          "Head of Contact Centre Technology",
+          "CTO"
+        ]
+      }
+    ],
+    "stakeholders": [],
+    "pitch": {
+      "observation": "Zype is a first financial well-being & lifestyle app.",
+      "insight": "Fintech Zype raises Rs 146 crore",
+      "opportunity": "The retrieved sources describe the business, but they do not yet confirm a Qapitol buying need.",
+      "capability": "Qapitol discovery, limited to approved offering descriptions",
+      "discovery_question": "Which quality, data, or AI-control problem is currently hardest for Zype to evidence?",
+      "main_pitch": "Zype is a first financial well-being & lifestyle app. Fintech Zype raises Rs 146 crore The retrieved sources describe the business, but they do not yet confirm a Qapitol buying need. That matters because outreach should stay tied to public evidence about Zype. Relevant capability to explore: Qapitol discovery, limited to approved offering descriptions. Which quality, data, or AI-control problem is currently hardest for Zype to evidence?",
+      "draft_only": true
+    }
+  },
+  "error": null,
+  "performance": {
+    "started_at": "2026-12-23T07:50:24+00:00",
+    "completed_at": "2026-12-23T07:51:29+00:00",
+    "stages": {
+      "identity_resolution": {
+        "duration_ms": 217
+      },
+      "research": {
+        "duration_ms": 16446
+      },
+      "llm_extraction": {
+        "duration_ms": 48410
+      }
+    },
+    "pages_fetched": 12,
+    "sources_retained": 11,
+    "llm_calls": 1,
+    "total_duration_ms": 65095
+  }
+}

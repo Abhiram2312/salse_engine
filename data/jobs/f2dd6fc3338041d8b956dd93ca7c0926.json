@@ -1,0 +1,29 @@
+{
+  "job_id": "f2dd6fc3338041d8b956dd93ca7c0926",
+  "status": "failed",
+  "query": "https://www.getzype.com",
+  "selected_website": null,
+  "message": "Research failed.",
+  "candidates": [],
+  "report": null,
+  "error": "Expecting ',' delimiter: line 57 column 7 (char 2349)",
+  "performance": {
+    "started_at": "2026-12-23T07:45:07+00:00",
+    "completed_at": "2026-12-23T07:46:07+00:00",
+    "stages": {
+      "identity_resolution": {
+        "duration_ms": 222
+      },
+      "research": {
+        "duration_ms": 18921
+      },
+      "llm_extraction": {
+        "duration_ms": 41077
+      }
+    },
+    "pages_fetched": 8,
+    "sources_retained": 8,
+    "llm_calls": 0,
+    "total_duration_ms": 60231
+  }
+}

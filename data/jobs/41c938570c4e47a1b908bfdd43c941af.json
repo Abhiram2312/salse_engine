@@ -1,0 +1,38 @@
+{
+  "job_id": "41c938570c4e47a1b908bfdd43c941af",
+  "status": "needs_clarification",
+  "query": "zype",
+  "selected_website": null,
+  "message": "Multiple companies matched this name. Select the correct website.",
+  "candidates": [
+    {
+      "name": "Zype",
+      "website": "https://www.getzype.com",
+      "snippet": "Get instant personal loan up to ₹5 lakh in 10 minutes on Zype. 100% digital process, approval in 60 seconds, instant loan …",
+      "source_url": "https://www.getzype.com/",
+      "score": 0.82
+    },
+    {
+      "name": "Zype",
+      "website": "https://www.zype.com",
+      "snippet": "Zype runs live, linear and on-demand video for broadcasters, streaming networks, sports and ministries, from live streaming …",
+      "source_url": "https://www.zype.com/",
+      "score": 0.82
+    }
+  ],
+  "report": null,
+  "error": null,
+  "performance": {
+    "started_at": "2026-12-23T07:23:52+00:00",
+    "completed_at": "2026-12-23T07:24:03+00:00",
+    "stages": {
+      "identity_resolution": {
+        "duration_ms": 11108
+      }
+    },
+    "pages_fetched": 0,
+    "sources_retained": 0,
+    "llm_calls": 0,
+    "total_duration_ms": 11113
+  }
+}

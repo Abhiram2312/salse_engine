@@ -1,0 +1,324 @@
+{
+  "job_id": "9765345f9c6e4e509e6f06142d0eaf5b",
+  "status": "completed",
+  "query": "https://www.getzype.com",
+  "selected_website": null,
+  "message": "Phase 1 research completed.",
+  "candidates": [],
+  "report": {
+    "company": {
+      "name": "Getzype",
+      "website": "https://www.getzype.com",
+      "input_query": "https://www.getzype.com",
+      "identity_source_url": "https://www.getzype.com",
+      "india_relevance": "India presence is supported by retrieved public sources."
+    },
+    "intelligence": {
+      "company_name": "Getzype",
+      "website": "https://www.getzype.com",
+      "headquarters": "Our Locations",
+      "indian_locations": [
+        "Bengaluru",
+        "Mumbai",
+        "Bangalore"
+      ],
+      "industry": "Digital lending",
+      "sub_industry": null,
+      "business_model": "Fintech, personal loan app",
+      "products_services": [
+        "Personal loans",
+        "Instant Personal Loan Online - Apply for up to ₹5 lakhs",
+        "Personal loans up to ₹5 lakh",
+        "100% digital process",
+        "Instant disbursement in 10 minutes"
+      ],
+      "employee_strength": null,
+      "business_segments": [],
+      "customers_or_markets": [
+        "Salaried borrowers in India",
+        "Fintech",
+        "Individuals seeking personal loans for various needs such as travel, home repairs"
+      ],
+      "technology_notes": [
+        "The company describes a fully digital process.",
+        "Public pages describe digital KYC checks.",
+        "Public pages mention RAG systems.",
+        "Public pages mention LLM systems.",
+        "Fully digital and seamless user experience",
+        "Intuitive money management tools"
+      ],
+      "ai_notes": [
+        "Public pages mention LLM systems."
+      ],
+      "trigger_notes": [
+        "Fintech Zype raises Rs 146 crore"
+      ]
+    },
+    "findings": [
+      {
+        "claim": "Bengaluru is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/contact-us/",
+        "observed_at": null,
+        "evidence": "- Bangalore",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Mumbai is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/contact-us/",
+        "observed_at": null,
+        "evidence": "- Mumbai",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe personal loans.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "Get a personal loan up to ₹5 lakh",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "The company publishes Instant Personal Loan Online - Apply for up to ₹5 lakhs.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/personal-loan/",
+        "observed_at": null,
+        "evidence": "- Home\n- Personal Loan\nSelect Language :\nInstant Personal Loans for Every Need Online\n- Loans from ₹3,000 to ₹5,00,000\n- Quick Approval in 60 Seconds\n- Safe & RBI-Compliant Lending",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe the company in the digital lending space.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "Zype is a digital lending app",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "A source states the location as Our Locations.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/contact-us/",
+        "observed_at": null,
+        "evidence": "Corporate Office",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "The company describes a fully digital process.",
+        "category": "technology",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "100% Digital Process Approval in 60 Seconds Instant Disbursal",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages describe digital KYC checks.",
+        "category": "technology",
+        "source_url": "https://www.getzype.com",
+        "observed_at": null,
+        "evidence": "Finish a quick KYC, choose your tenure and get the money in your bank account",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages mention LLM systems.",
+        "category": "ai",
+        "source_url": "https://www.getzype.com/personal-loan/",
+        "observed_at": null,
+        "evidence": "The loan is repaid through Equated Monthly Installments (EMIs) over a specified, customizable EMI Calculator, ranging from a few months up to several years",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Fintech Zype raises Rs 146 crore",
+        "category": "trigger",
+        "source_url": "https://www.getzype.com/media/",
+        "observed_at": null,
+        "evidence": "Fintech Zype raises Rs 146 crore",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Getzype is a fintech company focused on personal loans.",
+        "category": "profile",
+        "source_url": "https://www.getzype.com/about-us/",
+        "observed_at": null,
+        "evidence": "Zype is a first financial well-being & lifestyle app. We help our customers make their aspirational lifestyle affordable while helping them make responsible financial decisions & positively contribute to their financial well-being.",
+        "confidence": "high",
+        "kind": "fact"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.getzype.com",
+        "title": "Zype: Instant Personal Loan App - Loans up to ₹5 Lakh",
+        "text": "Borrow ₹3,000 to ₹5 lakh\nTake only what you need, from a small top-up to a big expense.\nGet a personal loan up to ₹5 lakh\nMoney in your bank in 10 minutes\n₹5 lakh in 10 minutes\n100% Digital Process Approval in 60 Seconds Instant Disbursal\nYour three-digit score and a credit report summary, in three simple steps.\nFrom last-minute travel plans to urgent home repairs, get up to ₹5 lakh loan when you need it. Check your offer with just your PAN and basic details. Repay in monthly EMIs that fit your salary.\nCheck eligibilityTake only what you need, from a small top-up to a big expense.\nApproved in minutes, then the money goes straight to your bank account.\nNothing to pledge, nothing to print. Apply, sign and get funds online.\nYour interest rate, processing fee, EMI and total repayment are all on the screen upfront, before you take the loan.\nYou will also see the exact amount that reaches your bank account. No extra charges. No hidden fees.\nFrom your phone to your bank account, all online.\nTakes 2 minutes. No documents needed.\nVerify your mobile number and enter PAN, employment & income details. Takes under 2 minutes.\nView your eligible loan amount and interest rate.\nFinish a quick KYC, choose your tenure and get the money in your bank account.\nWatch our latest ads.\nTape se mat karo ghar ka renovation. Get personal loan on Zype, take zero tension!\nEmergency ho ya urgency, paiso ka tension kyun lena? Zype hai na!\nHar cheez ke liye loan! Get it in 10 minutes.\nLoans on Zype are disbursed by RBI-registered NBFCs. Zype is a digital lending app. The name of the NBFC lending to you is shown in your Key Facts Statement before you sign the loan agreement.\nZype is a digital lending platform for salaried people to borrow ₹3,000 to ₹5 lakh, repaid over 6 to 36 months. The loans are given by RBI-registered NBFCs. Read more about Zype’s personal loan.\nDownload the Zype loan app. Verify your mobile number and enter basic details like your PAN and employment details to check your loan offer. After you are approved for a loan, complete your KYC, review your Key Facts Statement and e-sign loan agreement. The money will be disbursed directly to your bank account.\nOn Zype, interest rates range from 18% to 34% per year, based on your profile. The processing fee is 2% to 6% of your loan amount (plus GST). This amount is deducted from your loan before it reaches your bank account.\nThis is our basic eligibility criteria for a loan:\nYour EMI is automatically debited from your bank account every month on the due date. You can also pay early or close your loan anytime through the Zype app, with no extra charges.\nYou can apply for a ₹1 lakh loan on the Zype app in 3 simple steps. Enter your mobile number, PAN and income details. After you’re approved, check your loan offer and interest rate. Complete KYC to get the money in your bank account.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:46:38+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/job-openings/",
+        "title": "Browse Current Job Openings at Zype",
+        "text": "We’re looking for passionate people to join out mission. We value flat hierarchies, clear communication, and full ownership and responsibility\nHear from #ZypeTribe\nWe are an organization that believes in a culture of ownership, passionately seeking excellence in execution & challenging the status quo every day.\nIf that sounds like a culture you would like to be part of & you want to positively contribute towards the rapid evolution that is improving financial well-being & growth for millions of Indians, reach out to us at hrbp@respo.co.in",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:46:39+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/about-us/",
+        "title": "About Zype: Personal Loan App for Loans up to 5 lakhs",
+        "text": "About Us\nZype is a first financial well-being & lifestyle app. We help our customers make their aspirational lifestyle affordable while helping them make responsible financial decisions & positively contribute to their financial well-being.\nWith a fully digital & seamless user experience, we are helping the next generation of users to get instant loan & always have access to money when they need it. This combined with Zype’s intuitive money management tools can help them manage their spending, get bill reminders & make timely payments, all on one single app.\nAt Zype, we challenge ourselves daily to deliver an exceptional experience to our users. We are passionate about what we do & leverage the latest technology to add outstanding value to the lives of our customers.\nOur Mission\nEnable the financial wellbeing of our users,\ntoday & tomorrow.\nGives digital generation of borrower’s access\nto instant & transparent loan so that they\ncan do more with their life.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:46:39+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/contact-us/",
+        "title": "Contact Us for a Personal Loan - Zype",
+        "text": "Get in touch\nContact information\nReach out to us. We’re happy to hear from you\nCorporate Office\nOur Locations\n- Mumbai\n- Bangalore\nNote: Customers are advised not to share any sensitive personal information or authentication credentials with customer support, including OTPs, UPI PINs, passwords, CVV, full card details, bank login credentials, or Aadhaar numbers, while raising support requests.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:46:40+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/media/",
+        "title": "Zype in the Media: News Coverage and Press Mentions",
+        "text": "Skip to content\nHome\nPersonal Loan\nCalculators\nPersonal Loan EMI Calculator\nPersonal Loan Eligibility Calculator\nPersonal Loan Foreclosure Calculator\nHelp Center\nHome\nPersonal Loan\nCalculators\nPersonal Loan EMI Calculator\nPersonal Loan Eligibility Calculator\nPersonal Loan Foreclosure Calculator\nHelp Center\nCheck Credit Score\nFREE\nGet a personal loan up to ₹5 lakh\nMoney in your bank in 10 minutes\n₹5 lakh in 10 minutes\nCheck Eligibility\nMedia\nThe Times of India\nFintech Zype raises Rs 146 crore\nRead more\nThe Economic Times\nFintech Zype raises Rs 146 crore\nRead more\nMoney Control\nFintech Zype raises Rs 146 crore in a funding round led by Xponentia Capital\nRead more\nOutlook India\nFintech Start-Up Zype Raises Rs 146 Crore From Xponentia Capital\nRead more\nLive Mint\nXponentia Capital leads $18 mn round in stealth mode startup\nRead more\nYour Story\nXponentia Capital leads Rs 146 Cr investment in fintech startup Zype\nRead more\nFree Press Journal\nFintech Zype raises Rs 146 crore\nRead more\nINC42\nXponentia Capital Leads Fintech Startup Zype’s INR 146 Cr Funding\nRead more\nB W Disrupt\nStartup Zype Raises $18 Mn From Xponentia Capital\nRead more\nV C Circle\nXponentia Capital Makes First Investment From New Fund\nRead more",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-23T07:46:41+00:00"
+      },
+      {
+        "url": "https://www.getzype.com/personal-loan/",
+        "title": "Instant Personal Loan Online - Apply for up to ₹5 lakhs | Zype",
+        "text": "- Home\n- Personal Loan\nSelect Language :\nInstant Personal Loans for Every Need Online\n- Loans from ₹3,000 to ₹5,00,000\n- Quick Approval in 60 Seconds\n- Safe & RBI-Compliant Lending App\n- No Collateral Required\nWhen life presents unexpected financial needs—be it a medical emergency, a sudden repair, or an education fee—access to quick loans online can be essential. A personal loan provides a fast, flexible, and reliable financial solution to bridge the gap between your immediate requirement and your savings.\nZype offers instant personal loan options designed for the modern borrower: a 100% digital application process, minimal documentation, instant approvals, and quick disbursal directly to your bank account. Our objective is to provide you with the financial freedom to cover expenses up to ₹5 Lakhs without the burden of collateral. This makes an instant loan with low interest a viable option for diverse financial needs.\nWhat is a Personal Loan?\nA personal loan is an unsecured loan that individuals can borrow from financial institutions (RBI-regulated Banks & NBFCs) to meet various financial needs without providing any collateral or security. This means you do not need to mortgage assets like property, gold, or fixed deposits to get the funds. The loan is approved primarily based on your creditworthiness, which is assessed through your income, credit score, and repayment history, in line with RBI’s Fair Practices Code for credit appraisal (Source: RBI).\nKey Features of an Instant Personal Loan\nUnsecured Nature\nThe most prominent feature is that the loan does not require any collateral or security.\nFlexible Usage\nUnlike a home or car loan, a personal loan has no restriction on the end usage of the funds. You can use it for almost any legal purpose.\nFixed Interest Rates\nThe interest rate, once offered, is typically fixed for the entire loan term. This ensures your monthly EMI remains stable and predictable.\nFixed EMIs\nThe loan is repaid through Equated Monthly Installments (EMIs) over a specified, customizable EMI Calculator, ranging from a few months up to several years.\nQuick Disbursal\nFor instant loan online, download the Zype app. The entire process is fast, leading to instant approval (often in 60 seconds) and quick disbursal of funds (sometimes within a few hours, subject to bank processing times).\nBenefits of Digital Personal Loans\nChoosing a regulated digital platform for your financial needs offers distinct advantages over traditional lenders, focusing on speed, affordability, and flexibility.\n| Feature | Digital Lender Advantage | Competitive Edge |\n|---|---|---|\n| Approval Time | Instant approval, often in 60 seconds. | Significantly faster than the 24-48 hours typical of many traditional lenders. |\n| Disbursal Speed | Funds disbursed instantly to your bank account. | Get access to cash when you need it most for urgent needs. |\n| Interest Rates (APR) | Competitive rates starting from 18% p.a. (Annual Percentage Rate). | Competitive pricing that helps lower the total cost of borrowing compared to other quick loan options or credit cards. |\n| Foreclosure Charges | Zero pre-closure charges (subject to specific product terms). | Offers financial flexibility to repay the loan early and save on interest without incurring a penalty. |\n| Process & Paperwork | 100% digital process and zero documentation required beyond basic KYC (PAN & Aadhaar). | Eliminates branch visits and cumbersome paperwork, making the entire experience hassle-free. |\n| Loan Amount & Tenure | Loan amounts up to ₹5 Lakhs with flexible repayment tenures of 6 to 36 months. | Customizable options that allow you to select a comfortable EMI amount. |\nHow to Apply for Instant Personal Loan Online\nThe process to get a personal loan online with a digital lender like Zype is 100% digital, simple, and takes less than 10 minutes to complete. This is the simplest way to apply for an instant personal loans online.\nStep-by-Step Application Guide\n- Install the App: Download the Zype instant personal loan app from your mobile app store.\n- Create Account & Check Eligibility: Register using your mobile number and enter basic details such as your name, PAN number, and employment type.\n- Instant Approval: Based on your credit profile and income details, you may receive instant approval or a pre-qualified loan offer, often within 60 seconds.\n- Complete KYC: Finish the Know Your Customer (KYC) process by providing Aadhaar details and completing selfie-based verification, as mandated by RBI guidelines.\n- Select Loan Details: Choose your desired loan amount (up to the approved limit) and a flexible repayment tenure that suits your budget.\n- Sign e-Agreement: Digitally sign the loan agreement and set up the e-mandate for auto-repayment of EMIs.\n- Instant Disbursal: The loan amount is transferred directly to your registered bank account instantly or within minutes after successful completion of all checks.\nEligibility Criteria for Personal Loans\nMeeting the minimum eligibility criteria is the first step to ensuring a smooth and quick loan approval.\nMandatory Eligibility Requirements\n- Age: The applicant must be a resident Indian and between 18-58 years at the time of loan maturity.\n- Employment Type: The loan is typically available for salaried individuals.\n- Minimum Monthly Income: The applicant must have a minimum net monthly income of ₹15,000 to ₹20,000 (varies by lender/location).\n- Credit Score: A good credit score is essential as the loan is unsecured, and a minimum bureau score above 650–700 is typically required to qualify for the loan and a better interest rate.\nDocuments Required to Apply for a Personal Loan\nThe application process is designed for minimal documentation to ensure quick disbursal. You only need to keep the following documents ready for your online application:\n- Identity Proof (KYC): PAN Card.\n- Address Proof (KYC): Aadhaar Card.\n- Income Proof: Latest salary slip or bank statement (for the last 3–6 months) showing salary credit.\n- Bank Details: Bank account details for loan disbursal and e-Mandate setup.\nPersonal Loan Interest Rates, Charges & Fees (Mandatory Disclosure)\nTransparency in pricing is a core part of the promise from all regulated NBFCs. All fees and charges are clearly outlined upfront with no hidden surprises, as per the RBI guidelines on transparency (Source: RBI).\n| Fee Type | Details |\n|---|---|\n| Annual Percentage Rate (APR) | Ranges from 18% to 34% per annum. This includes the interest rate plus processing and other mandatory charges. The specific rate depends on your credit score, income, and repayment history. |\n| Processing Fee | Ranges from 2% to 6% of the sanctioned loan amount. |\n| Pre-closure/Foreclosure Charges | Nil (as per Zype’s product terms). You can repay your loan anytime without any penalty. Note: NBFCs must disclose any charges clearly in the loan agreement. |\n| Late Payment Charges | Penal charges and late payment penalties will be charged daily on the total overdue outstanding loan amount, in line with the lender’s Board-approved policy. |\n| Other Charges | Stamp duty and Mandate rejection charges may apply as per statutory and institutional policies. |\nYou can learn more about personal loan interest rates and charges.\nPersonal Loan EMI Calculator – Estimate Your Repayments\nHow to Calculate your Personal Loan EMI on ₹12,000 Loan?\nAn Equated Monthly Installment (EMI) calculator is a vital tool that helps you plan your personal loan effectively by estimating your monthly repayment burden. It is crucial before you apply for an instant personal loan.\nHow the EMI Calculator Helps You\nThe calculator uses a simple formula to determine your EMI:\nE = P × R × (1+R)N / ((1+R)N − 1)\nWhere:\n- E = Monthly EMI payment\n- P = Principal Loan Amount\n- R = Monthly Interest Rate (Annual Rate / 12 / 100)\n- N = Loan Tenure in Months\nBy adjusting the loan amount, interest rate, and tenure, you can:\n- Determine Affordability: Instantly see if the resulting EMI fits within your monthly budget.\n- Compare Options: Easily compare how different tenures affect your total interest outgo. A longer tenure lowers the EMI but increases the total interest paid.\n- Plan Responsibly: Helps you borrow within your means and avoid over-borrowing, ensuring a hassle-free repayment journey.\nCommon Use Cases for an Instant Personal Loan\nDebt Consolidation\nUse the loan to pay off multiple high-interest debts, such as credit card dues, simplifying your repayment into a single, lower-interest EMI.\nMedical Emergencies\nCover urgent healthcare expenses, hospital bills, or medical treatments when insurance coverage is insufficient.\nHome Renovation/Repair\nFund essential repairs, upgrades, or redesigns of your living space without dipping into your core savings.\nWedding Expenses\nFinance a major life event like a wedding, covering costs for catering, venue, decorations, and more.\nTravel and Vacation\nFund your dream vacation or spontaneous travel plans without depleting your savings.\nEducation Finance\nCover tuition fees, course materials, or living expenses for higher education or skill-upgrading courses.\nTips to Apply For Instant Personal Loan Online Quickly and Responsibly\nTo maximize your chances of quick approval and secure a favorable interest rate, keep the following tips in mind:\n- Check Your Credit Score First: A high credit score (preferably above 750) demonstrates creditworthiness and can significantly improve your chances of approval and lower your interest rate.\n- Verify Eligibility Criteria: Before applying, ensure you meet the minimum age, income, and employment requirements set by the lender.\n- Gather Documents in Advance: Keep digital copies of your PAN, Aadhaar, and bank statements ready. You can also review the personal loan documents required before starting the application to avoid delays during KYC.\n- Borrow Only What You Need: Never borrow more than your actual requirement, as excessive borrowing increases your monthly EMI burden and financial stress.\n- Avoid Multiple Applications: Frequent loan applications result in multiple hard inquiries on your credit report, which can temporarily lower your credit score. Apply only after thorough research and comparison.\nFeatures of a Long Term Personal Loan App\nWhile Zype specializes in quick, short-to-medium-term loans, a strong digital loan app should offer features that support both instant and long-term financial planning. If you are looking for a long term personal loan app, consider these features:\n| Feature | Advantage for Long-Term Planning |\n|---|---|\n| Higher Loan Amounts | Apps that offer loans up to 2 Lakhs cater to bigger, long-term goals like significant home renovations or major life expenses. |\n| Extended Repayment Tenure | Repayment terms ranging from 6 months up to 18 months make high loan amounts manageable by lowering the monthly EMI amount. |\n| Zero Foreclosure Charges | The option to close your loan anytime without penalty allows you to reduce long-term interest costs whenever you receive unexpected funds. |\n| Dedicated Customer Support | For long-term commitments, access to responsive customer service (via phone, email, or WhatsApp) for queries is essential. |\n| In-App Financial Tools | Built-in EMI calculators and real-time loan tracking features help you manage your long-term debt diligently and track your repayment progress. |\nFrequently Asked Questions About Personal Loans\nWhat Should be the Minimum Age of a Salaried or Self-Employed Person to Apply for Instant Personal Loan?\nThe minimum age of a salaried or self-employed person applying for a personal loan on Zype is 18 years. Maximum age limits generally apply (often up to 60 or 65 years) to ensure the borrower has sufficient earning years to complete the repayment tenure.\nHow Long Will It Take to Get an Instant Personal Loan?\nThe time from application to disbursal can be as fast as a few minutes, provided the application is complete, all verification checks are successful, and ",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:46:43+00:00"
+      },
+      {
+        "url": "https://portal.getzype.com/",
+        "title": "Zype",
+        "text": "Loan Approval in\njust\n60 seconds\nEasy. Quick. Convenient.\nFast Loan\nDisbursal\nNo Pre-closure\nCharges\nReducing\nInterest Rates",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:46:44+00:00"
+      },
+      {
+        "url": "https://stage2-portal.getzype.com/",
+        "title": "Zype",
+        "text": "Loan Approval in\njust\n60 seconds\nEasy. Quick. Convenient.\nFast Loan\nDisbursal\nNo Pre-closure\nCharges\nReducing\nInterest Rates",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-23T07:46:45+00:00"
+      }
+    ],
+    "limitations": [
+      "2 retrieved page(s) were not sent to the model because they were low-value, duplicate, or too short.",
+      "Employee strength was not confirmed from the retrieved sources.",
+      "No named stakeholders were confirmed from the retrieved public sources."
+    ],
+    "offerings": [
+      {
+        "offering_id": "ai_compliance",
+        "name": "AI Regulatory Compliance & Governance",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "CISO",
+          "Chief Risk Officer"
+        ]
+      },
+      {
+        "offering_id": "ai_evaluation",
+        "name": "AI Evaluation & Assurance",
+        "fit": "possible",
+        "reason": "Public sources mention 'llm', which matches a buying signal for this offering. This is not a confirmed need.",
+        "evidence": "Fixed EMIs The loan is repaid through Equated Monthly Installments (EMIs) over a specified, customizable EMI Calculator, ranging from a few mo",
+        "source_url": "https://www.getzype.com/personal-loan/",
+        "suggested_roles": [
+          "CTO",
+          "Chief AI Officer",
+          "Head of AI/ML",
+          "VP Engineering"
+        ]
+      },
+      {
+        "offering_id": "devrev_computer",
+        "name": "DevRev – Computer",
+        "fit": "possible",
+        "reason": "Public sources mention 'customer support', which matches a buying signal for this offering. This is not a confirmed need.",
+        "evidence": "ive personal information or authentication credentials with customer support, including OTPs, UPI PINs, passwords, CVV, full card details, bank login creden",
+        "source_url": "https://www.getzype.com/contact-us/",
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "Head of IT",
+          "Head of Enterprise Applications"
+        ]
+      },
+      {
+        "offering_id": "sdm",
+        "name": "Synthetic Data Management (SDM)",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CTO",
+          "VP Engineering",
+          "Head of QA",
+          "Head of Quality Engineering"
+        ]
+      },
+      {
+        "offering_id": "voice_ai",
+        "name": "Voice AI Evaluation",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "Head of Conversational AI",
+          "Head of Voice AI",
+          "Head of Contact Centre Technology",
+          "CTO"
+        ]
+      }
+    ],
+    "stakeholders": [],
+    "pitch": {
+      "observation": "Fintech, personal loan app",
+      "insight": "Fintech Zype raises Rs 146 crore",
+      "opportunity": "Public sources show activity related to AI Evaluation & Assurance. This is a discovery lead, not a confirmed problem.",
+      "capability": "AI Evaluation & Assurance",
+      "discovery_question": "How does Getzype currently evaluate or control the work described in those public sources?",
+      "main_pitch": "Fintech, personal loan app Fintech Zype raises Rs 146 crore Public sources show activity related to AI Evaluation & Assurance. This is a discovery lead, not a confirmed problem. That matters because outreach should stay tied to public evidence about Getzype. Relevant capability to explore: AI Evaluation & Assurance. How does Getzype currently evaluate or control the work described in those public sources?",
+      "draft_only": true
+    }
+  },
+  "error": null,
+  "performance": {
+    "started_at": "2026-12-23T07:46:37+00:00",
+    "completed_at": "2026-12-23T07:47:35+00:00",
+    "stages": {
+      "identity_resolution": {
+        "duration_ms": 274
+      },
+      "research": {
+        "duration_ms": 19452
+      },
+      "llm_extraction": {
+        "duration_ms": 37509
+      }
+    },
+    "pages_fetched": 8,
+    "sources_retained": 8,
+    "llm_calls": 1,
+    "total_duration_ms": 57259
+  }
+}

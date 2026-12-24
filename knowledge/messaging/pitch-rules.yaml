@@ -1,0 +1,46 @@
+stadium_pitch:
+  structure:
+    - Company observation
+    - Interesting business or technology insight
+    - Potential challenge or opportunity
+    - Why it matters
+    - Relevant Qapitol capability
+    - Discovery question
+  outputs:
+    - Main Stadium Pitch
+    - Short cold-call opening
+    - 60-90 second call script
+    - One or two discovery questions
+    - Suggested meeting CTA
+  tone:
+    - Specific to the selected stakeholder and offering
+    - Natural and conversational
+    - Educational hook, not a product brochure
+  constraints:
+    - Never present an inferred challenge as a confirmed problem
+    - Use company-specific evidence
+    - Keep outreach drafts unsent; SDR approval is required
+
+email:
+  target_word_count: 110-130
+  required:
+    - Personalised subject
+    - Company-specific opening
+    - Relevant business context
+    - Relevant Qapitol offering
+    - Discovery meeting CTA
+
+linkedin:
+  max_characters: 580
+  required:
+    - Personalised connection or follow-up message
+    - Role-specific value proposition
+    - Relevant discovery CTA
+
+cold_call:
+  required:
+    - Personalised opener
+    - Stadium Pitch
+    - Value proposition
+    - Discovery question
+    - Meeting CTA

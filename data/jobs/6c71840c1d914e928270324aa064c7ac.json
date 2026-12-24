@@ -1,0 +1,427 @@
+{
+  "job_id": "6c71840c1d914e928270324aa064c7ac",
+  "status": "completed",
+  "query": "purplle",
+  "selected_website": null,
+  "message": "Agentic research completed.",
+  "candidates": [],
+  "report": {
+    "company": {
+      "name": "Purplle",
+      "website": "https://www.purplle.com",
+      "input_query": "purplle",
+      "identity_source_url": "https://www.purplle.com",
+      "india_relevance": "India presence is supported by retrieved public sources."
+    },
+    "intelligence": {
+      "company_name": "Purplle",
+      "website": "https://www.purplle.com",
+      "headquarters": "Unit 101-B, 1st Floor, Raheja Plaza-I, LBS Marg, Ghatkopar (West), Mumbai, Maharashtra 400086, IndiaPurplle's team works by two values, Be Humble and Be Hungry",
+      "indian_locations": [
+        "Mumbai"
+      ],
+      "industry": "Beauty and personal care retail",
+      "sub_industry": null,
+      "business_model": "Purplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands.",
+      "products_services": [
+        "Own brands: DERMDOC, Alps Goodness, Good Vibes, NY Bae, Carmesi and Faces Canada",
+        "makeup, skincare, haircare and fragrance from 1,000+ brands"
+      ],
+      "employee_strength": "3,000+",
+      "business_segments": [],
+      "customers_or_markets": [],
+      "technology_notes": [],
+      "ai_notes": [],
+      "trigger_notes": [
+        "Purplle raises Series A round to bring the $9 billion offline grooming market online",
+        "Janhvi Kapoor partners with Purplle to launch beauty brand Jahn - The Pioneer",
+        "Janhvi Kapoor partners with Purplle to launch beauty brand Jahn",
+        "Purplle Launches Jahn Beauty Brand With Janhvi Kapoor Across India - Retail News Asia"
+      ]
+    },
+    "findings": [
+      {
+        "claim": "Public pages describe the company in the beauty and personal care retail space.",
+        "category": "profile",
+        "source_url": "https://www.purplle.com/pr/about-us",
+        "observed_at": null,
+        "evidence": "Purplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "A source states employee strength as 3,000+.",
+        "category": "profile",
+        "source_url": "https://www.purplle.com/pr/about-us",
+        "observed_at": null,
+        "evidence": "1,000+ brands, 6 own brands, 13+ warehouses, 8 dark stores and 3,000+ people",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Purplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands.",
+        "category": "profile",
+        "source_url": "https://www.purplle.com/pr/about-us",
+        "observed_at": null,
+        "evidence": "Purplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands.",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Mumbai is mentioned as a company location.",
+        "category": "profile",
+        "source_url": "https://www.purplle.com/pr/about-us",
+        "observed_at": null,
+        "evidence": "Purplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages list own brands: dermdoc, alps goodness, good vibes, ny bae, carmesi and faces canada.",
+        "category": "profile",
+        "source_url": "https://www.purplle.com/pr/about-us",
+        "observed_at": null,
+        "evidence": "own brands DERMDOC, Alps Goodness, Good Vibes, NY Bae, Carmesi and Faces Canada",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Public pages say the company sells makeup, skincare, haircare and fragrance from 1,000+ brands.",
+        "category": "profile",
+        "source_url": "https://www.purplle.com/pr/about-us",
+        "observed_at": null,
+        "evidence": "sells makeup, skincare, haircare and fragrance from 1,000+ brands",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "A source states the location as Unit 101-B, 1st Floor, Raheja Plaza-I, LBS Marg, Ghatkopar (West), Mumbai, Maharashtra 400086, IndiaPurplle's team works by two values, Be Humble and Be Hungry.",
+        "category": "profile",
+        "source_url": "https://www.purplle.com/pr/about-us",
+        "observed_at": null,
+        "evidence": "Registered office: Unit 101-B, 1st Floor, Raheja Plaza-I, LBS Marg, Ghatkopar (West), Mumbai, Maharashtra 400086, IndiaPurplle's team works by two values, Be Humble and Be Hungry, across offices in 2 cities, warehouses and stores",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Purplle raises Series A round to bring the $9 billion offline grooming market online",
+        "category": "trigger",
+        "source_url": "https://www.purplle.com/pr/press",
+        "observed_at": null,
+        "evidence": "Purplle raises Series A round to bring the $9 billion offline grooming market online",
+        "confidence": "high",
+        "kind": "fact"
+      },
+      {
+        "claim": "Janhvi Kapoor partners with Purplle to launch beauty brand Jahn - The Pioneer",
+        "category": "trigger",
+        "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVFlyYTlMQ2FHN1lkRi1JT1lNNGs4WVRoWjVzUWNjdWVnQUZ0cVdOSHVuQW1WUGxUODhpM0dFd2JqZjhDZGcyNGF1dlhCU1VnMDU3X1Q4UFU0aURaLU1uN0dtbVhOczJrQVVUNHkyU1lITjBBNlpEcFhnMkJKVkxIX0tUVW0yaGJvWUhqbEowV1RwYlNRVURqRmM4c0Iyd9IBqwFBVV95cUxPeG1WN25rNWs4N1ZlRlpNdEtYeDd4aWxuVXk5dlpzUXhVOWtKdHpzT1AwOGg3Um55OWdMWHlpQWV0U3kxSnVtQXVrNVJrbkpLUlNxZk4tMHhpYlBfeF93VFU5cDhVc0NOcENpdlVtUUVXaGZjVndjWlhLeUMzTkUxNi13dW9YaXdQX0F4ek1BMkpISkJwaURUWXpJVllhb0ZkMU1FQUp1ZzhqWTQ?oc=5",
+        "observed_at": null,
+        "evidence": "Janhvi Kapoor partners with Purplle to launch beauty brand Jahn - The Pioneer",
+        "confidence": "high",
+        "kind": "fact"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.purplle.com",
+        "title": "Buy Beauty & Cosmetic Products Online In India at Best Price | Purplle.com",
+        "text": "DOWNLOAD APP\nSUPPORT\nTRACK ORDER\nLogin or Register\nSHOP CATEGORIES\nBRANDS\nShop Purplle Brands\nSee all\n#\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\nOFFERS\nNEW\nSPLURGE\nMAGAZINE\nELITE OFFERS\nLogin or Register\nWhat are you looking for\nFree Gift Offers\nAmazing Deals on Best Brands\nHome\nCategories\nBrands\nOffers\nCart\nPlease enable JavaScript to continue using this application.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:24:48+00:00"
+      },
+      {
+        "url": "https://www.purplle.com/wellness/weight-management-products",
+        "title": "Weight Management Products s: Buy Weight Management Products  Online at Best Prices in India | Purplle",
+        "text": "DOWNLOAD APP\nSUPPORT\nTRACK ORDER\nLogin or Register\nSHOP CATEGORIES\nBRANDS\nShop Purplle Brands\nSee all\n#\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\nOFFERS\nNEW\nSPLURGE\nMAGAZINE\nELITE OFFERS\nLogin or Register\nSorry, no results found!\nPlease check the spelling or try searching for something else\nPlease enable JavaScript to continue using this application.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:24:49+00:00"
+      },
+      {
+        "url": "https://www.purplle.com/contactus",
+        "title": "Buy Hair products,Cosmetics,Perfumes and fragrance online|Purplle.com",
+        "text": "⭐⭐Get Flat 15% Off up to Rs.150⭐⭐\nShop Purplle Brands\nSee allLogin to discover beauty like never before.\nWe are unable to log you in, Please try different login method.\nWe will never share your personal information with anyone, ever.\nif you have forgotten your password,\nwe can send an email with instructions to reset it.\nPlease enter valid mail\nIf the e-mail address you entered is associated with a customer account in our records, you will receive an e-mail from us with instructions for resetting your password.\nIf you don't receive this e-mail, please check your junk mail folder or visit our Help pages to contact Customer Service for further assistance.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:24:50+00:00"
+      },
+      {
+        "url": "https://www.purplle.com/pr/about-us",
+        "title": "Purplle.com: Buy Cosmetic Products & Beauty Products Online In India",
+        "text": "Manish Taneja\nCo-founder and CEO\nPurplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands. These include its own brands DERMDOC, Alps Goodness, Good Vibes, NY Bae, Carmesi and Faces Canada. Customers shop on purplle.com, the Purplle app and in Purplle stores across India.\nLast updated\nBeauty without BarriersGood beauty for every Indian woman, at a fair price.\nFigures as of 30 September 2026.\nEvery product on Purplle comes directly from the brand or from a distributor the brand has authorised. Our own brands are made by licensed manufacturers and shipped from our own warehouses.\nBought only from brands and their authorised distributors, with written authorisation on file.\nBatch number, manufacturing date and seal checked for every inbound lot.\nSkincare and fragrance kept in climate-controlled warehouses and dark stores.\nNothing ships close to expiry; every order leaves sealed.\nIf something you receive doesn't look genuine, write to customercare@purplle.com with your order number. We collect it, check it with the brand and replace or refund it.\nManish Taneja, Rahul Dash and Suyash Katyayani founded Purplle in 2012 to make beauty accessible to every Indian woman. They started in a small office in an industrial area, with a Godrej cupboard as the first warehouse and a team that fitted around one long table.\nBeauty can feel intimidating and out of reach. Purplle set out to make great quality products affordable and easy to find, wherever you live.\nStay curious and open to feedback; there is always room to learn.\nTurn challenges into opportunities and keep improving for customers.\nFounded in Mumbai; a Godrej cupboard serves as the first warehouse.\nPurplle app launches with shopping personalised to each customer's beauty persona.\nFirst own brand launches.\nFirst Purplle stores open; Faces Canada joins the own-brand portfolio.\n1,000+ brands, 6 own brands, 13+ warehouses, 8 dark stores and 3,000+ people.\nPurplle's own brands were created to offer great quality at affordable prices, each for a different beauty need.\nAlongside them, Purplle sells 1,000+ Indian and international brands, from cult lipsticks to dermatologist-recommended serums. Browse every brand on Purplle.\nPurplle's paid membership, with unlimited free shipping, free cash on delivery and free gifts on orders. Join Elite\nShop by your beauty persona, with free shipping above ₹499 and cash on delivery.\nPersonalised picks, offers and order tracking. Get it on Google Play · Download on the App Store\nIn city markets and malls, with trained beauty advisors and personalised advice. Find a store\nA curated edit of premium and luxury beauty. Shop Splurge\nGuides, routines and ingredient explainers. Read the Magazine\n8 dark stores and 13+ warehouses bring orders closer to you for next-day delivery in major cities.\nAs of 30 September 2026.\nCo-founder and CEO\nCo-founder and COO\nCo-founder and CTO\nCo-founder and CEO of Purplle.\nManish Taneja co-founded Purplle in 2012 and leads it as CEO. He holds a dual degree (BTech and MTech) in electrical engineering from IIT Delhi and is a CFA charterholder. Before Purplle he worked in investment banking and private equity, at Lehman Brothers and Avendus Capital.\nCo-founder and COO of Purplle, and Purplle's grievance officer.\nRahul Dash co-founded Purplle and leads operations, supply chain and customer service as COO. He studied at IIT Kharagpur and IIM Ahmedabad (PGP 2009), then joined the Tata Administrative Service, working across Tata Advanced Systems and Tata Power. IIM Ahmedabad gave him its Young Alumni Achiever's Award.\nCo-founder and CTO of Purplle.\nSuyash Katyayani co-founded Purplle and leads technology as CTO; he architected Purplle's tech stack and drives its product strategy. An IIT Kharagpur graduate in chemical engineering, he earlier worked at OnMobile and founded Vidyacenter.com, an online learning platform for teachers and students.\n\"I have been shopping for beauty and personal care products on the Purplle app for a while now, and my overall experience has been fantastic. The best part is that their product quality is exceptional, and everything received is 100% genuine.\"\nYarshika Singh · Google Play · 30 September 2026\"Too many good things about it- products are on discounted price, lots of offers, free gifts and fast delivery. I once ordered for my friend on her birthday and it reached to her within hours.\"\nNikita Banra · Google Play · 15 August 2026Rated 4.6/5 from 2.14 lakh ratings on the App Store and 4.0/5 from 3.57 lakh ratings on Google Play, as of 16 November 2026.\n| Cancellations and returns | Unshipped orders can be cancelled in full or in part. Damaged, defective or wrong products are replaced or refunded; other cases are handled individually. Return and cancellation policy |\n|---|---|\n| Refunds | Prepaid refunds return to the original payment method within 7 working days. |\n| Payments | Secure payments with all major credit and debit cards, UPI, net banking, wallets and cash on delivery. |\n| Customer care | 24/7 chat support in the Purplle app · customercare@purplle.com · Contact us |\n| Grievance officer | Mr. Rahul Dash, Co-founder and COO · grievanceid@purplle.com. Complaints are acknowledged within 48 hours and resolved within one month. |\n| Legal and investor queries | legalid@purplle.com · +91 9867992678 · Investor relations |\n| Selling on Purplle | Brands and sellers can apply through the Sell on Purplle form. |\n| Privacy and terms | Privacy policy · Terms of use |\nYes. Purplle is an Indian online beauty retailer operated by Manash Lifestyle Private Limited, incorporated in 2011 and registered in Mumbai, Maharashtra.\nManish Taneja (CEO), Rahul Dash (COO) and Suyash Katyayani (CTO) founded Purplle in 2012 in Mumbai to make genuine beauty accessible across India.\nYes. Every product sold on Purplle is 100% genuine and sourced directly from brands or their authorised distributors with written authorisation on file. Inbound lots undergo batch, manufacturing date and seal checks, and Purplle never sells grey-market imports, testers or repackaged items.\nPurplle owns six beauty and personal care brands: DERMDOC, Alps Goodness, Good Vibes, NY Bae, Carmesi and Faces Canada. They are manufactured by licensed facilities in India and certified cruelty-free under PETA's Beauty Without Bunnies programme.\nYes. Purplle operates an omnichannel model with 300+ physical Purplle stores across 60+ Indian cities in city markets and malls, alongside purplle.com, the Purplle app, 13+ warehouses and 8 dark stores for fast local delivery. Use the store locator to find one near you.\nPurplle Elite is Purplle's paid loyalty membership. Members get unlimited free shipping, free cash on delivery and free gifts on eligible orders across the online store and app.\nDamaged, defective or wrong products are replaced or refunded, with prepaid refunds returned to the original payment method within 7 working days. Unshipped orders can be cancelled in full or in part via the return policy or by writing to customercare@purplle.com.\nCIN U20237MH2011PTC224903\nRegistered office: Unit 101-B, 1st Floor, Raheja Plaza-I, LBS Marg, Ghatkopar (West), Mumbai, Maharashtra 400086, IndiaPurplle's team works by two values, Be Humble and Be Hungry, across offices in 2 cities, warehouses and stores. #WorkWithPurplle",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:24:51+00:00"
+      },
+      {
+        "url": "https://www.purplle.com/pr/compliance",
+        "title": "Purplle.com: Buy Cosmetic Products & Beauty Products Online In India",
+        "text": "- Company details:\nManash Lifestyle Private Limited.\nReg. office add: Unit No: 101 - B, 1st Floor, Raheja Plaza -I, LBS Marg, Ghatkopar (West)\nMumbai - 400086.\nCIN: U20237MH2011PTC224903\nManash E-Commerce Private Limited.\nReg. office add: Unit No: 101 - B, 1st Floor, Raheja Plaza -I, LBS Marg, Ghatkopar (West)\nMumbai - 400086.\nCIN: U47912MH2024PTC417701\n- Grievances/queries:\nE-mail add: legalid@purplle.com\nContact no: +91 9867992678\n- Policies:",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:24:53+00:00"
+      },
+      {
+        "url": "https://www.purplle.com/pr/our-team",
+        "title": "Purplle.com: Buy Cosmetic Products & Beauty Products Online In India",
+        "text": "Meet The Team\nPurplle is lovingly build and maintained by these fine folks\nManish Taneja\nCo-Founder, CEO\nHe has a strong background in finance and technology and an amazing work experience with the big players of the industry including Avendus Capital and Lehman Brothers. Manish then decided to start his own venture and since then, he hasn’t turned back. He plays the role of a friend, a CEO and a guide. A green tea connoisseur and full time leader, this guy is living the definition of ‘winning life’!\nRahul Dash\nCo-Founder, COO\nRahul loves the intersection of technology and consumer perspectives. An IIT Kharagpur & IIM Ahmedabad graduate, he experienced a rich and diverse journey from writing AI scripts for multiplayer gaming engine to building aero structure facilities to working on advanced fuel cell technology. He has an uncanny ability to effortlessly connect with CXOs and workers on a shop floor alike. An automobile enthusiast in his free time, Rahul loves reading biographies.\nSuyash Katyayani\nCTO\nSuyash is the quintessential techie every startup needs. He believes in solving problems using technology, preferably open source :). He has great passion for engineering products & back-end systems. He is the architect of the tech stack & loves experimenting with new technologies. An IIT Kharagpur graduate and Ex-Onmobile Global, he previously founded Vidyacenter.com, an online learning platform for teachers & students. He has a simple philosophy when it comes to building something – ‘Get it up. Keep it Running. Optimize. Scale. Repeat.’\nFoodie, Coffee Lover & Wanna-be Singer.",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:24:54+00:00"
+      },
+      {
+        "url": "https://www.purplle.com/pr/press",
+        "title": "Purplle.com: Buy Cosmetic Products & Beauty Products Online In India",
+        "text": "News Room\n-\n-\n-\n-\n-\n-\n-\n-\nPurplle raises Series A round to bring the $9 billion offline grooming market online\nYour Storys, January 7, 2015\n-\n-\n-\nPurplle.com raises seed funding from Blume Ventures, Mumbai Angels & Chennai Angels\nVccircle, August 23, 2013\n-\nManish Taneja and Rahul Dash: Among growing tide of first-generation entrepreneurs\nBBC News, April 1, 2013\n2016\n2015\n2014\n2013",
+        "source_type": "company_website",
+        "retrieved_at": "2026-12-24T06:24:56+00:00"
+      },
+      {
+        "url": "https://www.purplle.com/pr/home",
+        "title": "Purplle.com: Buy Cosmetic Products & Beauty Products Online In India",
+        "text": "Best Beauty Shopping Online Destination In India\nNo more roaming the markets for buying your favorite beauty products. Fulfill your cosmetic needs with Purplle.com - India's #1 Beauty Destination. Buy beauty products online & get it delivered to your doorstep at the click of a button! Shop at our beauty store to get the latest deals & discounts on beauty, skincare, hair care and cosmetic products. We have a large range of cosmetic and natural brands with free shipping available. Purplle.com has cash on delivery, net banking and debit & credit card payment options for hassle free online shopping! Get Personalized instant recomendations based on your beauty persona with the help of our beauty Assistant",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-24T06:24:59+00:00"
+      },
+      {
+        "url": "https://purplle.infinityfreeapp.com",
+        "title": "",
+        "text": "This site requires Javascript to work, please enable Javascript in your browser or use a browser with Javascript support",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-24T06:25:00+00:00"
+      },
+      {
+        "url": "https://www.purplle.com/careers",
+        "title": "Career @ Purplle. Team Purplle |   Buy Hair products,Cosmetics,Perfumes and fragrance online|Purplle.com",
+        "text": "⭐⭐Get Flat 15% Off up to Rs.150⭐⭐\nShop Purplle Brands\nSee allWanna See a Prettier Planet!\nJOIN THE PARADE\nJoin us if you are looking for a career, not a job.\nBe a part of colourful life at Purplle\nWhether it's building a great product to help millions of people discover beauty products & services, or enabling sellers & venues with the technology to create incredible beauty shopping experiences for their customers, there's plenty for you to do. If you feel you can create value for us & contribute to our culture send an email to us with a resume and a brief cover letter.\nEmail Us @ career@purplle.comLogin to discover beauty like never before.\nWe are unable to log you in, Please try different login method.\nWe will never share your personal information with anyone, ever.\nif you have forgotten your password,\nwe can send an email with instructions to reset it.\nPlease enter valid mail\nIf the e-mail address you entered is associated with a customer account in our records, you will receive an e-mail from us with instructions for resetting your password.\nIf you don't receive this e-mail, please check your junk mail folder or visit our Help pages to contact Customer Service for further assistance.",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-24T06:25:05+00:00"
+      },
+      {
+        "url": "https://www.hackerearth.com/community/challenges/competitive/purplle-tech-challenge/",
+        "title": "Purplle Tech Challenge 2026",
+        "text": "Purplle Tech Challenge 2026\nHosted By - Purplle.com\nMay 22, 2026 – May 24, 20263:30 PM – 6:29 PM· UTC\nMay 22, 2026 – May 24, 20263:30 PM – 6:29 PM· UTC\n2 hours\nJob opportunity\nWebcam required\n38.1K registrations\n2 hours\n·Job opportunity\n·Webcam required\n·38.1K registrations\nPurplle Tech Challenge 2026\nHosted By - Purplle.com\nMay 22, 2026 – May 24, 20263:30 PM – 6:29 PM· UTC\nMay 22, 2026 – May 24, 20263:30 PM – 6:29 PM· UTC\n2 hours\nJob opportunity\nWebcam required\n38.1K registrations\n2 hours\n·Job opportunity\n·Webcam required\n·38.1K registrations",
+        "source_type": "web_search",
+        "retrieved_at": "2026-12-24T06:25:06+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNm9INGdYdU13TnRHeGtPdTFXd0taa2xiRVNCTUNVRDN3NHdWeHF4U1d4MUJWaFFOVlJHY0x6NHM0QjBoeXpwclFQZ19PVGxfclQxeDRsS2h4M2VxZGgxU1VTekpXdVAzMXlPQy1DdFJ0SkctQkNKOTdLN2JyQXN5MTZ0aFRnYk9DYjV4WE5EUkdaMGF5YmprY9IBmAFBVV95cUxNNm9INGdYdU13TnRHeGtPdTFXd0taa2xiRVNCTUNVRDN3NHdWeHF4U1d4MUJWaFFOVlJHY0x6NHM0QjBoeXpwclFQZ19PVGxfclQxeDRsS2h4M2VxZGgxU1VTekpXdVAzMXlPQy1DdFJ0SkctQkNKOTdLN2JyQXN5MTZ0aFRnYk9DYjV4WE5EUkdaMGF5YmprYw?oc=5",
+        "title": "Janhvi Kapoor and Purplle Unveil Beauty Brand Jahn. - TheWire.in",
+        "text": "Janhvi Kapoor and Purplle Unveil Beauty Brand Jahn. - TheWire.in\nJanhvi Kapoor and Purplle Unveil Beauty Brand Jahn. TheWire.in",
+        "source_type": "news",
+        "retrieved_at": "2026-12-24T06:25:08+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVFlyYTlMQ2FHN1lkRi1JT1lNNGs4WVRoWjVzUWNjdWVnQUZ0cVdOSHVuQW1WUGxUODhpM0dFd2JqZjhDZGcyNGF1dlhCU1VnMDU3X1Q4UFU0aURaLU1uN0dtbVhOczJrQVVUNHkyU1lITjBBNlpEcFhnMkJKVkxIX0tUVW0yaGJvWUhqbEowV1RwYlNRVURqRmM4c0Iyd9IBqwFBVV95cUxPeG1WN25rNWs4N1ZlRlpNdEtYeDd4aWxuVXk5dlpzUXhVOWtKdHpzT1AwOGg3Um55OWdMWHlpQWV0U3kxSnVtQXVrNVJrbkpLUlNxZk4tMHhpYlBfeF93VFU5cDhVc0NOcENpdlVtUUVXaGZjVndjWlhLeUMzTkUxNi13dW9YaXdQX0F4ek1BMkpISkJwaURUWXpJVllhb0ZkMU1FQUp1ZzhqWTQ?oc=5",
+        "title": "Janhvi Kapoor partners with Purplle to launch beauty brand Jahn - The Pioneer",
+        "text": "Janhvi Kapoor partners with Purplle to launch beauty brand Jahn - The Pioneer\nJanhvi Kapoor partners with Purplle to launch beauty brand Jahn The Pioneer",
+        "source_type": "news",
+        "retrieved_at": "2026-12-24T06:25:08+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMHFoZHVDU3JJbnl5UnRaZkUxeHlfb1ZtaFJmNVF1UmJqYjU5R0tITlFGb1AyUmRwc3RwNFAzdmhpLTFLUWdmcGF2eUZaVjRHMkdWcUt0Yi1hWVpNOFJBMTdQRWJKemJMTjZlUFd4Mko5aU5ONnROcnBRTzYtaHZuSlBHVTU1Nm56WGNINWlNemFKckpaT2E0LU4ybE9MaHE1bFZoaGlZN0Y1NGR5MUgtZmVyM1dmWE41ZndpcS03Y1VDTlhydFNpOWZPX1dES0NsakNxcFZic1HSAd4BQVVfeXFMTVJNWHhEQTBCMkpiUE15anNwdG5mdW1admNGUFZBV1ZTbEI2d210ZmM1M09wSlliRFcyX3ZIT2lTWGRpOG9KOXNWbE9mSVJkMGxMY1c5S0w2bjZHU05TRGd0NmY2MjdORXJLWFRreDJmNUFvN2dPbDVyY2IxQTJkUHlqWm1nMldRdkZWeF9KR1dqUmdrcEhlS1lSaFRQSFdHZ3VjanFUY1lJeWNlUE1CUWVDY1VuWFJVWDlpdHFmX19IRjdURndYdjJrYjZuVVBjc0NCMDF0ZjR0eDlqT0l3?oc=5",
+        "title": "Janhvi Kapoor partners with Purplle to launch beauty brand Jahn. - ET Retail",
+        "text": "Janhvi Kapoor partners with Purplle to launch beauty brand Jahn. - ET Retail\nJanhvi Kapoor partners with Purplle to launch beauty brand Jahn. ET Retail",
+        "source_type": "news",
+        "retrieved_at": "2026-12-24T06:25:09+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVF5Z21kTi1waTN0aGY0ZzdaNURuMm9WVDNzaEkzRjBfVUt1SVhVZzNzSE1BUjNvVUtJeWluWHpXVmZnS2pob3JHeGJDYnpPNmJEQXozMnFYUzctVU9SNVhkR2w4SXMwOERkMVhaamxvUUFJZWNISC00ckE0STBBdm8wRnFvQ281bl9sYVZGZ0owYWNi?oc=5",
+        "title": "Purplle Launches Jahn Beauty Brand With Janhvi Kapoor Across India - Retail News Asia",
+        "text": "Purplle Launches Jahn Beauty Brand With Janhvi Kapoor Across India - Retail News Asia\nPurplle Launches Jahn Beauty Brand With Janhvi Kapoor Across India Retail News Asia",
+        "source_type": "news",
+        "retrieved_at": "2026-12-24T06:25:09+00:00"
+      }
+    ],
+    "limitations": [
+      "9 retrieved page(s) were not sent to the model because they were low-value, duplicate, or too short.",
+      "Model enrichment was skipped: Could not connect to the local LLM. Start Ollama or LM Studio and confirm LLM_BASE_URL."
+    ],
+    "offerings": [
+      {
+        "offering_id": "ai_compliance",
+        "name": "AI Regulatory Compliance & Governance",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "CISO",
+          "Chief Risk Officer"
+        ]
+      },
+      {
+        "offering_id": "ai_evaluation",
+        "name": "AI Evaluation & Assurance",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CTO",
+          "Chief AI Officer",
+          "Head of AI/ML",
+          "VP Engineering"
+        ]
+      },
+      {
+        "offering_id": "devrev_computer",
+        "name": "DevRev – Computer",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CIO",
+          "CTO",
+          "Head of IT",
+          "Head of Enterprise Applications"
+        ]
+      },
+      {
+        "offering_id": "sdm",
+        "name": "Synthetic Data Management (SDM)",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "CTO",
+          "VP Engineering",
+          "Head of QA",
+          "Head of Quality Engineering"
+        ]
+      },
+      {
+        "offering_id": "voice_ai",
+        "name": "Voice AI Evaluation",
+        "fit": "insufficient_evidence",
+        "reason": "No company-specific buying-signal evidence was found in the retrieved public sources.",
+        "evidence": "",
+        "source_url": null,
+        "suggested_roles": [
+          "Head of Conversational AI",
+          "Head of Voice AI",
+          "Head of Contact Centre Technology",
+          "CTO"
+        ]
+      }
+    ],
+    "stakeholders": [
+      {
+        "name": "Manish Taneja",
+        "title": "Co-founder and CEO",
+        "source_url": "https://www.purplle.com/pr/about-us",
+        "evidence": "Manish Taneja Co-founder and CEO"
+      },
+      {
+        "name": "Rahul Dash",
+        "title": "Co-Founder, COO",
+        "source_url": "https://www.purplle.com/pr/our-team",
+        "evidence": "Rahul Dash Co-Founder, COO"
+      },
+      {
+        "name": "Suyash Katyayani",
+        "title": "CTO",
+        "source_url": "https://www.purplle.com/pr/our-team",
+        "evidence": "Suyash Katyayani CTO"
+      }
+    ],
+    "pitch": {
+      "observation": "Purplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands.",
+      "insight": "Purplle raises Series A round to bring the $9 billion offline grooming market online",
+      "opportunity": "The retrieved sources describe the business, but they do not yet confirm a Qapitol buying need.",
+      "capability": "Qapitol discovery, limited to approved offering descriptions",
+      "discovery_question": "Which quality, data, or AI-control problem is currently hardest for Purplle to evidence?",
+      "main_pitch": "Purplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands. Purplle raises Series A round to bring the $9 billion offline grooming market online The retrieved sources describe the business, but they do not yet confirm a Qapitol buying need. That matters because outreach should stay tied to public evidence about Purplle. Relevant capability to explore: Qapitol discovery, limited to approved offering descriptions. Which quality, data, or AI-control problem is currently hardest for Purplle to evidence?",
+      "draft_only": true
+    },
+    "scores": {
+      "evidence_coverage": 100,
+      "offering_fit": 0,
+      "india_relevance": 100,
+      "stakeholder_coverage": 60,
+      "trigger_coverage": 99,
+      "account_priority": 66,
+      "weights": {
+        "evidence_coverage": 0.35,
+        "offering_fit": 0.3,
+        "india_relevance": 0.15,
+        "stakeholder_coverage": 0.1,
+        "trigger_coverage": 0.1
+      },
+      "notes": [
+        "Missing public evidence lowers coverage. It is not treated as a negative fit penalty.",
+        "Industry match alone does not increase offering fit.",
+        "Scores are computed in Python from retrieved evidence, not from model opinion."
+      ]
+    },
+    "outreach": {
+      "email_subject": "Purplle: a short discovery conversation on Qapitol discovery, limited to approved offering descriptions",
+      "email_body": "Hello Manish Taneja, Co-founder and CEO, Purplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands. The retrieved sources describe the business, but they do not yet confirm a Qapitol buying need. Qapitol can discuss Qapitol discovery, limited to approved offering descriptions using only the public evidence already collected. This note does not assume a confirmed problem. Which quality, data, or AI-control problem is currently hardest for Purplle to evidence? If useful, I can share a short discovery agenda. No materials will be sent unless you ask.",
+      "linkedin_message": "Hello Manish Taneja, Co-founder and CEO. I reviewed public information about Purplle. Purplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands. Which quality, data, or AI-control problem is currently hardest for Purplle to evidence? Open to a short discovery conversation?",
+      "cold_call_script": "Opener: I was reading public material about Purplle. Purplle is an Indian online beauty store, founded in 2012 and based in Mumbai, that sells makeup, skincare, haircare and fragrance from 1,000+ brands. Purplle raises Series A round to bring the $9 billion offline grooming market online The retrieved sources describe the business, but they do not yet confirm a Qapitol buying need. That matters because outreach should stay tied to public evidence about Purplle. Relevant capability to explore: Qapitol discovery, limited to approved offering descriptions. Which quality, data, or AI-control problem is currently hardest for Purplle to evidence? Value: Qapitol discovery, limited to approved offering descriptions, limited to approved Qapitol descriptions. Question: Which quality, data, or AI-control problem is currently hardest for Purplle to evidence? CTA: Would a 20-minute discovery meeting be useful?",
+      "audience": "Manish Taneja, Co-founder and CEO",
+      "draft_only": true
+    },
+    "agent_steps": [
+      {
+        "agent": "identity",
+        "task": "Identify the company and official website from public sources.",
+        "outcome": "Identified Purplle at https://www.purplle.com."
+      },
+      {
+        "agent": "site_research",
+        "task": "Crawl the company site and collect public mentions.",
+        "outcome": "Retained 15 public source(s)."
+      },
+      {
+        "agent": "industry",
+        "task": "Classify industry from sources, then broaden search if nothing relevant is found.",
+        "outcome": "Classified industry as Beauty and personal care retail."
+      },
+      {
+        "agent": "headcount",
+        "task": "Extract employee size from sources, then broaden search if nothing relevant is found.",
+        "outcome": "Employee strength recorded as 3,000+."
+      },
+      {
+        "agent": "deep_analysis",
+        "task": "Analyze the collected sources and extract source-backed intelligence.",
+        "outcome": "Extracted 9 finding(s) from 15 source(s)."
+      },
+      {
+        "agent": "qualification",
+        "task": "Qualify offerings, find stakeholders, score the account, and draft unsent outreach.",
+        "outcome": "0 offering(s) have possible fit; 3 named stakeholder(s) found. Priority score 66. Outreach is draft only."
+      }
+    ]
+  },
+  "error": null,
+  "performance": {
+    "started_at": "2026-12-24T06:24:43+00:00",
+    "completed_at": "2026-12-24T06:25:10+00:00",
+    "stages": {
+      "identity": {
+        "duration_ms": 5139
+      },
+      "site_research": {
+        "duration_ms": 21634
+      },
+      "industry": {
+        "duration_ms": 0
+      },
+      "headcount": {
+        "duration_ms": 5
+      },
+      "deep_analysis": {
+        "duration_ms": 26
+      },
+      "qualification": {
+        "duration_ms": 16
+      }
+    },
+    "pages_fetched": 15,
+    "sources_retained": 15,
+    "llm_calls": 1,
+    "total_duration_ms": 26861
+  }
+}
