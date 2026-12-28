@@ -39,6 +39,16 @@ class Settings(BaseSettings):
     max_gap_pages: int = 8
     max_page_chars: int = 12000
     cache_ttl_seconds: int = 86400
+    max_job_searches: int = 80
+    max_job_fetches: int = 80
+    max_job_llm_calls: int = 4
+    max_job_seconds: int = 600
+    research_concurrency: int = 3
+    knowledge_version: str = "2026-12-24"
+    prompt_version: str = "2026-12-24"
+    score_version: str = "2026-12-24"
+    mcp_transport: str = "stdio"
+    max_research_rounds: int = 2
 
     @property
     def data_path(self) -> Path:

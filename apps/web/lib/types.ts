@@ -4,6 +4,7 @@ export type JobStatus =
   | "needs_clarification"
   | "researching"
   | "extracting"
+  | "cancelling"
   | "completed"
   | "partially_completed"
   | "failed"
@@ -25,6 +26,8 @@ export type Finding = {
   evidence: string;
   confidence: string;
   kind: string;
+  evidence_id?: string | null;
+  classification?: string | null;
 };
 
 export type SourceDocument = {
@@ -33,6 +36,8 @@ export type SourceDocument = {
   text: string;
   source_type: string;
   retrieved_at: string;
+  source_id?: string | null;
+  authority?: string | null;
 };
 
 export type CompanyIntelligence = {
@@ -55,11 +60,19 @@ export type CompanyIntelligence = {
 export type OfferingFit = {
   offering_id: string;
   name: string;
-  fit: "possible" | "insufficient_evidence";
+  fit:
+    | "possible"
+    | "insufficient_evidence"
+    | "strong_hypothesis"
+    | "possible_hypothesis"
+    | "disqualified";
   reason: string;
   evidence: string;
   source_url: string | null;
   suggested_roles: string[];
+  discovery_question?: string;
+  knowledge_version?: string;
+  rank_score?: number;
 };
 
 export type Stakeholder = {
@@ -67,6 +80,12 @@ export type Stakeholder = {
   title: string;
   source_url: string;
   evidence: string;
+  current_role_confidence?: string;
+  verification_notes?: string;
+  prospect_score?: number;
+  offering_match?: string | null;
+  offering_scores?: Record<string, number>;
+  verified?: boolean;
 };
 
 export type StadiumPitch = {
@@ -77,6 +96,20 @@ export type StadiumPitch = {
   discovery_question: string;
   main_pitch: string;
   draft_only: boolean;
+  prospect_name?: string | null;
+  offering_id?: string | null;
+};
+
+export type ConflictRecord = {
+  field: string;
+  claims: string[];
+  source_urls: string[];
+};
+
+export type AuditEvent = {
+  event: string;
+  detail: string;
+  created_at: string;
 };
 
 export type AgentStep = {
@@ -94,6 +127,12 @@ export type ScoreCard = {
   account_priority: number;
   weights: Record<string, number>;
   notes: string[];
+  problem_alignment?: number;
+  buying_intent?: number;
+  business_impact?: number;
+  technology_relevance?: number;
+  timing?: number;
+  tier?: string;
 };
 
 export type OutreachDrafts = {
@@ -103,6 +142,10 @@ export type OutreachDrafts = {
   cold_call_script: string;
   audience: string;
   draft_only: boolean;
+  prospect_name?: string | null;
+  offering_id?: string | null;
+  approval_status?: string;
+  draft_id?: string | null;
 };
 
 export type ResearchReport = {
@@ -122,7 +165,14 @@ export type ResearchReport = {
   pitch?: StadiumPitch | null;
   scores?: ScoreCard | null;
   outreach?: OutreachDrafts | null;
+  outreach_drafts?: OutreachDrafts[];
+  pitches?: StadiumPitch[];
+  conflicts?: ConflictRecord[];
   agent_steps?: AgentStep[];
+  knowledge_version?: string;
+  prompt_version?: string;
+  model_version?: string;
+  score_version?: string;
 };
 
 export type StageTiming = {
@@ -149,4 +199,5 @@ export type ResearchJob = {
   report: ResearchReport | null;
   error: string | null;
   performance?: JobPerformance | null;
+  audit_events?: AuditEvent[];
 };

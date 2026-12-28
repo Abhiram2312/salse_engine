@@ -1,0 +1,15 @@
+required:
+  - id
+  - name
+  - status
+  - version
+  - what_we_offer
+  - buying_signals
+  - matching_terms
+  - primary_stakeholders
+  - disqualifiers
+  - discovery_question
+allowed_status:
+  - supported
+  - draft
+  - retired

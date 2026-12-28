@@ -46,6 +46,7 @@ class IndustryAgent:
                     [query.format(name=state.company.name) for query in INDUSTRY_QUERIES],
                     {document.url for document in state.documents},
                     keywords=("industry", "sector", "retail", "company", "business"),
+                    agent="industry",
                 )
                 extra, dropped = filter_gap_sources(state.company, extra)
                 state.dropped_count += len(dropped)

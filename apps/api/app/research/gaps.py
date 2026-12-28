@@ -1,10 +1,13 @@
-import time
+import contextvars
+from concurrent.futures import ThreadPoolExecutor
 
 from bs4 import BeautifulSoup
 
 from app.config import settings
-from app.research.fetch import FetchError, fetch_page, normalize_url, utc_now
-from app.research.search import is_blocked_host, search_news, search_web
+from app.research.fetch import FetchError, normalize_url, utc_now
+from app.research.gateway import fetch_page_for, search_news_for, search_web_for
+from app.research.search import is_blocked_host
+from app.runtime import raise_if_cancelled
 from app.schemas import ResolvedCompany, SourceDocument
 
 
@@ -40,17 +43,19 @@ def collect_gap_sources(
     queries: list[str],
     existing_urls: set[str],
     keywords: tuple[str, ...] = (),
+    agent: str = "industry",
 ) -> list[SourceDocument]:
     documents: list[SourceDocument] = []
     seen = {url.rstrip("/").lower() for url in existing_urls}
     ranked: list[tuple[int, str, dict]] = []
     for query in queries:
-        for result in search_web(query, must_match=company.name):
+        for result in search_web_for(agent, query, must_match=company.name):
             ranked.append((_keyword_score(result, keywords), "gap_search", result))
-        for result in search_news(query, must_match=company.name):
+        for result in search_news_for(agent, query, must_match=company.name):
             ranked.append((_keyword_score(result, keywords), "news", result))
     ranked.sort(key=lambda item: (-item[0], item[2].get("url") or ""))
 
+    pending: list[tuple[str, str, dict]] = []
     for _, source_type, result in ranked:
         url = (result.get("url") or "").strip()
         if not url or is_blocked_host(url):
@@ -58,10 +63,18 @@ def collect_gap_sources(
         key = url.rstrip("/").lower()
         if key in seen:
             continue
+        seen.add(key)
+        pending.append((source_type, url, result))
+        if len(pending) >= settings.max_gap_pages:
+            break
+
+    def _resolve(item: tuple[str, str, dict]) -> SourceDocument | None:
+        source_type, url, result = item
+        raise_if_cancelled()
         page = None
         if "news.google.com" not in url:
             try:
-                page = fetch_page(normalize_url(url), source_type)
+                page = fetch_page_for(agent, normalize_url(url), source_type)
             except (FetchError, ValueError):
                 page = None
         snippet_page = _snippet_document(result, source_type)
@@ -71,11 +84,12 @@ def collect_gap_sources(
             keyword in page.text.lower() for keyword in keywords
         ):
             page = snippet_page
-        if page is None:
-            continue
-        seen.add(page.url.rstrip("/").lower())
-        documents.append(page)
-        if len(documents) >= settings.max_gap_pages:
-            return documents
-        time.sleep(settings.research_delay_seconds)
+        return page
+
+    with ThreadPoolExecutor(max_workers=settings.research_concurrency) as pool:
+        futures = [pool.submit(contextvars.copy_context().run, _resolve, item) for item in pending]
+        for future in futures:
+            page = future.result()
+            if page is not None:
+                documents.append(page)
     return documents

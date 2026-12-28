@@ -4,7 +4,7 @@ This is the end environment: Windows 11, Lenovo ThinkBook 14 G7 ARP, Ryzen 3 733
 
 ## Install
 
-1. Install Node.js 20+ and Python 3.11+.
+1. Install Node.js 20+ and Python 3.12 (3.11+ is supported).
 2. Install Ollama or LM Studio.
 3. Copy `.env.example` to `.env`.
 4. For LM Studio, set:
@@ -13,6 +13,7 @@ This is the end environment: Windows 11, Lenovo ThinkBook 14 G7 ARP, Ryzen 3 733
 LLM_PROVIDER=lmstudio
 LLM_BASE_URL=http://127.0.0.1:1234/v1
 LLM_MODEL=qwen2.5-7b-instruct
+MCP_TRANSPORT=stdio
 ```
 
 ## Start

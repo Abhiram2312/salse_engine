@@ -1,6 +1,7 @@
 import re
 
-from app.knowledge import load_offerings
+from app.knowledge import knowledge_version, load_offerings
+from app.research.fetch import hostname
 from app.schemas import (
     CompanyIntelligence,
     Finding,
@@ -10,58 +11,6 @@ from app.schemas import (
     Stakeholder,
     StadiumPitch,
 )
-
-
-SIGNAL_PHRASES = {
-    "sdm": (
-        "test data",
-        "data masking",
-        "synthetic data",
-        "qa environment",
-        "regression testing",
-        "test automation",
-        "sensitive production data",
-    ),
-    "ai_evaluation": (
-        "llm",
-        "generative ai",
-        "genai",
-        "copilot",
-        "ai agent",
-        "ai evaluation",
-        "model evaluation",
-        "ai in production",
-        "machine learning",
-    ),
-    "voice_ai": (
-        "voicebot",
-        "voice ai",
-        "speech-to-text",
-        "text-to-speech",
-        "ai calling",
-        "voice-based",
-        "voice agent",
-    ),
-    "ai_compliance": (
-        "eu ai act",
-        "dpdp",
-        "ai governance",
-        "responsible ai",
-        "ai risk",
-        "audit-ready",
-        "ai compliance",
-    ),
-    "devrev_computer": (
-        "service desk",
-        "contact centre",
-        "contact center",
-        "support operations",
-        "itsm",
-        "knowledge silo",
-        "enterprise search",
-        "it service management",
-    ),
-}
 
 NAME_TOKEN = r"(?:(?!CEO|CTO|CFO|COO)[A-Z]{2,3}|[A-Z][a-z]+|[A-Z]\.)"
 PERSON_NAME = rf"{NAME_TOKEN}(?:\s+{NAME_TOKEN}){{1,4}}"
@@ -121,106 +70,13 @@ def _clean_person_name(name: str, company_name: str = "") -> str | None:
     return cleaned
 
 
-def _offering_phrases(offering: dict) -> tuple[str, ...]:
-    offering_id = str(offering.get("id"))
-    phrases = [phrase.lower() for phrase in SIGNAL_PHRASES.get(offering_id, ())]
-    for signal in offering.get("buying_signals") or []:
-        value = str(signal).strip().lower()
-        if value and value not in phrases:
-            phrases.append(value)
-    return tuple(phrases)
-
-
-def _snippet_around(text: str, index: int, phrase_len: int) -> str:
-    start = max(0, index - 80)
-    end = min(len(text), index + phrase_len + 100)
-    if start > 0:
-        space = text.find(" ", start)
-        if 0 <= space < index:
-            start = space + 1
-    if end < len(text):
-        space = text.rfind(" ", index + phrase_len, end)
-        if space > index:
-            end = space
-    snippet = " ".join(text[start:end].split())
-    if len(snippet) > 240:
-        snippet = snippet[:240].rsplit(" ", 1)[0]
-    return snippet
-
-
-def _evidence_hits(documents: list[SourceDocument], phrases: tuple[str, ...]) -> list[tuple[str, SourceDocument, str]]:
-    hits: list[tuple[str, SourceDocument, str]] = []
-    ordered = sorted(
-        documents,
-        key=lambda document: 0 if document.source_type == "company_website" else 1,
-    )
-    for document in ordered:
-        haystack = f"{document.title} {document.text}"
-        lowered = haystack.lower()
-        for phrase in phrases:
-            if len(phrase) <= 3:
-                match = re.search(rf"(?<![a-z]){re.escape(phrase)}(?![a-z])", lowered)
-                if not match:
-                    continue
-                index = match.start()
-            else:
-                index = lowered.find(phrase)
-                if index < 0:
-                    continue
-            hits.append((phrase, document, _snippet_around(haystack, index, len(phrase))))
-            break
-    return hits
-
-
-OFFERING_TOPICS = {
-    "sdm": (
-        "test data",
-        "testing",
-        "quality assurance",
-        "regression",
-        "sensitive data",
-        "production data",
-        "masking",
-        "synthetic",
-    ),
-    "ai_evaluation": (
-        "artificial intelligence",
-        "machine learning",
-        "generative",
-        "assistant",
-        "chatbot",
-        "model",
-        "automation",
-        "ai ",
-    ),
-    "voice_ai": (
-        "voice",
-        "speech",
-        "call centre",
-        "call center",
-        "contact centre",
-        "contact center",
-        "conversational",
-    ),
-    "ai_compliance": (
-        "governance",
-        "regulation",
-        "compliance",
-        "audit",
-        "responsible",
-        "risk",
-        "policy",
-    ),
-    "devrev_computer": (
-        "customer support",
-        "service desk",
-        "helpdesk",
-        "help desk",
-        "knowledge base",
-        "support team",
-        "ticket",
-    ),
-}
+def _terms(offering: dict, key: str) -> tuple[str, ...]:
+    values = []
+    for item in offering.get(key) or []:
+        value = str(item).strip().lower()
+        if value:
+            values.append(value)
+    return tuple(values)
 
 SELLER_MARKERS = (
     "we offer",
@@ -231,6 +87,10 @@ SELLER_MARKERS = (
     "our services",
     "our product",
     "independent ai",
+    "enables organizations",
+    "independently evaluate",
+    "independently evaluates",
+    "control layer",
 )
 
 
@@ -250,46 +110,133 @@ def _looks_like_seller(sentence: str) -> bool:
     return any(marker in lowered for marker in SELLER_MARKERS)
 
 
+POSITIVE_FITS = {"possible", "strong_hypothesis"}
+
+
+def _official_document(document: SourceDocument, official_host: str) -> bool:
+    if document.source_type == "company_website":
+        return True
+    if not official_host:
+        return False
+    host = hostname(document.url)
+    return host == official_host or host.endswith("." + official_host)
+
+
 def qualify_offerings(
-    documents: list[SourceDocument], company_name: str = ""
+    documents: list[SourceDocument],
+    company_name: str = "",
+    official_website: str = "",
 ) -> list[OfferingFit]:
     results: list[OfferingFit] = []
+    version = knowledge_version()
+    official_host = hostname(official_website) if official_website else ""
     for offering in load_offerings():
         offering_id = str(offering.get("id"))
-        topics = OFFERING_TOPICS.get(offering_id, ())
-        best: tuple[int, SourceDocument, str] | None = None
+        matching_terms = _terms(offering, "matching_terms")
+        activity_terms = _terms(offering, "activity_terms")
+        buying_terms = _terms(offering, "buying_signal_terms")
+        best: tuple[int, SourceDocument, str, list[str]] | None = None
+        independent_best: tuple[int, SourceDocument, str, list[str]] | None = None
         seller_hit: tuple[SourceDocument, str] | None = None
         for document in documents:
+            official = _official_document(document, official_host)
             for sentence in _sentences(document):
+                if company_name and company_name.lower() not in sentence.lower() and not official:
+                    continue
                 if company_name and company_name.lower() not in f"{document.title} {document.text} {sentence}".lower():
-                    if document.source_type != "company_website":
+                    if not official:
                         continue
-                score = _topic_hits(sentence, topics)
-                if score < 2:
+                match_hits = _topic_hits(sentence, matching_terms)
+                activity_hits = _topic_hits(sentence, activity_terms)
+                if match_hits < 1 and activity_hits < 2:
+                    continue
+                if not official and match_hits < 1:
                     continue
                 padded = f" {sentence.lower()} "
-                official_marketing = document.source_type == "company_website" and any(
+                official_marketing = official and any(
                     token in padded for token in (" we ", " our ", " you ", " your ")
                 )
-                if (_looks_like_seller(sentence) or official_marketing) and document.source_type == "company_website":
+                product_page = official and any(
+                    token in document.url.lower()
+                    for token in ("/solutions", "/services", "/products", "/offerings", "/platform")
+                )
+                company_provides = bool(company_name) and company_name.lower() in sentence.lower() and bool(
+                    re.search(
+                        r"\b(provides|offers|evaluate|evaluates|assurance|partnership|validates|provider|quality engineering)\b",
+                        sentence.lower(),
+                    )
+                )
+                brand_as_vendor = bool(company_name) and f"{company_name.lower()} qa" in sentence.lower()
+                provider_language = bool(
+                    re.search(
+                        r"\b(focuses on|provides|offers|services|assurance firm|testing services|solutions provider)\b",
+                        sentence.lower(),
+                    )
+                )
+                if (
+                    official
+                    and (
+                        _looks_like_seller(sentence)
+                        or official_marketing
+                        or product_page
+                        or company_provides
+                    )
+                ) or (company_provides or provider_language or brand_as_vendor):
                     seller_hit = seller_hit or (document, sentence)
                     continue
+                buying_hits = [
+                    term for term in buying_terms if term in f" {sentence.lower()} "
+                ]
+                score = match_hits * 3 + activity_hits + len(buying_hits) * 2
+                candidate = (score, document, sentence, buying_hits)
                 if best is None or score > best[0]:
-                    best = (score, document, sentence)
+                    best = candidate
+                if not official and (independent_best is None or score > independent_best[0]):
+                    independent_best = candidate
+        if seller_hit and independent_best is None:
+            best = None
+        elif independent_best is not None:
+            best = independent_best
+        roles = list(offering.get("primary_stakeholders") or [])[:4]
+        question = str(offering.get("discovery_question") or "")
+        disqualifiers = [str(item) for item in offering.get("disqualifiers") or []]
         if best:
-            _, document, sentence = best
+            score, document, sentence, buying_hits = best
+            if buying_hits:
+                fit = "strong_hypothesis"
+                reason = (
+                    f"Public pages describe this activity at the company: {sentence} "
+                    "A buying signal is present, but this is still a discovery lead, not a confirmed need."
+                )
+                missing = ["Confirmed owner, urgency, and current solution"]
+                rank_score = score + 20
+            else:
+                fit = "possible_hypothesis"
+                reason = (
+                    f"Public pages describe related activity at the company: {sentence} "
+                    "No buying signal was found, so this is not treated as a fit."
+                )
+                missing = ["Buying signal", "Confirmed owner, urgency, and current solution"]
+                rank_score = score
             results.append(
                 OfferingFit(
                     offering_id=offering_id,
                     name=str(offering.get("name")),
-                    fit="possible",
-                    reason=(
-                        f"Public pages describe this activity at the company: {sentence} "
-                        "This is a discovery lead, not a confirmed need."
-                    ),
+                    fit=fit,
+                    reason=reason,
                     evidence=sentence,
                     source_url=document.url,
-                    suggested_roles=list(offering.get("primary_stakeholders") or [])[:4],
+                    suggested_roles=roles,
+                    observed_activity=sentence,
+                    pain_hypothesis=(
+                        "A related operating challenge may exist, but the public sources do not confirm it."
+                    ),
+                    buying_signals=buying_hits,
+                    disqualifiers=[],
+                    missing_information=missing,
+                    discovery_question=question,
+                    knowledge_version=version,
+                    rank_score=rank_score,
                 )
             )
         elif seller_hit:
@@ -298,14 +245,19 @@ def qualify_offerings(
                 OfferingFit(
                     offering_id=offering_id,
                     name=str(offering.get("name")),
-                    fit="insufficient_evidence",
+                    fit="disqualified",
                     reason=(
                         "The company appears to provide this kind of service itself, "
                         "so the retrieved pages do not show a buying need."
                     ),
                     evidence=sentence,
                     source_url=document.url,
-                    suggested_roles=list(offering.get("primary_stakeholders") or [])[:4],
+                    suggested_roles=roles,
+                    observed_activity=sentence,
+                    disqualifiers=disqualifiers[:2] or ["Company appears to sell this capability"],
+                    discovery_question=question,
+                    knowledge_version=version,
+                    rank_score=0,
                 )
             )
         else:
@@ -317,9 +269,14 @@ def qualify_offerings(
                     reason="The retrieved pages describe the business, but they do not show a clear need for this offering.",
                     evidence="",
                     source_url=None,
-                    suggested_roles=list(offering.get("primary_stakeholders") or [])[:4],
+                    suggested_roles=roles,
+                    missing_information=["Company-specific activity or buying signal"],
+                    discovery_question=question,
+                    knowledge_version=version,
+                    rank_score=0,
                 )
             )
+    results.sort(key=lambda item: (-item.rank_score, item.name))
     return results
 
 
@@ -350,12 +307,22 @@ def extract_stakeholders(
                     if key in seen:
                         continue
                     seen.add(key)
+                    confidence = (
+                        "high"
+                        if document.source_type in {"company_website", "news"}
+                        else "medium"
+                    )
                     found.append(
                         Stakeholder(
                             name=cleaned,
                             title=" ".join(str(title).split()),
                             source_url=document.url,
                             evidence=" ".join(match.group(0).split()),
+                            current_role_confidence=confidence,
+                            verification_notes=(
+                                "Named in a retrieved public source. Current employment is not independently confirmed beyond that source."
+                            ),
+                            rank_score=40 if confidence == "high" else 25,
                         )
                     )
                 if len(found) >= 12:
@@ -384,6 +351,8 @@ def build_pitch(
     intelligence: CompanyIntelligence,
     findings: list[Finding],
     offerings: list[OfferingFit],
+    offering: OfferingFit | None = None,
+    prospect: Stakeholder | None = None,
 ) -> StadiumPitch | None:
     observation = intelligence.business_model
     if not observation and intelligence.industry:
@@ -395,7 +364,11 @@ def build_pitch(
         )
     if not observation:
         return None
-    possible = next((item for item in offerings if item.fit == "possible"), None)
+    ranked = sorted(
+        [item for item in offerings if item.fit in POSITIVE_FITS],
+        key=lambda item: (-item.rank_score, item.name),
+    )
+    possible = offering or (ranked[0] if ranked else None)
     preferred_triggers = [
         note
         for note in intelligence.trigger_notes
@@ -414,7 +387,7 @@ def build_pitch(
             "This is a discovery lead, not a confirmed problem."
         )
         capability = possible.name
-        question = (
+        question = possible.discovery_question or (
             f"How does {company.name} currently evaluate or control the work described in those public sources?"
         )
     else:
@@ -433,6 +406,8 @@ def build_pitch(
             question,
         ]
     )
+    if prospect:
+        main = f"For {prospect.name}, {prospect.title}. {main}"
     return StadiumPitch(
         observation=observation,
         insight=insight,
@@ -441,4 +416,34 @@ def build_pitch(
         discovery_question=question,
         main_pitch=main,
         draft_only=True,
+        prospect_name=prospect.name if prospect else None,
+        offering_id=possible.offering_id if possible else None,
     )
+
+
+def build_pitches(
+    company: ResolvedCompany,
+    intelligence: CompanyIntelligence,
+    findings: list[Finding],
+    offerings: list[OfferingFit],
+    stakeholders: list[Stakeholder],
+) -> list[StadiumPitch]:
+    relevant = [item for item in offerings if item.fit in POSITIVE_FITS][:2]
+    people = stakeholders[:5] or [None]
+    pitches: list[StadiumPitch] = []
+    if not relevant:
+        pitch = build_pitch(company, intelligence, findings, offerings)
+        return [pitch] if pitch else []
+    for offering in relevant:
+        for person in people:
+            pitch = build_pitch(
+                company,
+                intelligence,
+                findings,
+                offerings,
+                offering=offering,
+                prospect=person,
+            )
+            if pitch:
+                pitches.append(pitch)
+    return pitches

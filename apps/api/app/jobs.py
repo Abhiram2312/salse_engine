@@ -54,7 +54,16 @@ def create_job(query: str, selected_website: str | None = None) -> ResearchJob:
 
 def get_job(job_id: str) -> ResearchJob | None:
     with _lock:
-        return _load_unlocked(job_id)
+        job = _load_unlocked(job_id)
+    if job is None:
+        return None
+    from app.schemas import AuditEvent
+    from app.store import list_audit
+
+    events = list_audit(job_id)
+    if events:
+        return job.model_copy(update={"audit_events": [AuditEvent.model_validate(item) for item in events]})
+    return job
 
 
 def update_job(job_id: str, **changes) -> ResearchJob:
@@ -82,10 +91,25 @@ def cancel_job(job_id: str) -> ResearchJob | None:
         _cancelled.add(job_id)
         if job.status in {"completed", "partially_completed", "failed", "cancelled", "needs_clarification"}:
             return job
-        updated = job.model_copy(update={"status": "cancelled", "message": "Research cancelled."})
+        updated = job.model_copy(update={"status": "cancelling", "message": "Cancellation requested."})
         _jobs[job_id] = updated
         _persist(updated)
         return updated
+
+
+def list_jobs() -> list[ResearchJob]:
+    jobs: list[ResearchJob] = []
+    with _lock:
+        for path in sorted(_jobs_dir().glob("*.json")):
+            job = _load_unlocked(path.stem)
+            if job:
+                jobs.append(job)
+    return jobs
+
+
+def unfinished_jobs() -> list[ResearchJob]:
+    active = {"queued", "resolving", "researching", "extracting", "cancelling"}
+    return [job for job in list_jobs() if job.status in active]
 
 
 def is_cancelled(job_id: str) -> bool:

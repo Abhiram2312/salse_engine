@@ -1,6 +1,9 @@
 id: voice_ai
 name: Voice AI Evaluation
 status: supported
+version: "2026-12-24"
+owner: Qapitol
+last_reviewed_at: "2026-12-24"
 what_we_offer:
   - Independent voice agent evaluation
   - Speech-to-text and text-to-speech testing
@@ -26,6 +29,28 @@ buying_signals:
   - Multilingual voice agents
   - AI telecalling platforms
   - Voice AI product launches or hiring
+matching_terms:
+  - voicebot
+  - voice ai
+  - speech-to-text
+  - text-to-speech
+  - ai calling
+  - voice-based
+  - voice agent
+  - voice-based customer support
+activity_terms:
+  - voice
+  - speech
+  - conversational
+buying_signal_terms:
+  - voicebot
+  - voice ai
+  - ai calling
+  - voice agent
+false_positive_signals:
+  - generic chatbot
+  - ivr
+discovery_question: How does the company currently test voice agents for accuracy, latency, and safe handoff?
 primary_stakeholders:
   - Head of Conversational AI
   - Head of Voice AI

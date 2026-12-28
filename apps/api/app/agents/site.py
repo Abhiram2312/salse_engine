@@ -27,6 +27,7 @@ class SiteResearchAgent:
             broad_queries,
             {document.url for document in documents},
             keywords=("company", "about", "news", "product", "service", "india", "office"),
+            agent="site_research",
         )
         extra, extra_dropped = filter_gap_sources(state.company, extra)
         documents = merge_documents(documents, extra)

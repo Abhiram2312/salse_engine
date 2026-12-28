@@ -1,6 +1,9 @@
 id: ai_evaluation
 name: AI Evaluation & Assurance
 status: supported
+version: "2026-12-24"
+owner: Qapitol
+last_reviewed_at: "2026-12-24"
 what_we_offer:
   - Independent AI system evaluation
   - Accuracy and hallucination testing
@@ -27,6 +30,37 @@ buying_signals:
   - Customer-facing AI applications
   - Lack of structured AI testing
   - AI reliability or audit requirements
+matching_terms:
+  - generative ai
+  - genai
+  - copilot
+  - ai agent
+  - ai evaluation
+  - model evaluation
+  - ai in production
+  - machine learning
+  - customer-facing ai
+  - ai assistant
+  - large language model
+  - ai systems
+  - ai assurance
+  - enterprise ai
+activity_terms:
+  - artificial intelligence
+  - machine learning
+  - generative
+  - assistant
+  - chatbot
+  - automation
+buying_signal_terms:
+  - launched
+  - in production
+  - hiring
+  - audit evidence
+  - ai evaluation
+false_positive_signals:
+  - ai adoption alone
+discovery_question: How does the company currently evaluate the reliability of its AI applications before and after release?
 primary_stakeholders:
   - CTO
   - Chief AI Officer

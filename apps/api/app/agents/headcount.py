@@ -62,6 +62,7 @@ class HeadcountAgent:
             [query.format(name=state.company.name) for query in HEADCOUNT_QUERIES],
             {document.url for document in state.documents},
             keywords=("employee", "employees", "headcount", "workforce", "team", "people", "staff"),
+            agent="headcount",
         )
         extra, dropped = filter_gap_sources(state.company, extra)
         state.dropped_count += len(dropped)

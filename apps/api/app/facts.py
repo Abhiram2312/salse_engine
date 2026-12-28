@@ -42,13 +42,14 @@ LOCATION_CONTEXT = (
 )
 
 HQ_PATTERNS = (
-    re.compile(r"headquartered in ([^.\n]{3,80})", re.IGNORECASE),
-    re.compile(r"headquarters(?: are| is)? (?:located )?(?:in|at) ([^.\n]{3,80})", re.IGNORECASE),
-    re.compile(r"india headquarters\s+([^.\n]{3,80})", re.IGNORECASE),
+    re.compile(r"headquartered in ([^\n]{3,180})", re.IGNORECASE),
+    re.compile(r"headquarters(?: are| is)? (?:located )?(?:in|at) ([^\n]{3,180})", re.IGNORECASE),
+    re.compile(r"headquarters location\s+([^\n]{8,180})", re.IGNORECASE),
+    re.compile(r"india headquarters\s+([^\n]{3,180})", re.IGNORECASE),
     re.compile(r"registered address is ([^\n]{8,200})", re.IGNORECASE),
     re.compile(r"registered office[:\s]+([^\n]{8,200})", re.IGNORECASE),
-    re.compile(r"corporate office[:\s]+([^.\n]{3,80})", re.IGNORECASE),
-    re.compile(r"based in ([^.\n]{3,80})", re.IGNORECASE),
+    re.compile(r"corporate office[:\s]+([^\n]{3,180})", re.IGNORECASE),
+    re.compile(r"based in ([^\n]{3,180})", re.IGNORECASE),
 )
 
 EMPLOYEE_PATTERNS = (
@@ -218,7 +219,8 @@ def _first_match(documents: list[SourceDocument], patterns: tuple[re.Pattern[str
             if match:
                 value = " ".join(match.group(1).split())
                 if patterns is HQ_PATTERNS:
-                    value = re.split(r", that | that |;", value)[0].strip(" ,")
+                    value = re.split(r", that | that |, and | and has |;", value)[0].strip(" ,")
+                    value = re.split(r"\.\s+(?:The|This|It|They|We|Our)\b", value)[0].strip(" ,")
                     india_at = value.lower().find("india")
                     if india_at >= 0:
                         end = india_at + 5
@@ -226,7 +228,7 @@ def _first_match(documents: list[SourceDocument], patterns: tuple[re.Pattern[str
                             end += 1
                         value = value[:end].strip(" ,")
                         value = value.replace("(India)", ", India").replace("(india)", ", India")
-                        value = " ".join(value.replace(" ,", ",").split())
+                    value = " ".join(value.replace(" ,", ",").split())
                     if not _looks_like_place(value):
                         continue
                 return value, document, _sentence_with(document.text, match.group(0))
@@ -306,6 +308,15 @@ def _business_model(company: ResolvedCompany, documents: list[SourceDocument]) -
             if name_at > 0:
                 cleaned = cleaned[name_at:]
                 lowered = cleaned.lower()
+            if any(
+                hint in lowered
+                for hint in (
+                    "it services and it consulting",
+                    "located in in with",
+                    "company located in",
+                )
+            ):
+                continue
             if name in lowered and 40 <= len(cleaned) <= 280 and (" is " in lowered or " helps " in lowered):
                 return cleaned, _finding(cleaned, "profile", document, cleaned)
     return None, None

@@ -16,6 +16,11 @@ DOING_VERBS = (
     " develops ",
 )
 SLOGAN_HINTS = ("makes it", "visible, measurable", "without barriers")
+DIRECTORY_HINTS = (
+    "it services and it consulting",
+    "located in in with",
+    "company located in",
+)
 
 
 def _normalize(value: str) -> str:
@@ -62,7 +67,7 @@ def _best_business_sentence(company: ResolvedCompany, documents: list[SourceDocu
             lowered = f" {sentence.lower()} "
             if name not in sentence.lower():
                 continue
-            if any(hint in sentence.lower() for hint in SLOGAN_HINTS):
+            if any(hint in sentence.lower() for hint in SLOGAN_HINTS + DIRECTORY_HINTS):
                 fallback = fallback or sentence
                 continue
             if any(verb in lowered for verb in DOING_VERBS):

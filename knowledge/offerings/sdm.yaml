@@ -1,6 +1,9 @@
 id: sdm
 name: Synthetic Data Management (SDM)
 status: supported
+version: "2026-12-24"
+owner: Qapitol
+last_reviewed_at: "2026-12-24"
 what_we_offer:
   - Production data masking
   - PII discovery and protection
@@ -26,6 +29,29 @@ buying_signals:
   - Test automation and CI/CD initiatives
   - Test data refresh or masking challenges
   - Insufficient edge-case and negative-scenario coverage
+matching_terms:
+  - test data
+  - data masking
+  - synthetic data
+  - qa environment
+  - regression testing
+  - test automation
+  - sensitive production data
+  - quality assurance
+  - software testing
+activity_terms:
+  - testing
+  - quality assurance
+  - regression
+  - production data
+buying_signal_terms:
+  - test data
+  - data masking
+  - synthetic data
+  - sensitive production data
+false_positive_signals:
+  - data volume alone
+discovery_question: How does the company currently create and protect test data for regression and integration testing?
 primary_stakeholders:
   - CTO
   - VP Engineering

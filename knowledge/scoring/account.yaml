@@ -1,0 +1,19 @@
+version: "2026-12-24"
+weights:
+  problem_alignment: 0.25
+  buying_intent: 0.20
+  business_impact: 0.15
+  technology_relevance: 0.10
+  timing: 0.10
+  evidence_coverage: 0.15
+  india_relevance: 0.05
+tiers:
+  A: 80
+  B: 65
+  C: 50
+prospect_weights:
+  role_relevance: 0.30
+  influence: 0.25
+  department: 0.20
+  evidence_quality: 0.15
+  timing: 0.10

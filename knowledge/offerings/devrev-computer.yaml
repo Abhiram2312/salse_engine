@@ -1,6 +1,9 @@
 id: devrev_computer
 name: DevRev – Computer
 status: supported
+version: "2026-12-24"
+owner: Qapitol
+last_reviewed_at: "2026-12-24"
 claims_policy: approved_material_only
 what_we_offer:
   - Enterprise AI platform
@@ -26,6 +29,31 @@ buying_signals:
   - Knowledge silos across departments
   - Digital transformation initiatives
   - Enterprise AI and workflow automation programmes
+matching_terms:
+  - service desk
+  - contact centre
+  - contact center
+  - support operations
+  - itsm
+  - knowledge silo
+  - enterprise search
+  - it service management
+  - customer support operations
+activity_terms:
+  - customer support
+  - helpdesk
+  - help desk
+  - knowledge base
+  - support team
+  - ticket
+buying_signal_terms:
+  - service desk
+  - itsm
+  - knowledge silo
+  - support operations
+false_positive_signals:
+  - industry match alone
+discovery_question: How does the company currently connect support, IT, and internal knowledge across its enterprise systems?
 primary_stakeholders:
   - CIO
   - CTO

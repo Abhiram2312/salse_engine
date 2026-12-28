@@ -103,13 +103,72 @@ class ReportQualityTests(unittest.TestCase):
                 "Example Bank launched a customer-facing AI assistant and is preparing audit evidence for AI risk and compliance reviews.",
             )
         ]
-        offerings = qualify_offerings(documents, "Example Bank")
+        offerings = qualify_offerings(documents, "Example Bank", "https://examplebank.example")
         compliance = next(item for item in offerings if item.offering_id == "ai_compliance")
         evaluation = next(item for item in offerings if item.offering_id == "ai_evaluation")
-        self.assertEqual(compliance.fit, "possible")
-        self.assertEqual(evaluation.fit, "possible")
+        self.assertEqual(compliance.fit, "strong_hypothesis")
+        self.assertEqual(evaluation.fit, "strong_hypothesis")
+        self.assertTrue(compliance.buying_signals)
+        self.assertTrue(evaluation.buying_signals)
         self.assertNotIn("mention '", compliance.reason)
         self.assertIn("Example Bank", compliance.evidence)
+
+    def test_activity_without_buying_signal_is_not_treated_as_fit(self) -> None:
+        from app.qualify import POSITIVE_FITS, qualify_offerings
+
+        documents = [
+            SourceDocument(
+                url="https://examplebank.example/about",
+                title="Example Bank technology",
+                text="Example Bank uses a customer-facing AI assistant for account servicing.",
+                source_type="news",
+                retrieved_at="2026-12-24T05:54:50+00:00",
+            )
+        ]
+        offerings = qualify_offerings(documents, "Example Bank", "https://examplebank.example")
+        evaluation = next(item for item in offerings if item.offering_id == "ai_evaluation")
+        self.assertEqual(evaluation.fit, "possible_hypothesis")
+        self.assertNotIn(evaluation.fit, POSITIVE_FITS)
+        self.assertIn("not treated as a fit", evaluation.reason)
+
+    def test_vendor_news_about_its_own_testing_practice_is_not_sdm_demand(self) -> None:
+        from app.qualify import qualify_offerings
+
+        documents = [
+            SourceDocument(
+                url="https://www.prnewswire.com/in/news-releases/qapitol-qa-rejigging-test-automation-space-with-quality-and-speed-894819029.html",
+                title="Qapitol QA rejigging test automation space with quality and speed",
+                text="Qapitol QA has become one of the fastest-growing independent Quality Engineering solutions providers with a 400+ dedicated team of passionate professionals helping tech leaders.",
+                source_type="news",
+                retrieved_at="2026-12-24T05:54:50+00:00",
+            )
+        ]
+        offerings = qualify_offerings(documents, "Qapitol", "https://qapitol.ai")
+        sdm = next(item for item in offerings if item.offering_id == "sdm")
+        self.assertIn(sdm.fit, {"insufficient_evidence", "disqualified"})
+
+    def test_headquarters_keeps_initials_in_street_address(self) -> None:
+        from app.facts import extract_source_facts
+
+        company = ResolvedCompany(
+            name="Qapitol",
+            website="https://qapitol.ai",
+            input_query="qapitol ai",
+            identity_source_url="https://qapitol.ai",
+            india_relevance="India presence is supported by retrieved public sources.",
+        )
+        documents = [
+            SourceDocument(
+                url="https://craft.co/qapitol-qa/locations",
+                title="Qapitol locations",
+                text="Qapitol QA is headquartered in Bengaluru, Bannerghatta Main Rd, Dollars Colony, Phase 4, J. P. Nagar, India, and has 2 office locations.",
+                source_type="gap_search",
+                retrieved_at="2026-12-24T05:54:50+00:00",
+            )
+        ]
+        intelligence, _ = extract_source_facts(company, documents)
+        self.assertIn("J. P. Nagar", intelligence.headquarters or "")
+        self.assertIn("India", intelligence.headquarters or "")
 
     def test_vendor_pages_are_not_treated_as_a_buying_need(self) -> None:
         from app.qualify import qualify_offerings
@@ -121,10 +180,13 @@ class ReportQualityTests(unittest.TestCase):
                 "We evaluate enterprise AI systems and we assure AI risk across applications, agents and models.",
             )
         ]
-        offerings = qualify_offerings(documents, "Qapitol")
+        offerings = qualify_offerings(documents, "Qapitol", "https://qapitol.ai")
         evaluation = next(item for item in offerings if item.offering_id == "ai_evaluation")
-        self.assertEqual(evaluation.fit, "insufficient_evidence")
-        self.assertIn("provide this kind of service", evaluation.reason)
+        self.assertIn(evaluation.fit, {"insufficient_evidence", "disqualified"})
+        self.assertTrue(
+            "provide this kind of service" in evaluation.reason
+            or evaluation.fit == "disqualified"
+        )
 
     def test_preview_hosts_rank_below_official_domains(self) -> None:
         official = _candidate_from_result(
@@ -263,6 +325,59 @@ class SafetyAndScoringTests(unittest.TestCase):
         self.assertIn("Purplle is an Indian online beauty store", reviewed.business_model or "")
         self.assertTrue(findings)
 
+    def test_two_step_approval_requires_sales_lead_after_sdr(self) -> None:
+        from fastapi.testclient import TestClient
+
+        from app.jobs import create_job, update_job
+        from app.main import app
+        from app.schemas import OutreachDrafts, ResearchReport
+
+        job = create_job("approval-test")
+        report = ResearchReport(
+            company=ResolvedCompany(
+                name="Example",
+                website="https://example.com",
+                input_query="example",
+                identity_source_url="https://example.com",
+                india_relevance="India presence is supported by retrieved public sources.",
+            ),
+            intelligence=CompanyIntelligence(company_name="Example", website="https://example.com"),
+            findings=[],
+            sources=[],
+            outreach_drafts=[
+                OutreachDrafts(
+                    email_subject="Draft",
+                    email_body="Hello team.",
+                    linkedin_message="Hello team.",
+                    cold_call_script="Opener.",
+                    audience="the team",
+                    draft_id="team-discovery",
+                )
+            ],
+        )
+        update_job(job.job_id, status="completed", report=report)
+        client = TestClient(app)
+        blocked = client.post(
+            f"/accounts/research/{job.job_id}/approve",
+            params={"draft_id": "team-discovery", "role": "sales_lead"},
+        )
+        self.assertEqual(blocked.status_code, 409)
+        sdr = client.post(
+            f"/accounts/research/{job.job_id}/approve",
+            params={"draft_id": "team-discovery", "role": "sdr"},
+        )
+        self.assertEqual(sdr.status_code, 200)
+        self.assertEqual(sdr.json()["report"]["outreach_drafts"][0]["approval_status"], "sdr_reviewed")
+        lead = client.post(
+            f"/accounts/research/{job.job_id}/approve",
+            params={"draft_id": "team-discovery", "role": "sales_lead"},
+        )
+        self.assertEqual(lead.status_code, 200)
+        self.assertEqual(
+            lead.json()["report"]["outreach_drafts"][0]["approval_status"],
+            "approved_by_sales_lead",
+        )
+
     def test_cache_round_trip_and_job_cancel(self) -> None:
         url = "https://example.com/qapitol-cache-test"
         write_cache(url, {"kind": "html", "html": "<html>cached</html>", "final_url": url})
@@ -276,11 +391,11 @@ class SafetyAndScoringTests(unittest.TestCase):
         cancelled = cancel_job(job.job_id)
         self.assertIsNotNone(cancelled)
         assert cancelled is not None
-        self.assertEqual(cancelled.status, "cancelled")
+        self.assertEqual(cancelled.status, "cancelling")
         loaded = get_job(job.job_id)
         self.assertIsNotNone(loaded)
         assert loaded is not None
-        self.assertEqual(loaded.status, "cancelled")
+        self.assertEqual(loaded.status, "cancelling")
 
 
 if __name__ == "__main__":

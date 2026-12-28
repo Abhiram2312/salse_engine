@@ -7,6 +7,7 @@ from bs4 import BeautifulSoup
 
 from app.config import settings
 from app.research.fetch import USER_AGENT, hostname
+from app.runtime import consume_search
 
 
 BLOCKED_HOSTS = {
@@ -149,6 +150,7 @@ def _search_ddg_html(query: str, max_results: int) -> list[dict]:
 def search_web(
     query: str, max_results: int | None = None, must_match: str | None = None
 ) -> list[dict]:
+    consume_search()
     limit = max_results or settings.search_results_per_query
     results = _filter_results(_search_ddgs(query, limit), must_match)
     if results:
@@ -214,6 +216,7 @@ def search_google_news_rss(query: str, max_results: int | None = None) -> list[d
 def search_news(
     query: str, max_results: int | None = None, must_match: str | None = None
 ) -> list[dict]:
+    consume_search()
     limit = max_results or settings.search_results_per_query
     results = _filter_results(_search_ddgs_news(query, limit), must_match)
     if results:

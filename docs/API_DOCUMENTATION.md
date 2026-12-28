@@ -26,6 +26,18 @@ Returns job status, candidates, performance, and the report when ready.
 
 Marks an in-flight job as cancelled.
 
+## `GET /accounts/research/{job_id}/events`
+
+Server-sent events for job progress. The stream ends when the job reaches a terminal status.
+
+## `GET /accounts/research/{job_id}/export`
+
+Downloads a markdown summary of the completed report.
+
+## `POST /accounts/research/{job_id}/approve?draft_id=&role=`
+
+Two-step local approval. `role=sdr` marks the draft as SDR-reviewed. `role=sales_lead` can approve only after SDR review. Nothing is sent.
+
 ## Report contents
 
-A completed report includes company intelligence, findings, sources, five offering fits, named stakeholders, scores, Stadium Pitch, outreach drafts, agent steps, and limitations. Outreach remains draft-only.
+A completed report includes company intelligence, findings, sources, five offering fits, named stakeholders, scores, Stadium Pitch, per-prospect drafts, conflicts, agent steps, limitations, and prompt/model/score versions. Outreach remains draft-only.

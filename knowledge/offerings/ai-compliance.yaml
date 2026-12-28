@@ -1,6 +1,9 @@
 id: ai_compliance
 name: AI Regulatory Compliance & Governance
 status: supported
+version: "2026-12-24"
+owner: Qapitol
+last_reviewed_at: "2026-12-24"
 what_we_offer:
   - AI regulatory intelligence
   - Regulatory obligation mapping
@@ -23,6 +26,31 @@ buying_signals:
   - Responsible AI programmes
   - Regulatory or audit-related AI initiatives
   - AI-based credit, insurance or healthcare decisions
+matching_terms:
+  - eu ai act
+  - dpdp
+  - ai governance
+  - responsible ai
+  - ai risk
+  - audit-ready
+  - ai compliance
+  - audit evidence
+  - compliance reviews
+activity_terms:
+  - governance
+  - regulation
+  - compliance
+  - audit
+  - risk
+buying_signal_terms:
+  - ai risk
+  - ai compliance
+  - audit evidence
+  - responsible ai
+  - ai governance
+false_positive_signals:
+  - industry match alone
+discovery_question: Which AI uses currently need audit-ready evidence for risk, privacy, or regulatory review?
 primary_stakeholders:
   - CIO
   - CTO

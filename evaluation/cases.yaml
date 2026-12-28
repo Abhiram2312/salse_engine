@@ -1,0 +1,142 @@
+version: "2026-12-24"
+quality_gates:
+  min_cases: 20
+  min_reviewed_cases_for_relevance: 20
+  offering_relevance_target: 0.85
+  require_source_backed_facts: true
+  require_unsent_drafts: true
+  forbid_fabricated_contacts: true
+
+# Reviewed cases use only facts already confirmed from stored live research.
+# Pending cases are identity targets only. They are not treated as reviewed answers.
+cases:
+  - id: qapitol
+    query: qapitol ai
+    review_status: reviewed
+    expected_domain: qapitol.ai
+    expected_industry: AI assurance and quality engineering
+    expected_employee_strength: "382"
+    expected_offerings:
+      ai_evaluation: disqualified
+      ai_compliance: disqualified
+      sdm: disqualified
+      voice_ai: insufficient_evidence
+      devrev_computer: insufficient_evidence
+    notes: Reviewed from the 2026-12-24 live Qapitol run. Seller pages must not become buyer fit.
+
+  - id: purplle
+    query: purplle
+    review_status: pending_manual_review
+    expected_domain: purplle.com
+    notes: Identity target only until a reviewer records verified facts, offerings, and stakeholders.
+
+  - id: zype
+    query: zype
+    review_status: pending_manual_review
+    expected_domain: getzype.com
+    notes: Identity target only until a reviewer records verified facts, offerings, and stakeholders.
+
+  - id: hdfc-bank
+    query: HDFC Bank
+    review_status: pending_manual_review
+    expected_domain: hdfcbank.com
+
+  - id: icici-bank
+    query: ICICI Bank
+    review_status: pending_manual_review
+    expected_domain: icicibank.com
+
+  - id: infosys
+    query: Infosys
+    review_status: pending_manual_review
+    expected_domain: infosys.com
+
+  - id: tcs
+    query: Tata Consultancy Services
+    review_status: pending_manual_review
+    expected_domain: tcs.com
+
+  - id: wipro
+    query: Wipro
+    review_status: pending_manual_review
+    expected_domain: wipro.com
+
+  - id: airtel
+    query: Bharti Airtel
+    review_status: pending_manual_review
+    expected_domain: airtel.in
+
+  - id: apollo-hospitals
+    query: Apollo Hospitals
+    review_status: pending_manual_review
+    expected_domain: apollohospitals.com
+
+  - id: reliance-retail
+    query: Reliance Retail
+    review_status: pending_manual_review
+    expected_domain: relianceretail.com
+
+  - id: flipkart
+    query: Flipkart
+    review_status: pending_manual_review
+    expected_domain: flipkart.com
+
+  - id: paytm
+    query: Paytm
+    review_status: pending_manual_review
+    expected_domain: paytm.com
+
+  - id: zerodha
+    query: Zerodha
+    review_status: pending_manual_review
+    expected_domain: zerodha.com
+
+  - id: freshworks
+    query: Freshworks
+    review_status: pending_manual_review
+    expected_domain: freshworks.com
+
+  - id: zoho
+    query: Zoho
+    review_status: pending_manual_review
+    expected_domain: zoho.com
+
+  - id: biocon
+    query: Biocon
+    review_status: pending_manual_review
+    expected_domain: biocon.com
+
+  - id: mahindra
+    query: Mahindra
+    review_status: pending_manual_review
+    expected_domain: mahindra.com
+
+  - id: tata-steel
+    query: Tata Steel
+    review_status: pending_manual_review
+    expected_domain: tatasteel.com
+
+  - id: larsen-toubro
+    query: Larsen Toubro
+    review_status: pending_manual_review
+    expected_domain: larsentoubro.com
+
+  - id: policybazaar
+    query: Policybazaar
+    review_status: pending_manual_review
+    expected_domain: policybazaar.com
+
+  - id: nykaa
+    query: Nykaa
+    review_status: pending_manual_review
+    expected_domain: nykaa.com
+
+  - id: swiggy
+    query: Swiggy
+    review_status: pending_manual_review
+    expected_domain: swiggy.com
+
+  - id: phonepe
+    query: PhonePe
+    review_status: pending_manual_review
+    expected_domain: phonepe.com

@@ -29,7 +29,9 @@ data/*.db
 data/*.sqlite
 data/*.sqlite3
 data/cache/
+data/jobs/
 !data/.gitkeep
+!data/jobs/.gitkeep
 
 # OS
 .DS_Store

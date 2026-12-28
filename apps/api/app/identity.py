@@ -1,8 +1,9 @@
 import re
 from urllib.parse import quote, urlparse
 
-from app.research.fetch import FetchError, fetch_json, fetch_page, hostname, normalize_url
-from app.research.search import looks_like_company_site, query_tokens, search_web
+from app.research.fetch import FetchError, fetch_json, hostname, normalize_url
+from app.research.gateway import fetch_page_for, search_web_for
+from app.research.search import looks_like_company_site, query_tokens
 from app.schemas import CompanyCandidate, ResolvedCompany
 
 
@@ -130,7 +131,7 @@ def _candidate_from_result(result: dict, query: str) -> CompanyCandidate | None:
 
 def resolve_from_url(query: str, expected_name: str | None = None) -> ResolvedCompany:
     website = normalize_url(query)
-    page = fetch_page(website, "company_website")
+    page = fetch_page_for("identity", website, "company_website")
     if expected_name and not page_mentions_query(page.title, page.text, page.url, expected_name):
         raise IdentityError(
             f"The website {website} does not appear to belong to {expected_name}."
@@ -225,7 +226,7 @@ def _guessed_domain_candidates(query: str) -> list[CompanyCandidate]:
             continue
         seen.add(host)
         try:
-            page = fetch_page(url, "company_website")
+            page = fetch_page_for("identity", url, "company_website")
         except FetchError:
             continue
         if not page_mentions_query(page.title, page.text, page.url, query):
@@ -243,8 +244,8 @@ def _guessed_domain_candidates(query: str) -> list[CompanyCandidate]:
 
 
 def find_candidates(query: str) -> list[CompanyCandidate]:
-    results = search_web(f"{query} official website", max_results=8, must_match=query)
-    results += search_web(f"{query} company India", max_results=5, must_match=query)
+    results = search_web_for("identity", f"{query} official website", max_results=8, must_match=query)
+    results += search_web_for("identity", f"{query} company India", max_results=5, must_match=query)
     candidates: list[CompanyCandidate] = []
     seen_hosts: set[str] = set()
 

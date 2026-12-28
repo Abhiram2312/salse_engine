@@ -6,8 +6,10 @@ import trafilatura
 from bs4 import BeautifulSoup
 
 from app.config import settings
+from app.evidence import stamp_sources
 from app.research.cache import read_cache, write_cache
 from app.research.ssrf import SsrfError, assert_public_url
+from app.runtime import consume_fetch
 from app.schemas import SourceDocument
 
 
@@ -49,16 +51,17 @@ def fetch_html(url: str) -> tuple[str, str]:
     cached = read_cache(url)
     if cached and cached.get("kind") == "html" and cached.get("html"):
         return str(cached.get("final_url") or url), str(cached["html"])
+    consume_fetch()
     try:
-        with httpx.Client(
-            timeout=settings.research_timeout_seconds,
-            follow_redirects=True,
-            headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml"},
-        ) as client:
-            response = client.get(url)
-            response.raise_for_status()
-            final_url = str(response.url)
-            assert_public_url(final_url)
+        from app.research.http import shared_client
+
+        response = shared_client().get(
+            url,
+            headers={"Accept": "text/html,application/xhtml+xml"},
+        )
+        response.raise_for_status()
+        final_url = str(response.url)
+        assert_public_url(final_url)
     except SsrfError as exc:
         raise FetchError(str(exc)) from exc
     except httpx.HTTPError as exc:
@@ -92,16 +95,14 @@ def fetch_json(url: str) -> dict:
     cached = read_cache(url)
     if cached and cached.get("kind") == "json" and isinstance(cached.get("payload"), dict):
         return cached["payload"]
+    consume_fetch()
     try:
-        with httpx.Client(
-            timeout=settings.research_timeout_seconds,
-            follow_redirects=True,
-            headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
-        ) as client:
-            response = client.get(url)
-            response.raise_for_status()
-            assert_public_url(str(response.url))
-            payload = response.json()
+        from app.research.http import shared_client
+
+        response = shared_client().get(url, headers={"Accept": "application/json"})
+        response.raise_for_status()
+        assert_public_url(str(response.url))
+        payload = response.json()
     except SsrfError as exc:
         raise FetchError(str(exc)) from exc
     except (httpx.HTTPError, ValueError) as exc:
@@ -115,10 +116,11 @@ def fetch_page(url: str, source_type: str) -> SourceDocument:
     title, text = extract_text(html, final_url)
     if not text:
         raise FetchError(f"No readable text found at {final_url}")
-    return SourceDocument(
+    document = SourceDocument(
         url=final_url,
         title=title,
         text=text[: settings.max_page_chars],
         source_type=source_type,
         retrieved_at=utc_now(),
     )
+    return stamp_sources([document])[0]

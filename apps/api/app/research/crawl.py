@@ -1,12 +1,16 @@
+import contextvars
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlparse
 
 from bs4 import BeautifulSoup
 
 from app.config import settings
-from app.research.fetch import FetchError, fetch_html, fetch_page, hostname, normalize_url, utc_now
-from app.research.search import is_blocked_host, search_news, search_web
+from app.research.fetch import FetchError, fetch_html, hostname, normalize_url, utc_now
+from app.research.gateway import fetch_page_for, search_news_for, search_web_for
+from app.research.search import is_blocked_host
+from app.runtime import raise_if_cancelled
 from app.schemas import ResolvedCompany, SourceDocument
 
 
@@ -86,21 +90,30 @@ def discover_internal_links(base_url: str, html: str) -> list[str]:
 
 def crawl_company_site(website: str) -> list[SourceDocument]:
     documents: list[SourceDocument] = []
-    homepage = fetch_page(website, "company_website")
+    homepage = fetch_page_for("site_research", website, "company_website")
     documents.append(homepage)
     try:
         final_url, html = fetch_html(homepage.url)
     except FetchError:
         return documents
 
-    for link in discover_internal_links(final_url, html):
-        if len(documents) >= settings.max_site_pages:
-            break
+    links = discover_internal_links(final_url, html)[: max(0, settings.max_site_pages - 1)]
+
+    def _fetch(link: str) -> SourceDocument | None:
+        raise_if_cancelled()
         try:
-            documents.append(fetch_page(link, "company_website"))
+            return fetch_page_for("site_research", link, "company_website")
         except FetchError:
-            continue
-        time.sleep(settings.research_delay_seconds)
+            return None
+
+    with ThreadPoolExecutor(max_workers=settings.research_concurrency) as pool:
+        futures = [pool.submit(contextvars.copy_context().run, _fetch, link) for link in links]
+        for future in futures:
+            page = future.result()
+            if page is not None:
+                documents.append(page)
+            if len(documents) >= settings.max_site_pages:
+                break
     return documents
 
 
@@ -145,29 +158,28 @@ def collect_public_mentions(company: ResolvedCompany) -> list[SourceDocument]:
         f"{company.name} products services",
     ]
     for query in queries:
-        for result in search_web(query, must_match=company.name):
+        for result in search_web_for("site_research", query, must_match=company.name):
             url = result["url"]
             if is_blocked_host(url):
                 continue
             try:
-                page = fetch_page(normalize_url(url), "web_search")
+                page = fetch_page_for("site_research", normalize_url(url), "web_search")
             except (FetchError, ValueError):
                 continue
             _append_unique(documents, page)
             if len(documents) >= settings.max_external_pages:
                 return documents
-            time.sleep(settings.research_delay_seconds)
 
     news_query = f"{company.name} India"
     news_added = 0
-    for result in search_news(news_query, must_match=company.name):
+    for result in search_news_for("site_research", news_query, must_match=company.name):
         url = result["url"]
         if is_blocked_host(url):
             continue
         page = None
         if "news.google.com" not in url:
             try:
-                page = fetch_page(normalize_url(url), "news")
+                page = fetch_page_for("site_research", normalize_url(url), "news")
             except (FetchError, ValueError):
                 page = None
         if (
